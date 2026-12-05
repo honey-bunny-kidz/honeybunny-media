@@ -1,0 +1,1063 @@
+{
+ "id": "ep044",
+ "title": "Lulu Lamb's Counting Cookies",
+ "thumbnail": {
+  "text": "Ten Cookies?!",
+  "badge": "Learn Counting",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "lulu_baker",
+    "mouth": 2,
+    "x": 0.2,
+    "scale": 0.85
+   },
+   {
+    "id": "cookie_plate",
+    "x": 0.6,
+    "y": 0.9,
+    "scale": 3.4
+   },
+   {
+    "id": "pip",
+    "mouth": 2,
+    "x": 0.88,
+    "flip": true,
+    "scale": 0.85
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "banner": "Lulu Lamb's Counting Cookies",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "cookie_star_raw",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Squish! Look what I made!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "What shape is my cookie? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "A star! A star cookie!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "cookie_star_raw",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Yes! We are baking ten winter cookies for our party."
+    },
+    {
+     "who": "mama",
+     "text": "Let's bake together. I will do the hot oven."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Thank you, Mama!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "flour_bag",
+     "x": 0.45,
+     "y": 0.74,
+     "scale": 2.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "First, a little flour. Pat, pat, pat..."
+    },
+    {
+     "who": "pip",
+     "text": "Not too hard, Lulu!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_floury",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "flour_poof",
+     "x": 0.45,
+     "y": 0.74,
+     "scale": 2.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Poof!",
+     "pause": 0.4,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "pip",
+     "text": "Who is this snowy lamb? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_floury",
+     "text": "It's me, Lulu! Hee hee!"
+    },
+    {
+     "who": "mama",
+     "text": "Silly flour! All clean!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "dough",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now we roll the dough. Roll, roll, roll!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Can you roll your arms with us? Roll, roll!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip",
+     "text": "Flat and smooth! Ready to cut!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "cutter_star",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.7
+    },
+    {
+     "id": "cutter_heart",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.7
+    },
+    {
+     "id": "cutter_circle",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "We have three cookie cutters."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Which one makes a heart? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The pink one! It is a heart!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "cutter_star",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.7
+    },
+    {
+     "id": "cutter_heart",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.7,
+     "glow": true
+    },
+    {
+     "id": "cutter_circle",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "The blue one is a circle, and the red one is a star!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Star, heart, circle! Say them with me!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "dough_cut",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Press down, and lift up. Pop!",
+     "pause": 0.3,
+     "sfx": "pop",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "tray5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "On the tray! One, two, three, four, five! How many cookies?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Five cookies! Show me five fingers!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "tray8",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Six, seven, eight!"
+    },
+    {
+     "who": "pip",
+     "text": "What comes after eight?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Nine!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "tray10",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "And ten! Ten cookies!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Let's count them all. One, two, three, four, five, six, seven, eight, nine, ten!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Show me ten fingers! Wiggle, wiggle!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.31
+    },
+    {
+     "id": "oven_on",
+     "x": 0.74,
+     "y": 0.96,
+     "scale": 1.0
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Into the oven they go. Only grown-ups touch the hot oven."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "We stay back and wait."
+    },
+    {
+     "who": "mama",
+     "text": "Ding!",
+     "pause": 0.4,
+     "sfx": "bell",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "tray10_baked",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "The cookies are baked! Now they cool down."
+    },
+    {
+     "who": "pip",
+     "text": "They smell so yummy! Sniff, sniff!",
+     "pause": 0.3,
+     "sfx": "sniff",
+     "dur": 1.4
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Can you sniff like Pip?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "icing_pink",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Now the fun part! Colourful icing!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "What colour is this icing?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Pink! Pink like Lulu's apron!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "cookie_heart_pink",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "icing_yellow",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "My turn! What colour is my icing?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Yellow, like the sun!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "cookie_circle_blue",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "cookie_star_green",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "cookie_star_yellow",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 2.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Blue for a circle, and green for a star!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Sprinkle, sprinkle, on the top! Can you sprinkle with your fingers?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "cookie_plate9",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Let's count our cookies for the party."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "One, two, three, four, five, six, seven, eight, nine..."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Nine? Where is cookie number ten?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_cookiehead",
+     "x": 0.16,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "cookie_plate9",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look at Lulu's head! Do you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The yellow star cookie is stuck in your fluffy wool!"
+    },
+    {
+     "who": "lulu_cookiehead",
+     "text": "Hee hee! My wool is so fluffy! Thank you, Pip."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "cookie_plate_glow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Now we have ten cookies again!"
+    },
+    {
+     "who": "pip",
+     "text": "Ten! Hooray!",
+     "pause": 0.3,
+     "sfx": "clap",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "honey",
+     "x": 0.66
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Ding dong!",
+     "pause": 0.4,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "honey",
+     "text": "Hello! We came for the cookie party!"
+    },
+    {
+     "who": "sammy_nut",
+     "text": "Hello! I'm Sammy Squirrel. I brought acorns to share!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "honey",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.45
+    },
+    {
+     "id": "pip",
+     "x": 0.6
+    },
+    {
+     "id": "sammy",
+     "x": 0.72
+    },
+    {
+     "id": "cookie_plate",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "How many friends are at our party? Let's count!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_baker",
+     "text": "One, two, three, four, five friends!"
+    },
+    {
+     "who": "pip",
+     "text": "And ten cookies. That is two cookies for every friend!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "honey",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.45
+    },
+    {
+     "id": "pip",
+     "x": 0.6
+    },
+    {
+     "id": "sammy",
+     "x": 0.72
+    },
+    {
+     "id": "cookie_halves",
+     "x": 0.66,
+     "y": 0.6,
+     "scale": 1.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Oh! My heart cookie broke in two."
+    },
+    {
+     "who": "pip",
+     "text": "That's okay! Half for you, and half for me."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "What do we say when a friend shares?",
+     "pause": 2.0
+    },
+    {
+     "who": "sammy",
+     "text": "Thank you, Pip! You are a good friend."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "dough",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Let's sing our cookie song! Ready?",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Roll your arms! Roll, roll, roll the dough,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Press your hands down! Press the cutter, down we go!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "tray10",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Show ten fingers! One, two, three, four, five,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Six, seven, eight, nine, ten!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "cookie_plate",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Wiggle your fingers! Sprinkle, sprinkle, colours bright,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Share a cookie, take a bite! Yum!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "honey",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.45
+    },
+    {
+     "id": "pip",
+     "x": 0.6
+    },
+    {
+     "id": "sammy",
+     "x": 0.72
+    },
+    {
+     "id": "cookie_plate_glow",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Yum! Thank you for baking, Lulu!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy does the Snowman Dance. Can you freeze like a snowman?",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Bye-bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

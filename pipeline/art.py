@@ -6952,3 +6952,294 @@ CHARS.update({
     "snow_bush": dict(fn=snow_bush, kw=dict(), h=0.26),
     "snow_stump": dict(fn=snow_stump, kw=dict(), h=0.20),
 })
+
+
+# ---------------------------------------------------------------- ep044 Lulu Lamb's Counting Cookies
+DOUGH_C = (252, 232, 196, 255)
+BAKED_C = (230, 168, 96, 255)
+BAKED_HI = (246, 202, 135, 255)
+ICING_C = {"pink": (255, 150, 185, 255), "yellow": (255, 222, 80, 255), "blue": (125, 185, 250, 255),
+           "green": (130, 210, 130, 255), "white": (255, 252, 248, 255)}
+SPRINK = [(240, 80, 90, 255), (90, 150, 235, 255), (255, 200, 60, 255), (110, 200, 120, 255), (200, 130, 240, 255)]
+COOKIE_SHAPES = ("star", "heart", "circle")
+
+
+def _cookie_poly(shape, cx, cy, r):
+    if shape == "star":
+        return star_pts(cx, cy, r, r * 0.55)
+    if shape == "heart":
+        return _heart_pts(cx, cy + r * 0.05, r * 0.95)
+    return [(cx + r * 0.88 * math.cos(k * math.pi / 30), cy + r * 0.88 * math.sin(k * math.pi / 30)) for k in range(60)]
+
+
+def _draw_cookie(d, shape, cx, cy, r, state="baked", col=None, face=False, eyes="open", seed=0):
+    """One cookie: state raw (pale dough), baked (golden) or iced (golden edge + coloured icing + sprinkles)."""
+    rnd = random.Random(seed)
+    w = max(4, int(r * 0.07))
+    fill = DOUGH_C if state == "raw" else BAKED_C
+    d.polygon(_cookie_poly(shape, cx, cy, r), fill=fill, outline=OUT, width=w)
+    if state != "raw":
+        d.polygon(_cookie_poly(shape, cx - r * 0.05, cy - r * 0.06, r * 0.8), fill=BAKED_HI)
+    if state == "iced":
+        d.polygon(_cookie_poly(shape, cx, cy, r * 0.72), fill=ICING_C.get(col or "pink"))
+        for k in range(9):
+            a, rr = rnd.uniform(0, 6.28), rnd.uniform(0.1, 0.45) * r
+            x, y = cx + math.cos(a) * rr, cy + math.sin(a) * rr * 0.9
+            ang = rnd.uniform(0, 3.14)
+            dx, dy = math.cos(ang) * r * 0.07, math.sin(ang) * r * 0.07
+            d.line([(x - dx, y - dy), (x + dx, y + dy)], fill=SPRINK[k % 5], width=max(3, int(r * 0.06)))
+    else:
+        for k in range(3):   # little texture dots
+            a = k * 2.1 + 0.4
+            E(d, cx + math.cos(a) * r * 0.35, cy + math.sin(a) * r * 0.3, r * 0.04, r * 0.04,
+              (205, 140, 80, 255) if state != "raw" else (235, 210, 170, 255), w=0)
+    if face:
+        for side in (-1, 1):
+            eye(d, cx + side * r * 0.22, cy - r * 0.02, r * 0.09, eyes)
+        d.arc([cx - r * 0.14, cy + r * 0.08, cx + r * 0.14, cy + r * 0.28], 20, 160, fill=OUT, width=max(3, int(r * 0.05)))
+
+
+def cookie(eyes="open", m=0, h=150, shape="star", state="baked", col=None, face=True):
+    W = H = 420
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    _draw_cookie(d, shape, 210, 215, 190, state, col, face, eyes, seed=hash(shape) % 97)
+    return finish(im, (int(h * W / H), h))
+
+
+def cookie_halves(eyes="open", m=0, h=150):
+    """ep044 sharing: a pink-iced heart cookie broken into two halves, a little gap and crumbs."""
+    W, H = 640, 440
+    big = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(big)
+    _draw_cookie(d, "heart", 320, 220, 200, "iced", "pink", False, seed=5)
+    a = np.array(big)
+    left, right = a.copy(), a.copy()
+    left[:, 320:] = 0
+    right[:, :320] = 0
+    im = Image.new("RGBA", (W + 60, H), (0, 0, 0, 0))
+    im.alpha_composite(Image.fromarray(left).rotate(6, center=(320, 300)), (0, 0))
+    im.alpha_composite(Image.fromarray(right).rotate(-6, center=(320, 300)), (60, 0))
+    d = ImageDraw.Draw(im)
+    for (x, y) in ((340, 410), (370, 425), (395, 405)):
+        E(d, x, y, 10, 8, BAKED_C, w=3)
+    W, H = im.size
+    return finish(im, (int(h * W / H), h))
+
+
+def cookie_tray(eyes="open", m=0, h=150, n=10, state="raw"):
+    """A silver baking tray with n of 10 cookies (2 rows of 5, star/heart/circle) for counting 1-10."""
+    W, H = 1100, 560
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([20, 60, 1080, 540], 40, fill=(200, 208, 222, 255), outline=OUT, width=10)
+    d.rounded_rectangle([55, 92, 1045, 508], 28, fill=(226, 232, 242, 255))
+    d.line([(90, 110), (420, 110)], fill=(250, 252, 255, 255), width=10)
+    for k in range(n):
+        row, col = divmod(k, 5)
+        _draw_cookie(d, COOKIE_SHAPES[k % 3], 150 + col * 200, 200 + row * 205, 82, state,
+                     ["pink", "yellow", "blue", "green", "white"][k % 5], face=(state != "raw"), seed=k)
+    return finish(im, (int(h * W / H), h))
+
+
+def cookie_plate(eyes="open", m=0, h=150, n=10, glow=False):
+    """A big round party plate piled with n iced cookies (colourful) - for sharing."""
+    W, H = 1000, 560
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    E(d, 500, 440, 470, 110, (255, 255, 255, 255), w=10)
+    E(d, 500, 430, 380, 78, (235, 242, 252, 255), w=0)
+    for k in range(0, 36):
+        a = k * math.pi / 18
+        E(d, 500 + math.cos(a) * 430, 440 + math.sin(a) * 96, 9, 6, (140, 185, 245, 255), w=0)
+    spots = [(260, 400), (400, 420), (550, 425), (700, 405), (330, 330), (480, 345), (630, 335),
+             (400, 255), (560, 260), (480, 180)]
+    cols = ["pink", "yellow", "blue", "green", "white"]
+    for k in range(min(n, 10)):
+        x, y = spots[k]
+        _draw_cookie(d, COOKIE_SHAPES[k % 3], x, y, 92, "iced", cols[k % 5], face=True, seed=k + 3)
+    if glow:
+        for (x, y) in ((140, 160), (860, 150), (900, 330), (90, 330)):
+            d.line([x - 24, y, x + 24, y], fill=(255, 215, 90, 255), width=8)
+            d.line([x, y - 24, x, y + 24], fill=(255, 215, 90, 255), width=8)
+    return finish(im, (int(h * W / H), h))
+
+
+def cookie_cutter(eyes="open", m=0, h=150, shape="star", col=(235, 80, 90, 255)):
+    """A shiny coloured cookie cutter (just the outline rim, see-through middle)."""
+    W = H = 420
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    lite = tuple(min(255, c + 70) for c in col[:3]) + (255,)
+    d.polygon(_cookie_poly(shape, 210, 215, 190), fill=OUT)
+    d.polygon(_cookie_poly(shape, 210, 215, 182), fill=col)
+    d.polygon(_cookie_poly(shape, 205, 208, 160), fill=lite)
+    d.polygon(_cookie_poly(shape, 210, 215, 150), fill=col)
+    hole = Image.new("L", im.size, 0)
+    ImageDraw.Draw(hole).polygon(_cookie_poly(shape, 210, 215, 128), fill=255)
+    ImageDraw.Draw(im).polygon(_cookie_poly(shape, 210, 215, 136), fill=OUT)
+    a = np.array(im)
+    a[np.array(hole) > 0] = 0
+    im = Image.fromarray(a)
+    return finish(im, (int(h * W / H), h))
+
+
+def dough_sheet(eyes="open", m=0, h=150, cut=False, pin=True):
+    """Rolled-out cookie dough on a floury board, with a rolling pin; cut=True shows star/heart/circle holes."""
+    W, H = 1100, 520
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([40, 200, 1060, 500], 40, fill=(215, 165, 110, 255), outline=OUT, width=10)
+    d.rounded_rectangle([100, 230, 1000, 470], 120, fill=DOUGH_C, outline=OUT, width=8)
+    rnd = random.Random(44)
+    for _ in range(40):
+        x, y = rnd.uniform(70, 1030), rnd.uniform(215, 490)
+        E(d, x, y, 5, 4, (255, 255, 255, 220), w=0)
+    if cut:
+        for k, x in enumerate((280, 550, 820)):
+            d.polygon(_cookie_poly(COOKIE_SHAPES[k], x, 350, 85), fill=(215, 165, 110, 255), outline=OUT, width=6)
+    if pin:
+        d.rounded_rectangle([170, 110, 930, 200], 45, fill=(235, 195, 140, 255), outline=OUT, width=9)
+        for x in (60, 940):
+            d.rounded_rectangle([x, 128, x + 100, 182], 24, fill=(200, 140, 90, 255), outline=OUT, width=8)
+        d.line([(230, 135), (870, 135)], fill=(250, 225, 185, 255), width=10)
+    return finish(im, (int(h * W / H), h))
+
+
+def flour_bag(eyes="open", m=0, h=150, poof=False):
+    """A plain paper flour bag with a wheat drawing (no brand); poof=True adds a big white flour cloud."""
+    W, H = 640, 640
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.polygon([(180, 250), (460, 250), (480, 620), (160, 620)], fill=(245, 232, 205, 255), outline=OUT, width=9)
+    d.polygon([(180, 250), (240, 200), (400, 200), (460, 250)], fill=(250, 245, 230, 255), outline=OUT, width=8)
+    d.line([(320, 560), (320, 360)], fill=(200, 150, 70, 255), width=9)
+    for k in range(4):
+        for side in (-1, 1):
+            E(d, 320 + side * 24, 400 + k * 38, 18, 11, (230, 180, 80, 255), w=4)
+    if poof:
+        for (x, y, r) in ((320, 150, 110), (210, 120, 80), (430, 115, 85), (320, 60, 70), (140, 200, 60), (500, 190, 60)):
+            E(d, x, y, r, r * 0.85, (255, 255, 255, 235), ol=(225, 225, 235, 255), w=5)
+    return finish(im, (int(h * W / H), h))
+
+
+def icing_bowl(eyes="open", m=0, h=150, col="pink"):
+    """A little bowl of coloured icing with a spoon (colour game)."""
+    W, H = 420, 340
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.line([(250, 150), (340, 20)], fill=(205, 205, 220, 255), width=22)
+    d.line([(250, 150), (340, 20)], fill=OUT, width=4)
+    d.chord([40, 80, 380, 330], 0, 180, fill=(255, 255, 255, 255), outline=OUT, width=9)
+    E(d, 210, 205, 168, 36, ICING_C[col], w=8)
+    E(d, 170, 198, 50, 12, (255, 255, 255, 140), w=0)
+    for k in range(3):
+        E(d, 120 + k * 90, 280, 12, 9, ICING_C[col], w=0)
+    return finish(im, (int(h * W / H), h))
+
+
+def oven(eyes="open", m=0, h=150, on=False):
+    """A cosy cream kitchen oven with round dials and a window (grown-ups only); on=True = warm glow + tray inside."""
+    W, H = 640, 760
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([30, 40, 610, 740], 40, fill=(250, 240, 222, 255), outline=OUT, width=10)
+    d.rounded_rectangle([30, 40, 610, 170], 40, fill=(245, 175, 160, 255), outline=OUT, width=10)
+    for x in (130, 250, 390, 510):
+        E(d, x, 105, 34, 34, (255, 255, 255, 255), w=7)
+        d.line([(x, 105), (x + 18, 82)], fill=OUT, width=7)
+    d.rounded_rectangle([110, 215, 530, 245], 14, fill=(200, 205, 215, 255), outline=OUT, width=7)
+    win = (95, 280, 545, 640)
+    d.rounded_rectangle(win, 40, fill=(255, 170, 80, 255) if on else (90, 80, 95, 255), outline=OUT, width=9)
+    if on:
+        g = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        gd = ImageDraw.Draw(g)
+        gd.rounded_rectangle([75, 260, 565, 660], 50, fill=(255, 200, 110, 140))
+        g = g.filter(ImageFilter.GaussianBlur(25))
+        im.alpha_composite(g)
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([140, 470, 500, 500], 10, fill=(200, 208, 222, 255), outline=OUT, width=5)
+        for k in range(4):
+            _draw_cookie(d, COOKIE_SHAPES[k % 3], 185 + k * 90, 440, 38, "baked", seed=k)
+    d.line([(130, 310), (230, 310)], fill=(255, 255, 255, 120), width=10)
+    for x in (70, 500):
+        d.rounded_rectangle([x, 730, x + 70, 755], 8, fill=OUT)
+    return finish(im, (int(h * W / H), h))
+
+
+def _chef_hat(d, cx, top, s=1.0):
+    for (dx, dy, r) in ((-70, 70, 70), (0, 40, 85), (70, 70, 70)):
+        E(d, cx + dx * s, top + dy * s, r * s, r * s, (255, 255, 255, 255), w=7)
+    d.rounded_rectangle([cx - 105 * s, top + 95 * s, cx + 105 * s, top + 175 * s], 18, fill=(255, 255, 255, 255), outline=OUT, width=7)
+    for (dx, dy, r) in ((-70, 70, 63), (0, 40, 78), (70, 70, 63)):
+        E(d, cx + dx * s, top + dy * s, r * s, r * s, (255, 255, 255, 255), w=0)
+    d.line([(cx - 90 * s, top + 120 * s), (cx + 90 * s, top + 120 * s)], fill=(240, 220, 230, 255), width=6)
+
+
+def lamb_baker(eyes="open", m=0, h=400, floury=False, cookiehead=False):
+    """ep044: Lulu Lamb the little baker - pink heart apron + tiny chef hat. floury=True = a POOF of flour
+    on her face (funny), cookiehead=True = the 10th cookie stuck in the wool on top of her head (twist)."""
+    base = lamb(eyes=eyes, m=m, h=1000)
+    im = Image.new("RGBA", (base.width, 1180), (0, 0, 0, 0))
+    im.alpha_composite(base, (0, 180))
+    d = ImageDraw.Draw(im)
+    oy = 180
+    PK, PL = (255, 150, 185, 255), (255, 205, 222, 255)
+    d.rounded_rectangle([330, 600 + oy, 570, 850 + oy], 50, fill=PK, outline=OUT, width=8)
+    d.rounded_rectangle([365, 690 + oy, 535, 780 + oy], 24, fill=PL, outline=OUT, width=6)
+    d.polygon(_heart_pts(450, 735 + oy, 26), fill=(240, 80, 120, 255))
+    d.line([(330, 615 + oy), (275, 590 + oy)], fill=PK, width=16)
+    d.line([(570, 615 + oy), (625, 590 + oy)], fill=PK, width=16)
+    for (x, y) in ((360, 640), (540, 640), (360, 820), (540, 820)):
+        E(d, x, y + oy, 9, 9, (255, 255, 255, 255), w=0)
+    if cookiehead:
+        _draw_cookie(d, "star", 470, 150 + 60, 120, "iced", "yellow", True, seed=9)
+        for (x, y) in ((310, 120), (640, 130), (650, 300)):
+            d.line([x - 18, y, x + 18, y], fill=(255, 215, 90, 255), width=6)
+            d.line([x, y - 18, x, y + 18], fill=(255, 215, 90, 255), width=6)
+    else:
+        _chef_hat(d, 455, 40 + 125, 1.05)
+    if floury:
+        fl = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        fd = ImageDraw.Draw(fl)
+        for (x, y, r) in ((450, 480, 60), (330, 520, 55), (580, 520, 55), (450, 380, 40), (390, 600, 40), (520, 610, 35)):
+            fd.ellipse([x - r, y + oy - r, x + r, y + oy + r], fill=(255, 255, 255, 210))
+        fl = fl.filter(ImageFilter.GaussianBlur(10))
+        im.alpha_composite(fl)
+        d = ImageDraw.Draw(im)
+        for side in (-1, 1):
+            eye(d, 450 + side * 95, 420 + oy, 44, eyes)
+        mouth(d, 450, 525 + oy, 0.85, m)
+        for (x, y, r) in ((220, 260, 45), (690, 250, 50), (260, 160, 35), (650, 140, 38)):
+            E(d, x, y, r, r * 0.85, (255, 255, 255, 220), ol=(225, 225, 235, 255), w=4)
+    W, H = im.size
+    return finish(im, (int(h * W / H), h))
+
+
+CHARS.update({
+    "lulu_baker": dict(fn=lamb_baker, kw=dict(), h=0.47),
+    "lulu_floury": dict(fn=lamb_baker, kw=dict(floury=True), h=0.47),
+    "lulu_cookiehead": dict(fn=lamb_baker, kw=dict(cookiehead=True), h=0.47),
+    "cookie_halves": dict(fn=cookie_halves, kw=dict(), h=0.10),
+    "flour_bag": dict(fn=flour_bag, kw=dict(), h=0.14),
+    "flour_poof": dict(fn=flour_bag, kw=dict(poof=True), h=0.14),
+    "dough": dict(fn=dough_sheet, kw=dict(), h=0.10),
+    "dough_cut": dict(fn=dough_sheet, kw=dict(cut=True, pin=False), h=0.10),
+    "oven": dict(fn=oven, kw=dict(), h=0.36),
+    "oven_on": dict(fn=oven, kw=dict(on=True), h=0.36),
+    "cookie_plate": dict(fn=cookie_plate, kw=dict(n=10), h=0.10),
+    "cookie_plate9": dict(fn=cookie_plate, kw=dict(n=9), h=0.10),
+    "cookie_plate_glow": dict(fn=cookie_plate, kw=dict(n=10, glow=True), h=0.10),
+})
+for _s in COOKIE_SHAPES:
+    CHARS["cookie_%s" % _s] = dict(fn=cookie, kw=dict(shape=_s, state="baked"), h=0.10)
+    CHARS["cookie_%s_raw" % _s] = dict(fn=cookie, kw=dict(shape=_s, state="raw", face=False), h=0.10)
+    for _c in ("pink", "yellow", "blue", "green"):
+        CHARS["cookie_%s_%s" % (_s, _c)] = dict(fn=cookie, kw=dict(shape=_s, state="iced", col=_c), h=0.10)
+for _s, _col in (("star", (235, 80, 90, 255)), ("heart", (255, 120, 170, 255)), ("circle", (80, 145, 235, 255))):
+    CHARS["cutter_%s" % _s] = dict(fn=cookie_cutter, kw=dict(shape=_s, col=_col), h=0.10)
+for _c in ("pink", "yellow", "blue", "green"):
+    CHARS["icing_%s" % _c] = dict(fn=icing_bowl, kw=dict(col=_c), h=0.08)
+for _n in range(0, 11):
+    CHARS["tray%d" % _n] = dict(fn=cookie_tray, kw=dict(n=_n, state="raw"), h=0.10)
+    CHARS["tray%d_baked" % _n] = dict(fn=cookie_tray, kw=dict(n=_n, state="baked"), h=0.10)
