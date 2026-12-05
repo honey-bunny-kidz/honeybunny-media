@@ -1,0 +1,210 @@
+{
+ "id": "ep039_short2",
+ "title": "Pip Puppy's Hot and Cold",
+ "thumbnail": {
+  "text": "Which Is Big?",
+  "badge": "Learn Big & Small",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "snowbunny",
+    "scale": 1.25
+   },
+   {
+    "id": "snowbunny_small",
+    "scale": 1.25
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_garden",
+   "lead": 0.2,
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "scale": 0.63
+    },
+    {
+     "id": "snowball",
+     "x": 0.45,
+     "y": 0.64,
+     "scale": 1.5,
+     "glow": true
+    },
+    {
+     "id": "snowball",
+     "x": 0.64,
+     "y": 0.64,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.85,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Which snowball is big? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Pip's snowball is big! Mine is small."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Make big arms, like this! Now small hands!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.22,
+     "scale": 0.63
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.76,
+     "scale": 0.63
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.62,
+     "y": 0.755,
+     "scale": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "flump",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Is Pip in the snow, or out?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "In! I'm in the snow pile!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.22,
+     "scale": 0.63
+    },
+    {
+     "id": "pip_snowy",
+     "x": 0.62,
+     "scale": 0.63,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_snowy",
+     "text": "Pop! Now I'm out!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Can you jump in, and jump out? In! Out!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.18,
+     "scale": 0.63
+    },
+    {
+     "id": "snowbunny",
+     "x": 0.45,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "snowbunny_small",
+     "x": 0.72,
+     "y": 0.7,
+     "scale": 0.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Which snow bunny is small?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "This one! Big and small, in and out. Opposites!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Great job, opposite finder!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

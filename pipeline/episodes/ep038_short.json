@@ -1,0 +1,184 @@
+{
+ "id": "ep038_short",
+ "title": "Lulu Lamb's Sharing Gift Song",
+ "thumbnail": {
+  "text": "What's Inside?",
+  "badge": "Kids Story",
+  "bg": "cosy_hall",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "gift_bow",
+    "scale": 2.2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "What's inside the box? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "It's a sharing gift for you, Pip!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Is it a ball? A hat? Hmm!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Give it a little shake. Listen!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Squeak! What makes a squeak? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "gift_opened",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, open!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A squeaky toy bone! Thank you, Lulu!"
+    },
+    {
+     "who": "lulu",
+     "text": "You shared your sled, so I share my toy!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "gift_opened",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Sharing makes friends happy!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

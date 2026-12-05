@@ -1,0 +1,750 @@
+{
+ "id": "ep038",
+ "title": "Lulu Lamb's Sharing Gift Song",
+ "thumbnail": {
+  "text": "Who's It For?",
+  "badge": "Sing-Along Rhyme",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "lulu",
+    "mouth": 2,
+    "x": 0.56
+   },
+   {
+    "id": "gift_bow_glow",
+    "x": 0.84,
+    "scale": 2.8
+   },
+   {
+    "id": "pip_cosy",
+    "x": 0.3,
+    "scale": 0.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "banner": "Lulu Lamb's Sharing Gift Song",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold the paper! Wrap, wrap, wrap it round!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Tie a big bow on top, and give it with a hug!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "What's inside the box? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "It's a sharing gift, for Pip! Let me show you."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_open",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Pip shared his sled with me. Now I want to share with him."
+    },
+    {
+     "who": "lulu",
+     "text": "My squeaky toy bone! Listen!"
+    },
+    {
+     "who": "lulu",
+     "text": "Squeak!",
+     "pause": 0.3,
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "honey",
+     "text": "Pip loves to play! But how can we make it a surprise?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "We wrap it up!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_bowhead",
+     "x": 0.17,
+     "glow": true
+    },
+    {
+     "id": "gift_closed",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Oh! Where did the big yellow bow go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "It's on Lulu's head! Hee hee!"
+    },
+    {
+     "who": "lulu_bowhead",
+     "text": "Ta-da! Now I'm the present!"
+    },
+    {
+     "who": "lulu_bowhead",
+     "text": "Can you pat your head, like a bow? Pat, pat!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "paper_pink",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "paper_blue",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Which paper should we use? Let's name the colours!"
+    },
+    {
+     "who": "lulu",
+     "text": "What colour is this paper?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Pink! Pink with white dots."
+    },
+    {
+     "who": "honey",
+     "text": "And this one? What colour?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Blue! Like the sky."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "paper_green",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "paper_pink",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "And this one?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Green! Like a little frog."
+    },
+    {
+     "who": "honey",
+     "text": "Which one does Pip like best?"
+    },
+    {
+     "who": "lulu",
+     "text": "Pip likes pink polka dots. Pink it is!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_closed",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.9
+    },
+    {
+     "id": "paper_pink",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "First, close the box. Then fold the paper all around."
+    },
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold! Count my folds with me!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, four!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_wrapped",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu",
+     "text": "All wrapped! Is the paper pink or blue?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Pink! Now it needs a ribbon and a bow."
+    },
+    {
+     "who": "lulu",
+     "text": "Tie, tie, tie it tight. Count to three and pull!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, pull!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_bow_glow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.1
+    },
+    {
+     "who": "honey",
+     "text": "A big bow! What colour is the bow? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yellow! Bright yellow, like the sun."
+    },
+    {
+     "who": "honey",
+     "text": "It looks so pretty, Lulu. Pip will love it!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's learn the song actions! Can you do them with me?",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Fold: press your hands together, like this.",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu",
+     "text": "Wrap: roll your arms round and round.",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu",
+     "text": "Tie: pull your hands apart, like a big bow.",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu",
+     "text": "Hug: wrap your arms around you. Squeeze!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 2.6
+    },
+    {
+     "id": "honey",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu",
+     "text": "Ding dong! Who is at the door? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 2.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.74,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Hello, Lulu! It's me, Pip!"
+    },
+    {
+     "who": "lulu",
+     "text": "Hi, Pip! I have a sharing gift for you!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "For me? Wow! What could be inside? Guess with me!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 2.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "small_gift",
+     "x": 0.65,
+     "y": 0.9,
+     "scale": 1.9,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Wait! I have a surprise for you too, Lulu!"
+    },
+    {
+     "who": "lulu",
+     "text": "A present for me? Now there are two presents!"
+    },
+    {
+     "who": "lulu",
+     "text": "Let's open them together, by the window."
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "gift_opened",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, open!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A squeaky toy bone! Squeak, squeak! Thank you, Lulu!"
+    },
+    {
+     "who": "lulu",
+     "text": "You shared your sled with me, so I share my toy with you."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you say thank you, like me? Thank you!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "drawing",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now my present. It's a drawing!"
+    },
+    {
+     "who": "lulu",
+     "text": "Who is in the picture? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It's us, on the snowy sled! I drew it for you."
+    },
+    {
+     "who": "lulu",
+     "text": "I love it! Sharing makes two friends happy."
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "gift_opened",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Sing the Sharing Gift Song with us! Do the actions!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold the paper. Press your hands together!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Wrap, wrap, wrap it round. Roll your arms around!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Tie a big bow on top. Pull your hands apart!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Give it with a hug, and say: this is for you!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "drawing",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One more time! Fold and wrap!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold the paper. Wrap, wrap, wrap it round!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Tie a big bow on top!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Give it with a hug, and say: this is for you!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy plays Hot or Cold! Is cocoa hot or cold?",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "ep042_short3",
+ "title": "Blanket Burrito! Snuggle Song with Pip Puppy",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Hug Like Pip!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "sleepover_dark",
+  "cast": [
+   {
+    "id": "pip_burrito",
+    "mouth": 2,
+    "x": 0.5,
+    "scale": 1.1
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "sleepover_room",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.2,
+     "scale": 0.65
+    },
+    {
+     "id": "pip_burrito",
+     "x": 0.66,
+     "scale": 0.75,
+     "glow": true,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Who is in the blanket burrito? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_burrito",
+     "text": "It's me, Pip! I'm a blanket burrito!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Hee hee hee!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.2,
+     "scale": 0.65
+    },
+    {
+     "id": "pip_burrito",
+     "x": 0.66,
+     "scale": 0.75,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_burrito",
+     "text": "Unroll me! Roll your arms with me. Roll, roll, roll!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_burrito",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_dark",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.33,
+     "y": 0.72,
+     "scale": 0.72
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.67,
+     "y": 0.72,
+     "scale": 0.72
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 0.82,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Now sing our snuggle song!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Snuggle blanket, soft and snug,",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Wrap me up in a cosy hug!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Hug yourself! Hug!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Rock to the left, rock to the right,",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Pat, pat, pat, and say goodnight.",
+     "pause": 0.3
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Rock with us, side to side!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_dark",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.33,
+     "y": 0.72,
+     "scale": 0.72
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.67,
+     "y": 0.72,
+     "scale": 0.72
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 0.82,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Now a big, sleepy yawn. Ahhh.",
+     "pause": 1.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

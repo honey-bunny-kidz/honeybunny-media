@@ -1,0 +1,221 @@
+{
+ "id": "ep041_short",
+ "title": "Fast or Slow? Shake Your Bells with Lulu Lamb!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Fast or Slow?",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_meadow",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "lulu_winter",
+    "x": 0.74,
+    "flip": true
+   },
+   {
+    "id": "jbell_yellow_ring",
+    "x": 0.52,
+    "y": 0.6,
+    "scale": 2.2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.615,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.38,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "box_sleigh_nr",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Fast or slow? Listen to my bells!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Jingle... jingle...",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Were my bells fast or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Slow! Nice and slow, like Mama pulling our sleigh."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.615,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.38,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "box_sleigh_nr",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "My turn! Listen!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Jingle, jingle, jingle!",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fast or slow? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fast! Wheee!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.615,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.38,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "box_sleigh_nr",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Now, loud or soft? Listen.",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "jingle...",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Loud or soft?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Soft, like a sleepy little mouse. Shh."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.615,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.38,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "box_sleigh_nr",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Shake your bells with us! Slow, then fast!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Jingle, jingle!",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,973 @@
+{
+ "id": "ep041",
+ "title": "Lulu Lamb's Jingle Bells Sing-Along",
+ "thumbnail": {
+  "text": "A Box Sleigh?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_meadow",
+  "cast": [
+   {
+    "id": "lulu_bellhat",
+    "mouth": 2,
+    "x": 0.52
+   },
+   {
+    "id": "pip_cosy",
+    "x": 0.76,
+    "y": 0.88,
+    "scale": 0.9,
+    "mouth": 2
+   },
+   {
+    "id": "box_sleigh",
+    "x": 0.86,
+    "y": 1.0,
+    "scale": 1.15
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "winter_farm",
+   "lead": 0.2,
+   "snow": true,
+   "banner": "Lulu Lamb's Jingle Bells Sing-Along",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.36
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.44,
+     "y": 0.75,
+     "scale": 1.5,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.72,
+     "y": 0.75,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Jingle bells, jingle bells, jingle all the way!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oh, what fun it is to ride in a sleigh! Hey!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you shake your bells with us? Shake, shake, shake!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_farm",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.36
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Lulu, what is a sleigh?"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A sleigh is a big sled with jingle bells!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "But we don't have a sleigh!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hmm. What can we use for a sleigh? Any ideas?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_farm",
+   "snow": true,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "box_plain",
+     "x": 0.29,
+     "y": 0.93,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look what I found! A big cardboard box!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A box? Can a box be a sleigh?",
+     "pause": 1.6
+    },
+    {
+     "who": "mama",
+     "text": "With a little pretend magic, a box can be anything!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.25
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 0.7
+    },
+    {
+     "id": "box_plain",
+     "x": 0.52,
+     "y": 0.95,
+     "scale": 1.15
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Oh! Where did Pip go? Can you find him?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "I see a red hat peeking out of the box!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.25
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.52,
+     "y": 0.9,
+     "glow": true
+    },
+    {
+     "id": "box_plain",
+     "x": 0.52,
+     "y": 0.95,
+     "scale": 1.15
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Boing! Here I am! This box is just my size!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hee hee! Silly Pip!"
+    },
+    {
+     "who": "mama",
+     "text": "Come on, let's make it a sleigh."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.17
+    },
+    {
+     "id": "jbell_yellow",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "jbell_red",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "jbell_blue",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "jbell_green",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "jbell_pink",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Every sleigh needs jingle bells! How many? Count with me!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four, five!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Five little bells! Show me five fingers!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.17
+    },
+    {
+     "id": "jbell_red_ring",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What colour is this bell? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Red! Red like my hat!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.17
+    },
+    {
+     "id": "bell_ribbon4",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.5,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Now we tie the bells on a ribbon. Tie, tie, tie!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Four bells on. One more! Where can the yellow bell go?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_bellhat",
+     "x": 0.17,
+     "glow": true
+    },
+    {
+     "id": "bell_ribbon4",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bellhat",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu_bellhat",
+     "text": "Jingle! Who is jingling? Listen!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It's your hat, Lulu! The yellow bell is on your pompom!"
+    },
+    {
+     "who": "lulu_bellhat",
+     "text": "Nod, nod, jingle! Can you nod your head like me?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu_bellhat",
+     "x": 0.16
+    },
+    {
+     "id": "box_sleigh",
+     "x": 0.56,
+     "y": 0.87,
+     "scale": 1.35,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bellhat",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Ta-da! A cardboard sleigh, with bells and stars!"
+    },
+    {
+     "who": "lulu_bellhat",
+     "text": "Can you say: wow?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.291,
+     "y": 0.8150000000000001,
+     "move": {
+      "to": 0.391,
+      "t": 9.0,
+      "ease": "inout"
+     }
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.191,
+     "y": 0.8200000000000001,
+     "move": {
+      "to": 0.291,
+      "t": 9.0,
+      "ease": "inout"
+     }
+    },
+    {
+     "id": "box_sleigh",
+     "x": 0.3,
+     "y": 0.9,
+     "scale": 1.2,
+     "move": {
+      "to": 0.4,
+      "t": 9.0,
+      "ease": "inout"
+     }
+    },
+    {
+     "id": "mama",
+     "x": 0.475,
+     "y": 0.88,
+     "flip": true,
+     "move": {
+      "to": 0.575,
+      "t": 9.0,
+      "ease": "inout"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Sit down and hold on tight. I will pull you, nice and slow."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Slow, slow. Let's shake our bells slowly.",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Jingle... jingle...",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you shake slowly with us?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.391,
+     "y": 0.8150000000000001,
+     "move": {
+      "to": 0.511,
+      "t": 3.0,
+      "ease": "inout"
+     }
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.291,
+     "y": 0.8200000000000001,
+     "move": {
+      "to": 0.411,
+      "t": 3.0,
+      "ease": "inout"
+     }
+    },
+    {
+     "id": "box_sleigh",
+     "x": 0.4,
+     "y": 0.9,
+     "scale": 1.2,
+     "move": {
+      "to": 0.52,
+      "t": 3.0,
+      "ease": "inout"
+     }
+    },
+    {
+     "id": "mama",
+     "x": 0.575,
+     "y": 0.88,
+     "flip": true,
+     "move": {
+      "to": 0.695,
+      "t": 3.0,
+      "ease": "inout"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now a little faster! Shake your bells fast!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Jingle, jingle, jingle!",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Were the bells fast or slow? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fast! Wheee!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.511,
+     "y": 0.8150000000000001
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.411,
+     "y": 0.8200000000000001
+    },
+    {
+     "id": "box_sleigh",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.695,
+     "y": 0.88,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Now shake them loud! Big arms!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "JINGLE! JINGLE!",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Now soft, like a sleepy little mouse. Shh.",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "jingle...",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Loud or soft? Which one was that?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.511,
+     "y": 0.8150000000000001
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.411,
+     "y": 0.8200000000000001
+    },
+    {
+     "id": "box_sleigh",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.695,
+     "y": 0.88,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.86,
+     "y": 0.3,
+     "scale": 1.4,
+     "move": {
+      "to": 0.6,
+      "to_y": 0.72,
+      "t": 3.0,
+      "delay": 2.5
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Tweet, tweet!",
+     "pause": 0.3,
+     "sfx": "tweet",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Listen! Somebody is singing. Who is it? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "robin",
+     "text": "It's me, Robin! I heard your jingle bells!"
+    },
+    {
+     "who": "robin",
+     "text": "Can I sing on your sleigh too?"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Yes, Robin! There is room for everyone. Can you sing tweet, tweet?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.511,
+     "y": 0.8150000000000001
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.411,
+     "y": 0.8200000000000001
+    },
+    {
+     "id": "box_sleigh",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.695,
+     "y": 0.88,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.72,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Phew! That was a long sleigh ride!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Mama pulled us all the way. What can we say to Mama?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Thank you, Mama!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, Mama! Now we pull the empty sleigh home, to help!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.55,
+     "flip": true
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.36,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Let's learn our song actions! Get your bells ready!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Shake them high! Arms up to the sky.",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Shake them low, down to your toes.",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Shake them slow. Now shake them fast!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And give a friend a big warm hug!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.55,
+     "flip": true
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.36,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Sing the Jingle Bells song with us! Do the actions!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Jingle bells, jingle bells, jingle all the way!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oh, what fun it is to ride in a cardboard sleigh! Hey!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Shake them high, shake them low, jingle in the snow!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Shake them slow, shake them fast, then a hug, and go!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.55,
+     "flip": true
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.36,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One more time! Shake your bells!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Jingle bells, jingle bells, jingle all the way!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oh, what fun it is to ride in a cardboard sleigh! Hey!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy has a cosy new blanket. Whose blanket is it?",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
