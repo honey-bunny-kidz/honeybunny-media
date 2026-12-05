@@ -3567,5 +3567,72 @@
   "youtube_long": "sonap",
   "sonap_post_id": "79b72f4c-85a1-4a23-adc2-905b6d409c6f",
   "sonap_scheduled": "2026-12-05T00:00Z (7 PM ET 12-04), imported via github_path"
+ },
+ {
+  "id": "ep044",
+  "date": "2026-12-05",
+  "type": "interactive learning (baking winter cookies: count to 10, star/heart/circle shapes, icing colours, two cookies each for five friends, halves = sharing, oven safety; original Cookie Song)",
+  "trend": "LEARN - calendar row 2026-12-05 (Lulu Lamb's Counting Cookies); Lulu lead + Pip, Mama, Honey, Sammy Squirrel cameo (no new friend); 7-beat 5:18 with banner cold open ('What shape is my cookie? Can you guess?'); ask-and-pause x14 (shape, snowy lamb, roll arms, heart cutter, say shapes, how many cookies, five fingers, after eight, ten fingers, sniff, icing colours x2, sprinkle fingers, where is cookie ten, see it, how many friends, what do we say) + funny flour poof + gentle twist (10th cookie stuck in Lulu's wool) + sharing halves + original Cookie Song; teaser for ep045 Pip Puppy's Snowman Dance Song; new art: tray0-10(_baked), dough(_cut), flour_bag/poof, cutters, icing bowls, cookies, cookie_plate(9/_glow), cookie_halves, oven(_on), lulu_baker/floury/cookiehead",
+  "title": "Lulu Lamb's Counting Cookies",
+  "youtube_title": "Lulu Lamb's Counting Cookies 🍪 Count to 10, Shapes & Colours | Honey Bunny Kidz",
+  "youtube_description": "Lulu Lamb, Pip Puppy and Mama bake winter cookies: count to ten, find the star, heart and circle, name the icing colours and share with friends! 🍪\nA grown-up does the hot oven. Sing along with the original Cookie Song and its easy actions.\n💛 Share with a parent who'd love this!\n\n0:00 Squish! What shape is my cookie?\n0:25 Poof! A snowy lamb?\n0:47 Roll the dough\n1:02 Star, heart, circle\n1:28 Count to ten cookies\n2:05 Into the oven (grown-ups only)\n2:28 Colourful icing\n3:03 Where is cookie number ten?\n3:39 Ding dong! Party friends\n4:08 Sharing half and half\n4:24 The Cookie Song\n\n👍 Follow us on Facebook: https://facebook.com/1432376496625170\n\n#KidsStories #Counting #Shapes #Toddlers #Preschool #HoneyBunnyKidz",
+  "youtube_tags": [
+   "kids stories",
+   "counting to 10",
+   "counting for kids",
+   "shapes for kids",
+   "colours for kids",
+   "baking cookies",
+   "winter stories for kids",
+   "preschool learning",
+   "toddler learning",
+   "Lulu Lamb",
+   "Pip Puppy",
+   "Honey Bunny Kidz"
+  ],
+  "duration_s": 317.7,
+  "short_titles": {
+   "short": "How Many Cookies? Count with Lulu Lamb! (not posted: no YouTube Shorts since 12-01)",
+   "short2": "Star, Heart or Circle? Learn Shapes with Lulu Lamb! (Facebook Reel 18:30)",
+   "short3": "Poof! Sing the Cookie Song with Lulu Lamb! (Facebook Reel 16:30)"
+  },
+  "short_durations_s": {
+   "short": 53.5,
+   "short2": 69.6,
+   "short3": 63.2
+  },
+  "thumbnail_text": {
+   "full": "Ten Cookies?!",
+   "short": "Where's Cookie 10?",
+   "short2": "Which Is The Heart?",
+   "short3": "Poof! Flour Face!"
+  },
+  "files": [
+   "videos/ep044_full.mp4",
+   "videos/ep044_full.srt",
+   "videos/ep044_short.mp4",
+   "videos/ep044_short.srt",
+   "videos/ep044_short2.mp4",
+   "videos/ep044_short2.srt",
+   "videos/ep044_short3.mp4",
+   "videos/ep044_short3.srt"
+  ],
+  "thumbnail_files": [
+   "thumbnails/ep044_thumb.jpg",
+   "thumbnails/ep044_short_thumb.jpg",
+   "thumbnails/ep044_short2_thumb.jpg",
+   "thumbnails/ep044_short3_thumb.jpg"
+  ],
+  "buffer_post_ids": [
+   "6b13db898161f1a0ede785fa",
+   "6b13db8a9ad3113903e4e1b5"
+  ],
+  "buffer_posts": {
+   "fb_reel_short3_1630": "6b13db898161f1a0ede785fa",
+   "fb_reel_short2_1830": "6b13db8a9ad3113903e4e1b5"
+  },
+  "note": "Non-SING day: Facebook = short3 Reel 16:30 + short2 Reel 18:30, no FB full-video post, no YouTube Shorts. Full video re-encoded to 16 MB (crf 30, AAC-LC 96k).",
+  "youtube_long": "manual upload by user",
+  "sonap_error": "2026-12-05 ~15:10 Colombo: import_media github_path and schedule_post media_url both -> 'GitHub Bad credentials: the token Sonap is using is invalid or expired.' Target slot was 7 PM ET = 2026-12-06T00:00Z."
  }
 ]
