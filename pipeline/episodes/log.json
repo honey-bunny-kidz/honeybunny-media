@@ -4099,5 +4099,68 @@
   "buffer_post_ids": [],
   "youtube_long": "manual upload by user",
   "notes": "Sonap failed 2026-12-12 ~06:30Z: import_media github_path = GitHub Bad credentials; schedule_post media_url = Bad credentials; import_media media_url destination drive = Bad Request. First story's teaser/goodbye trimmed, custom snowman bridge."
+ },
+ {
+  "id": "ep051",
+  "date": "2026-12-12",
+  "type": "interactive learning (rainbow colours, colour pattern 'what comes next?', count 6 stripes, long/short, sharing; original Wrap the Scarf action chorus)",
+  "trend": "LEARN - calendar row 2026-12-12 (Pip Puppy and Lulu's Rainbow Scarf); Pip + Lulu lead, Mama, Honey + Dotty in the snow (no new friend); 7-beat 5:21 with banner cold open ('Tangle, tangle! Who is stuck in the yarn?'); ask-and-pause x12 (who is stuck, twirl finger, say colours, point to green, what comes next x2, count stripes, six fingers, which is long, long/short arms, where is Lulu's nose, roll arms, what can we do with one scarf, what colours, snug hug) + funny tangle + Lulu wrapped to her nose + gentle twist (scarf long enough to share with chilly Pip); teaser for ep052 Pip Puppy's Jingle Bell Band; new art: knit_nook bg, yarn balls/basket, scarf_k0-12, scarf_rainbow/short/q3, pip_tangle, pip_short, lulu_long, lulu_wrap, pipnlulu_scarf; sfx knit. (ep049/ep050 calendar rows were never made.)",
+  "title": "Pip Puppy and Lulu's Rainbow Scarf",
+  "youtube_title": "Pip Puppy and Lulu's Rainbow Scarf 🌈 Learn Colours, Patterns & Sharing | Honey Bunny Kidz",
+  "youtube_description": "Tangle! Pip Puppy gets stuck in the yarn, then helps Mama knit a long rainbow scarf with Lulu Lamb.\nKids name colours, guess what comes next in a rainbow pattern, count six stripes, learn long and short, and share one scarf with a friend.\n💛 Share with a parent who'd love this!\n\n0:00 Tangle! Who is stuck in the yarn?\n1:04 Name the yarn colours\n1:28 What colour comes next?\n2:38 Long or short?\n3:02 Wrap, wrap, wrap the scarf\n3:44 One scarf, two friends\n4:52 Sing along one more time\n\n👍 Follow us on Facebook: https://facebook.com/1432376496625170\n\n#KidsLearning #LearnColours #Preschool #Toddlers #WinterStories #HoneyBunnyKidz",
+  "youtube_tags": [
+   "kids learning",
+   "learn colours",
+   "colour patterns for kids",
+   "rainbow colours",
+   "counting for kids",
+   "long and short",
+   "sharing story",
+   "winter stories for kids",
+   "preschool learning",
+   "Pip Puppy",
+   "Lulu Lamb",
+   "Honey Bunny Kidz"
+  ],
+  "duration_s": 320.5,
+  "shorts": {
+   "ep051_short": {
+    "title": "Tangle! Who's Stuck in the Yarn?",
+    "duration_s": 59.8,
+    "posted": "not posted (YouTube Shorts stopped 12-01; FB gets short3+short2) - kept for compilations"
+   },
+   "ep051_short2": {
+    "title": "Click, Clack! What Colour Comes Next?",
+    "duration_s": 57.8,
+    "posted": "Facebook Reel 18:30"
+   },
+   "ep051_short3": {
+    "title": "Wrap, Wrap! Where Did Lulu Lamb's Nose Go?",
+    "duration_s": 62.3,
+    "posted": "Facebook Reel 16:30"
+   }
+  },
+  "files": [
+   "videos/ep051_full.mp4",
+   "videos/ep051_full.srt",
+   "videos/ep051_short.mp4",
+   "videos/ep051_short.srt",
+   "videos/ep051_short2.mp4",
+   "videos/ep051_short2.srt",
+   "videos/ep051_short3.mp4",
+   "videos/ep051_short3.srt"
+  ],
+  "thumbnail_files": [
+   "thumbnails/ep051_thumb.jpg",
+   "thumbnails/ep051_short_thumb.jpg",
+   "thumbnails/ep051_short2_thumb.jpg",
+   "thumbnails/ep051_short3_thumb.jpg"
+  ],
+  "buffer_post_ids": [
+   "6b1d16b5e4127730e15208bc",
+   "6b1d16bb669944ad5fc6339c"
+  ],
+  "youtube_long": "manual upload by user",
+  "notes": "Sonap failed 2026-12-12 ~09:45Z: import_media github_path = GitHub Bad credentials; import_media media_url (20 MB, AAC-LC crf 30) destination drive = Bad Request. Upload ep051 by hand. ep048 short2 FB Reel (6b19223e...) is in Buffer 'error' (Facebook permissions) - files kept."
  }
 ]

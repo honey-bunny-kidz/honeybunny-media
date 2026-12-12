@@ -1,5 +1,7 @@
 # How full-length videos get to YouTube
 
+**2026-12-12 (daily ep051, ~09:45Z):** still broken: github_path import = 'GitHub Bad credentials', media_url import (drive) = 'Bad Request'. ep051 = manual upload. Backlog not on YouTube (unless uploaded by hand): ep045, ep046, mini008, comp006, ep048, mini009, mini010, ep051.
+
 **2026-12-12 (mini010, ~06:30Z):** still broken: media_storage says github:true for the Honey Bunny channel, but import_media github_path and schedule_post media_url both = 'GitHub Bad credentials'; import_media media_url with destination 'drive' = 'Bad Request'. mini010 = manual upload. User must reconnect GitHub in Sonap (Library) or save a fresh PAT (Settings → Social networks).
 
 **2026-12-09 (daily ep048, ~09:45Z):** still broken: github_path import = 'Bad credentials', media_url (15.3 MB AAC-LC) import AND schedule_post = 'Bad Request'. ep048 = manual upload. Backlog not on YouTube: ep045, ep046, mini008, comp006, mini009, ep048.
