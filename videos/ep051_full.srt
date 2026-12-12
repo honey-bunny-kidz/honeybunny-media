@@ -1,0 +1,519 @@
+1
+00:00:01,100 --> 00:00:02,367
+Tangle, tangle!
+
+2
+00:00:02,367 --> 00:00:03,001
+Oh my!
+
+3
+00:00:03,001 --> 00:00:04,973
+Who is stuck in the yarn?
+
+4
+00:00:05,223 --> 00:00:07,047
+Can you guess?
+
+5
+00:00:09,047 --> 00:00:10,237
+It's me, Pip!
+
+6
+00:00:10,237 --> 00:00:11,874
+I'm all tangled up!
+
+7
+00:00:12,124 --> 00:00:13,200
+Hee hee!
+
+8
+00:00:15,050 --> 00:00:17,435
+I wanted to help Mama knit.
+
+9
+00:00:17,685 --> 00:00:19,589
+Now I can't move!
+
+10
+00:00:20,139 --> 00:00:21,222
+Silly Pip!
+
+11
+00:00:21,222 --> 00:00:22,471
+Stand still.
+
+12
+00:00:22,471 --> 00:00:24,386
+Twirl, twirl, twirl.
+
+13
+00:00:24,936 --> 00:00:28,174
+Can you twirl your finger like Mama?
+
+14
+00:00:28,424 --> 00:00:30,453
+Twirl, twirl!
+
+15
+00:00:33,553 --> 00:00:35,553
+Free! Thank you, Mama!
+
+16
+00:00:36,103 --> 00:00:37,604
+When you're stuck,
+
+17
+00:00:37,604 --> 00:00:38,748
+ask for help.
+
+18
+00:00:38,998 --> 00:00:41,231
+That's what friends do.
+
+19
+00:00:43,081 --> 00:00:45,398
+Brrr! I want to play in the snow,
+
+20
+00:00:45,398 --> 00:00:47,200
+but my neck feels chilly.
+
+21
+00:00:47,750 --> 00:00:48,545
+And look!
+
+22
+00:00:48,545 --> 00:00:50,731
+My old scarf is too short now.
+
+23
+00:00:50,981 --> 00:00:52,750
+It won't go round!
+
+24
+00:00:53,300 --> 00:00:54,515
+You grew, Pip!
+
+25
+00:00:54,515 --> 00:00:55,229
+I know!
+
+26
+00:00:55,229 --> 00:00:57,087
+Let's knit a new scarf.
+
+27
+00:00:57,337 --> 00:00:59,473
+A rainbow scarf!
+
+28
+00:01:00,023 --> 00:01:01,879
+A rainbow scarf!
+
+29
+00:01:01,879 --> 00:01:02,563
+Yay!
+
+30
+00:01:04,413 --> 00:01:06,166
+First, we need yarn.
+
+31
+00:01:06,166 --> 00:01:08,224
+Look at all the colours!
+
+32
+00:01:08,774 --> 00:01:11,170
+Red, orange, yellow, green,
+
+33
+00:01:11,170 --> 00:01:12,688
+blue and purple.
+
+34
+00:01:12,938 --> 00:01:15,151
+Say them with me!
+
+35
+00:01:16,951 --> 00:01:18,453
+Which ball is green?
+
+36
+00:01:18,453 --> 00:01:19,432
+Point to it!
+
+37
+00:01:22,732 --> 00:01:23,704
+This one!
+
+38
+00:01:23,704 --> 00:01:26,133
+Green, like the pine trees!
+
+39
+00:01:27,983 --> 00:01:29,088
+Now I knit.
+
+40
+00:01:29,088 --> 00:01:31,454
+Click, clack, click, clack!
+
+41
+00:01:33,454 --> 00:01:35,704
+The first stripe is red!
+
+42
+00:01:38,854 --> 00:01:41,272
+Red, orange, yellow...
+
+43
+00:01:41,672 --> 00:01:43,729
+What colour comes next?
+
+44
+00:01:43,729 --> 00:01:45,074
+Can you guess?
+
+45
+00:01:48,374 --> 00:01:50,682
+Green! It's a rainbow pattern!
+
+46
+00:01:51,232 --> 00:01:53,804
+Then blue, and purple.
+
+47
+00:01:56,704 --> 00:01:58,679
+Let's count the stripes.
+
+48
+00:01:58,679 --> 00:01:59,922
+Count with us!
+
+49
+00:02:00,222 --> 00:02:03,541
+One, two, three, four, five, six!
+
+50
+00:02:04,541 --> 00:02:05,642
+Six stripes!
+
+51
+00:02:05,642 --> 00:02:07,330
+Show me six fingers!
+
+52
+00:02:10,430 --> 00:02:13,160
+Look! Red, orange, yellow again!
+
+53
+00:02:13,460 --> 00:02:15,175
+What comes after yellow?
+
+54
+00:02:15,175 --> 00:02:16,191
+Shout it out!
+
+55
+00:02:18,191 --> 00:02:20,773
+Green! You know the pattern!
+
+56
+00:02:23,923 --> 00:02:25,949
+Blue, purple, and done!
+
+57
+00:02:25,949 --> 00:02:26,884
+Finished!
+
+58
+00:02:27,434 --> 00:02:29,122
+Wow! Twelve stripes!
+
+59
+00:02:29,122 --> 00:02:29,856
+A long,
+
+60
+00:02:29,856 --> 00:02:31,471
+long rainbow scarf!
+
+61
+00:02:33,321 --> 00:02:35,318
+Here is Pip's old scarf,
+
+62
+00:02:35,318 --> 00:02:38,054
+and here is the new rainbow scarf.
+
+63
+00:02:38,604 --> 00:02:40,082
+Which scarf is long?
+
+64
+00:02:40,082 --> 00:02:41,046
+Point to it!
+
+65
+00:02:43,046 --> 00:02:45,915
+The rainbow scarf is long!
+
+66
+00:02:46,165 --> 00:02:48,911
+Pip's old scarf is short.
+
+67
+00:02:50,761 --> 00:02:53,627
+Stretch your arms out long, like this.
+
+68
+00:02:53,877 --> 00:02:54,742
+Long!
+
+69
+00:02:56,342 --> 00:02:58,301
+Now make them short.
+
+70
+00:02:58,301 --> 00:02:59,067
+Short!
+
+71
+00:03:01,967 --> 00:03:03,790
+Let me try it on!
+
+72
+00:03:03,790 --> 00:03:04,611
+Ta-da!
+
+73
+00:03:05,161 --> 00:03:06,488
+Lulu! It's so long!
+
+74
+00:03:06,488 --> 00:03:08,661
+It goes all the way to the floor!
+
+75
+00:03:09,211 --> 00:03:12,633
+Then I will wrap it round and round.
+
+76
+00:03:12,883 --> 00:03:14,625
+Let's sing!
+
+77
+00:03:16,475 --> 00:03:17,481
+Wrap, wrap,
+
+78
+00:03:17,481 --> 00:03:18,775
+wrap the scarf,
+
+79
+00:03:18,775 --> 00:03:20,573
+round and round we go!
+
+80
+00:03:20,773 --> 00:03:22,043
+Red and yellow,
+
+81
+00:03:22,043 --> 00:03:23,313
+green and blue,
+
+82
+00:03:23,313 --> 00:03:25,076
+warm from head to toe!
+
+83
+00:03:26,776 --> 00:03:27,541
+Hee hee!
+
+84
+00:03:27,541 --> 00:03:29,488
+Where did Lulu's nose go?
+
+85
+00:03:29,738 --> 00:03:31,122
+Can you see it?
+
+86
+00:03:33,122 --> 00:03:34,662
+It's in my scarf!
+
+87
+00:03:34,662 --> 00:03:36,278
+Too much wrapping!
+
+88
+00:03:36,828 --> 00:03:39,828
+Can you roll your arms round and round?
+
+89
+00:03:40,078 --> 00:03:41,270
+Wrap, wrap!
+
+90
+00:03:44,370 --> 00:03:46,219
+Brrr! It's so cold out here,
+
+91
+00:03:46,219 --> 00:03:47,890
+and I don't have a scarf.
+
+92
+00:03:48,440 --> 00:03:51,841
+Pip! My scarf is long enough for two.
+
+93
+00:03:52,391 --> 00:03:55,588
+What can we do with one long scarf?
+
+94
+00:03:55,838 --> 00:03:57,662
+Can you guess?
+
+95
+00:04:00,962 --> 00:04:02,316
+We can share it!
+
+96
+00:04:02,316 --> 00:04:03,243
+Round you,
+
+97
+00:04:03,243 --> 00:04:04,384
+and round me!
+
+98
+00:04:04,934 --> 00:04:06,414
+So warm and cosy!
+
+99
+00:04:06,414 --> 00:04:08,338
+One scarf, two friends!
+
+100
+00:04:08,888 --> 00:04:11,557
+Sharing makes everyone warm.
+
+101
+00:04:11,807 --> 00:04:14,089
+I'm so proud of you.
+
+102
+00:04:15,939 --> 00:04:17,547
+Ooh! A rainbow scarf!
+
+103
+00:04:17,547 --> 00:04:19,423
+What colours can you see?
+
+104
+00:04:21,423 --> 00:04:24,462
+Red, orange, yellow, green, blue, purple!
+
+105
+00:04:25,012 --> 00:04:28,262
+Quack! It's like a rainbow in the snow!
+
+106
+00:04:30,112 --> 00:04:31,118
+Wrap, wrap,
+
+107
+00:04:31,118 --> 00:04:32,413
+wrap the scarf,
+
+108
+00:04:32,413 --> 00:04:34,210
+round and round we go!
+
+109
+00:04:34,410 --> 00:04:35,460
+Red and yellow,
+
+110
+00:04:35,460 --> 00:04:36,510
+green and blue,
+
+111
+00:04:36,510 --> 00:04:37,968
+warm from head to toe!
+
+112
+00:04:38,268 --> 00:04:39,243
+Click, clack,
+
+113
+00:04:39,243 --> 00:04:40,279
+knit a stripe,
+
+114
+00:04:40,279 --> 00:04:42,047
+a rainbow long and bright!
+
+115
+00:04:42,247 --> 00:04:44,635
+Share it with a friend you love,
+
+116
+00:04:44,635 --> 00:04:46,613
+and hug it snug and tight!
+
+117
+00:04:47,013 --> 00:04:49,820
+Give yourself a big, snug hug!
+
+118
+00:04:52,920 --> 00:04:54,036
+One more time!
+
+119
+00:04:54,036 --> 00:04:54,955
+Wrap, wrap,
+
+120
+00:04:54,955 --> 00:04:56,136
+wrap the scarf,
+
+121
+00:04:56,136 --> 00:04:57,777
+round and round we go!
+
+122
+00:04:58,077 --> 00:04:59,127
+Red and yellow,
+
+123
+00:04:59,127 --> 00:05:00,176
+green and blue,
+
+124
+00:05:00,176 --> 00:05:01,634
+warm from head to toe!
+
+125
+00:05:02,634 --> 00:05:06,502
+Share with a friend and subscribe to Honey Bunny Kidz!
+
+126
+00:05:07,102 --> 00:05:08,068
+Next time,
+
+127
+00:05:08,068 --> 00:05:11,112
+Pip Puppy plays in a jingle bell band.
+
+128
+00:05:11,362 --> 00:05:14,192
+Bang! Who is playing the pot drum?
+
+129
+00:05:14,792 --> 00:05:16,009
+Bye bye, friends!
+
+130
+00:05:16,009 --> 00:05:18,503
+See you next time on Honey Bunny Kidz!

@@ -8022,3 +8022,405 @@ def morning_lump(eyes="open", m=0, h=150):
 
 
 CHARS["morning_lump"] = dict(fn=morning_lump, kw=dict(), h=0.20)
+
+
+# ---------------------------------------------------------------- ep051: Pip Puppy and Lulu's Rainbow Scarf
+RAINBOW = ["red", "orange", "yellow", "green", "blue", "purple"]
+YARN_COLS = {"red": ((236, 78, 86, 255), (200, 50, 62, 255)), "orange": ((255, 156, 60, 255), (225, 120, 30, 255)),
+             "yellow": ((255, 214, 70, 255), (225, 178, 30, 255)), "green": ((100, 196, 110, 255), (60, 155, 75, 255)),
+             "blue": ((88, 150, 238, 255), (55, 110, 205, 255)), "purple": ((170, 120, 230, 255), (130, 85, 195, 255))}
+
+
+def _stripe_band(d, pts, width, seg, start=0, cols=None, ol=True):
+    """Thick polyline whose colour changes every `seg` px along its length (rainbow knit stripes)."""
+    cols = cols or RAINBOW
+    if ol:
+        d.line(pts, fill=OUT, width=int(width + 14), joint="curve")
+        for (x, y) in (pts[0], pts[-1]):
+            E(d, x, y, (width + 14) / 2, (width + 14) / 2, OUT, w=0)
+    dist = 0.0
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, y1 - y0)
+        steps = max(1, int(L / 6))
+        for k in range(steps):
+            t0, t1 = k / steps, (k + 1) / steps
+            dd = dist + L * (t0 + t1) / 2
+            c = YARN_COLS[cols[(int(dd // seg) + start) % len(cols)]][0]
+            d.line([(x0 + (x1 - x0) * t0, y0 + (y1 - y0) * t0), (x0 + (x1 - x0) * t1 + (x1 - x0) / L * 1.5,
+                    y0 + (y1 - y0) * t1 + (y1 - y0) / L * 1.5)], fill=c, width=int(width))
+        dist += L
+    for (x, y), c in ((pts[0], cols[start % len(cols)]),):
+        E(d, x, y, width / 2, width / 2, YARN_COLS[c][0], w=0)
+    last = cols[(int(dist // seg) + start) % len(cols)]
+    E(d, pts[-1][0], pts[-1][1], width / 2, width / 2, YARN_COLS[last][0], w=0)
+
+
+def _fringe(d, x, y, dx, dy, n, span, col):
+    """little yarn tassels: n strands starting along a short edge, pointing (dx, dy)."""
+    for k in range(n):
+        t = (k - (n - 1) / 2) / max(1, n - 1)
+        bx, by = x + (-dy) * span * t, y + dx * span * t
+        d.line([(bx, by), (bx + dx * 46, by + dy * 46)], fill=OUT, width=15)
+        d.line([(bx, by), (bx + dx * 44, by + dy * 44)], fill=col, width=9)
+
+
+def yarn_ball(eyes="open", m=0, h=150, col="red", face=True):
+    """ep051: a round ball of knitting yarn with wound strands, a loose tail and a tiny smile."""
+    W = H = 420
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    c, dk = YARN_COLS[col]
+    d.line([(300, 330), (350, 380), (410, 372)], fill=OUT, width=16, joint="curve")
+    d.line([(300, 330), (350, 380), (410, 372)], fill=c, width=9, joint="curve")
+    E(d, 200, 210, 165, 160, c, w=9)
+    for k in range(-3, 4):
+        d.arc([70 + k * 12, 70 - k * 22, 330 + k * 12, 350 + k * 22], 200, 330, fill=dk, width=8)
+    for k in range(-2, 3):
+        d.arc([60 - k * 20, 90 + k * 14, 340 - k * 20, 330 + k * 14], 20, 150, fill=dk, width=7)
+    if face:
+        E(d, 160, 215, 14, 18, (45, 32, 40, 255), w=0)
+        E(d, 240, 215, 14, 18, (45, 32, 40, 255), w=0)
+        E(d, 165, 209, 5, 5, (255, 255, 255, 255), w=0)
+        E(d, 245, 209, 5, 5, (255, 255, 255, 255), w=0)
+        d.arc([175, 230, 225, 270], 20, 160, fill=(45, 32, 40, 255), width=7)
+        E(d, 125, 250, 18, 10, (255, 160, 190, 190), w=0)
+        E(d, 275, 250, 18, 10, (255, 160, 190, 190), w=0)
+    return finish(im, (h, h))
+
+
+def yarn_basket(eyes="open", m=0, h=150):
+    """ep051: a round wicker basket full of six yarn balls (rainbow colours)."""
+    W, H = 760, 560
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    for (col, x, y, s) in (("purple", 200, 120, 210), ("green", 380, 90, 220), ("blue", 560, 125, 210),
+                           ("red", 260, 200, 220), ("yellow", 480, 200, 220), ("orange", 380, 230, 200)):
+        b = yarn_ball(col=col, h=s, face=False)
+        im.alpha_composite(b, (int(x - s / 2), int(y - s / 2 + 60)))
+    d = ImageDraw.Draw(im)
+    d.polygon([(70, 290), (690, 290), (620, 545), (140, 545)], fill=(214, 160, 100, 255), outline=OUT, width=8)
+    for k in range(1, 4):
+        y = 290 + k * 64
+        d.line([(70 + k * 18, y), (690 - k * 18, y)], fill=(180, 125, 75, 255), width=6)
+    for x in range(120, 680, 60):
+        d.line([(x, 296), (x + (380 - x) * 0.12, 540)], fill=(190, 135, 85, 255), width=5)
+    d.rounded_rectangle([50, 270, 710, 310], 20, fill=(230, 180, 120, 255), outline=OUT, width=8)
+    return finish(im, (int(h * W / H), h))
+
+
+def scarf_knit(eyes="open", m=0, h=150, n=6, needles=True, fringe=False, total=12):
+    """ep051: the rainbow scarf lying flat (horizontal). n stripes in rainbow order (red, orange, yellow, green,
+    blue, purple, then again) drawn from the LEFT on a fixed canvas, so the scarf 'grows' to the right as
+    n goes up. needles=True: two wooden knitting needles with round pink knobs at the growing end.
+    fringe=True: yarn tassels at both ends (finished scarf)."""
+    SW = 96
+    W, H = SW * total + 260, 330
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    x0, y0, y1 = 70, 95, 275
+    if n > 0:
+        x1 = x0 + SW * n
+        d.rounded_rectangle([x0 - 7, y0 - 7, x1 + 7, y1 + 7], 18, fill=OUT)
+        for k in range(n):
+            c, dk = YARN_COLS[RAINBOW[k % 6]]
+            d.rectangle([x0 + k * SW, y0, x0 + (k + 1) * SW, y1], fill=c)
+            for yy in range(y0 + 14, y1 - 6, 30):   # little knit 'v' stitches
+                for xx in range(x0 + k * SW + 14, x0 + (k + 1) * SW - 10, 34):
+                    d.line([(xx, yy), (xx + 9, yy + 14), (xx + 18, yy)], fill=dk, width=5)
+        if fringe:
+            col0 = YARN_COLS[RAINBOW[0]][0]
+            _fringe(d, x0 - 4, (y0 + y1) / 2, -1, 0, 6, (y1 - y0) * 0.86, col0)
+            colN = YARN_COLS[RAINBOW[(n - 1) % 6]][0]
+            _fringe(d, x1 + 4, (y0 + y1) / 2, 1, 0, 6, (y1 - y0) * 0.86, colN)
+    else:
+        x1 = x0
+    if needles:
+        nx = x1 + 10
+        for (dx, a) in ((-10, 12), (12, -12)):
+            r = math.radians(a)
+            top = (nx + dx + math.sin(r) * 150, 40)
+            bot = (nx + dx - math.sin(r) * 140, 318)
+            d.line([top, bot], fill=OUT, width=24)
+            d.line([top, bot], fill=(222, 178, 120, 255), width=13)
+            E(d, top[0], top[1], 24, 24, (255, 150, 185, 255), w=6)
+        if n > 0:
+            c = YARN_COLS[RAINBOW[(n - 1) % 6]][0]
+            d.line([(x1, (y0 + y1) / 2), (nx + 70, 300), (nx + 140, 320)], fill=OUT, width=15, joint="curve")
+            d.line([(x1, (y0 + y1) / 2), (nx + 70, 300), (nx + 140, 320)], fill=c, width=8, joint="curve")
+    return finish(im, (int(h * W / H), h))
+
+
+def scarf_short(eyes="open", m=0, h=150):
+    """ep051: Pip's little old scarf (too short now): blue with two white stripes, lying flat."""
+    W, H = 560, 330
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    BLUE = (95, 155, 235, 255)
+    d.rounded_rectangle([63, 88, 497, 282], 18, fill=OUT)
+    d.rectangle([70, 95, 490, 275], fill=BLUE)
+    for xx in (190, 370):
+        d.rectangle([xx - 16, 95, xx + 16, 275], fill=(255, 255, 255, 255))
+    _fringe(d, 66, 185, -1, 0, 5, 150, BLUE)
+    _fringe(d, 494, 185, 1, 0, 5, 150, BLUE)
+    return finish(im, (int(h * W / H), h))
+
+
+def pup_tangle(eyes="open", m=0, h=400):
+    """ep051 funny cold open: Pip all tangled up in red and blue yarn (strands round his ears, tummy and legs),
+    a red yarn ball by his foot."""
+    im = puppy(eyes=eyes, m=m, h=1000)
+    im = im.resize((900, 1000), Image.LANCZOS) if im.size != (900, 1000) else im.copy()
+    d = ImageDraw.Draw(im)
+    R, B = YARN_COLS["red"][0], YARN_COLS["blue"][0]
+    strands = [
+        (R, [(120, 240), (260, 270), (420, 255), (600, 280), (780, 250)]),
+        (B, [(150, 440), (260, 600), (450, 650), (640, 610), (760, 480)]),
+        (R, [(250, 700), (400, 760), (560, 690), (700, 760)]),
+        (B, [(260, 640), (380, 860), (520, 900), (650, 820)]),
+        (R, [(330, 900), (420, 990), (560, 960)]),
+        (B, [(110, 250), (170, 470), (300, 640)]),
+    ]
+    for col, pts in strands:
+        d.line(pts, fill=OUT, width=20, joint="curve")
+        d.line(pts, fill=col, width=11, joint="curve")
+    big = Image.new("RGBA", (1100, 1000), (0, 0, 0, 0))
+    big.alpha_composite(im, (0, 0))
+    ball = yarn_ball(col="red", h=210, face=False)
+    big.alpha_composite(ball, (820, 780))
+    d = ImageDraw.Draw(big)
+    d.line([(560, 960), (700, 940), (840, 900)], fill=OUT, width=20, joint="curve")
+    d.line([(560, 960), (700, 940), (840, 900)], fill=R, width=11, joint="curve")
+    W, H = big.size
+    return finish(big, (int(h * W / H), h))
+
+
+def pup_short(eyes="open", m=0, h=400):
+    """ep051: Pip trying on his little old blue scarf - it is too short: it only reaches across the front
+    of his neck and the two ends stick out, they can't tie (with little 'too short!' motion marks)."""
+    im = puppy(eyes=eyes, m=m, h=1000)
+    im = im.resize((900, 1000), Image.LANCZOS) if im.size != (900, 1000) else im.copy()
+    d = ImageDraw.Draw(im)
+    BLUE = (95, 155, 235, 255)
+    d.rounded_rectangle([330, 600, 570, 676], 30, fill=BLUE, outline=OUT, width=8)
+    for xx in (400, 500):
+        d.line([(xx, 606), (xx, 670)], fill=(255, 255, 255, 255), width=18)
+    for side in (-1, 1):
+        x = 450 + side * 118
+        d.polygon([(x, 610), (x + side * 70, 590), (x + side * 80, 650), (x, 668)], fill=BLUE, outline=OUT, width=7)
+        for k in range(3):   # little 'can't reach' motion marks
+            d.arc([x + side * 95 - 30, 590 + k * 26, x + side * 95 + 30, 620 + k * 26],
+                  -60 if side > 0 else 120, 60 if side > 0 else 240, fill=OUT, width=6)
+    return finish(im, (int(h * 0.9), h))
+
+
+def lamb_scarf(eyes="open", m=0, h=400, wrap=False):
+    """ep051: Lulu wearing the new long rainbow scarf. wrap=False: wound once round her neck with two very
+    long stripy ends hanging down to the floor and curling along it (it's SO long!). wrap=True: funny - the
+    scarf wound round and round up over her mouth and nose, only her eyes peek out."""
+    base = lamb(eyes=eyes, m=m, h=1000)
+    base = base.resize((900, 1000), Image.LANCZOS) if base.size != (900, 1000) else base
+    W, H = 1200, 1000
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    im.alpha_composite(base, (150, 0))
+    d = ImageDraw.Draw(im)
+    cx = 600
+    if not wrap:
+        _stripe_band(d, [(cx - 200, 640), (cx + 200, 640)], 92, 70)
+        _stripe_band(d, [(cx + 60, 650), (cx + 90, 800), (cx + 70, 940), (cx + 150, 975), (cx + 420, 975)], 80, 70, start=2)
+        _fringe(d, cx + 460, 975, 1, 0, 5, 70, YARN_COLS["purple"][0])
+        _stripe_band(d, [(cx - 70, 650), (cx - 110, 800), (cx - 80, 940), (cx - 160, 975), (cx - 430, 975)], 80, 70, start=4)
+        _fringe(d, cx - 470, 975, -1, 0, 5, 70, YARN_COLS["red"][0])
+    else:
+        _stripe_band(d, [(cx + 60, 650), (cx + 100, 820), (cx + 160, 930), (cx + 330, 975)], 78, 70, start=3)
+        _fringe(d, cx + 370, 975, 1, 0, 5, 70, YARN_COLS["blue"][0])
+        for k, (yy, ww) in enumerate(((660, 215), (600, 235), (545, 235), (490, 222))):
+            _stripe_band(d, [(cx - ww, yy), (cx + ww, yy)], 74, 64, start=k * 2)
+    return finish(im, (int(h * W / H), h))
+
+
+def scarf_pair(eyes="open", m=0, h=400):
+    """ep051 twist: Lulu (left) and Pip (right) sharing ONE long rainbow scarf: round Lulu's neck, a cosy swag
+    across, round Pip's neck, ends hanging. Same sprite for both voices (pipnlulu_scarf = Pip talks,
+    lulunpip_scarf = Lulu talks)."""
+    W, H = 1720, 1000
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    lam = lamb(eyes=eyes, m=m, h=1000)
+    pup = puppy(eyes=eyes, m=m, h=1000)
+    im.alpha_composite(lam, (40, 0))
+    im.alpha_composite(pup, (W - pup.width - 40, 0))
+    d = ImageDraw.Draw(im)
+    lx = 40 + 450
+    px = W - pup.width - 40 + 450
+    _stripe_band(d, [(lx - 70, 655), (lx - 100, 820), (lx - 60, 930)], 74, 70, start=4)
+    _fringe(d, lx - 60, 965, 0, 1, 5, 60, YARN_COLS["green"][0])
+    _stripe_band(d, [(lx - 200, 640), (lx + 190, 640), (lx + 260, 690), ((lx + px) / 2, 735),
+                     (px - 260, 690), (px - 190, 636), (px + 190, 636)], 88, 70)
+    _stripe_band(d, [(px + 70, 650), (px + 110, 800), (px + 80, 900)], 74, 70, start=1)
+    _fringe(d, px + 80, 935, 0, 1, 5, 60, YARN_COLS["blue"][0])
+    for (x, y) in ((lx - 210, 560), (px + 220, 560)):   # little warm hearts
+        d.polygon(_heart_pts(x, y, 30), fill=(255, 130, 160, 255), outline=OUT, width=4)
+    return finish(im, (int(h * W / H), h))
+
+
+def _knit_nook(W, H, ground, rnd):
+    """ep051: Mama's cosy knitting corner on a snowy afternoon: rose-peach wall with a soft knit-stitch
+    pattern, a big window onto the snowy garden (pines, snowy hill, falling-snow dots), soft lilac curtains,
+    a cubby shelf of yarn balls left, a string of little knitted bunting flags, Mama's teal armchair far
+    right with a yarn basket, a floor lamp left, wooden floor and a low round-edged wooden table
+    front-centre: props stand ON it at y=0.74 landscape (x 0.36-0.64) / y=0.64 vertical (x 0.22-0.78).
+    Friends stand beside it (landscape x<=0.2 / >=0.72; vertical 0.17 / 0.83 scale 0.64)."""
+    L = W > H
+    im = grad(W, H, (255, 222, 214), (255, 236, 222))
+    d = ImageDraw.Draw(im)
+    sx, sy = int(W * (0.045 if L else 0.08)), int(H * 0.05)
+    for yy in range(sy // 2, int(H * ground), sy):
+        for xx in range((yy // sy) % 2 * sx // 2, W, sx):
+            d.line([(xx - 9, yy - 6), (xx, yy + 6), (xx + 9, yy - 6)], fill=(250, 200, 196), width=4)
+    # wainscot
+    wy = H * (ground - (0.16 if L else 0.10))
+    d.rectangle([0, wy, W, H * ground], fill=(200, 226, 214))
+    d.rectangle([0, wy - 8, W, wy + 6], fill=(255, 250, 244), outline=OUT, width=3)
+    # window with snowy garden
+    wx0, wx1 = W * (0.30 if L else 0.15), W * (0.70 if L else 0.85)
+    wy0, wy1 = H * (0.13 if L else 0.15), H * (0.52 if L else 0.40)
+    d.rounded_rectangle([wx0 - 16, wy0 - 16, wx1 + 16, wy1 + 16], 24, fill=(255, 250, 240), outline=OUT, width=6)
+    sw, sh = int(wx1 - wx0), int(wy1 - wy0)
+    sky = grad(sw, sh, (176, 196, 246), (236, 228, 250))
+    sd = ImageDraw.Draw(sky)
+    hills(sd, sw, sh, 0.70, 0.07, (246, 248, 255), 7)
+    sd.rectangle([0, sh * 0.80, sw, sh], fill=(250, 252, 255))
+    for k, px in enumerate((0.12, 0.26, 0.82)):
+        bx, base, s = sw * px, sh * (0.78 + 0.02 * k), sh * (0.30 if k != 1 else 0.24)
+        for j in range(3):
+            yy = base - s * (0.25 + j * 0.28)
+            ww = s * (0.36 - j * 0.09)
+            sd.polygon([(bx - ww, yy + s * 0.18), (bx + ww, yy + s * 0.18), (bx, yy - s * 0.2)], fill=(110, 170, 140))
+            sd.polygon([(bx - ww * 0.6, yy - s * 0.02), (bx + ww * 0.6, yy - s * 0.02), (bx, yy - s * 0.2)], fill=(255, 255, 255))
+    for i in range(int(40 * sw * sh / (770 * 420))):
+        x, y = rnd.uniform(0, sw), rnd.uniform(0, sh * 0.9)
+        r = rnd.uniform(3, 6)
+        sd.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255))
+    im.alpha_composite(sky, (int(wx0), int(wy0)))
+    d = ImageDraw.Draw(im)
+    d.line([((wx0 + wx1) / 2, wy0), ((wx0 + wx1) / 2, wy1)], fill=(255, 250, 240), width=12)
+    d.line([(wx0, (wy0 + wy1) / 2), (wx1, (wy0 + wy1) / 2)], fill=(255, 250, 240), width=12)
+    d.rounded_rectangle([wx0 - 26, wy1 + 4, wx1 + 26, wy1 + 30], 8, fill=(220, 170, 125), outline=OUT, width=4)
+    for side in (0, 1):   # lilac curtains
+        cx = wx0 - W * 0.04 if side == 0 else wx1 + W * 0.04
+        cw = W * (0.035 if L else 0.05)
+        d.rounded_rectangle([cx - cw, wy0 - 30, cx + cw, wy1 + 50], 30, fill=(200, 175, 240), outline=OUT, width=5)
+        for k in range(1, 3):
+            d.line([(cx - cw + k * cw * 2 / 3, wy0 - 20), (cx - cw + k * cw * 2 / 3, wy1 + 40)], fill=(180, 152, 225), width=4)
+    d.rounded_rectangle([wx0 - W * 0.09, wy0 - 46, wx1 + W * 0.09, wy0 - 24], 10, fill=(200, 150, 110), outline=OUT, width=4)
+    # knitted bunting across the top
+    by0 = H * (0.045 if L else 0.06)
+    pts = [(x, by0 + math.sin(x / W * math.pi) * H * 0.03) for x in range(0, W + 1, 20)]
+    d.line(pts, fill=(150, 110, 90), width=4)
+    nflag = 11 if L else 6
+    for k in range(nflag):
+        fx = W * (k + 0.5) / nflag
+        fy = by0 + math.sin(fx / W * math.pi) * H * 0.03
+        fw, fh = W * (0.022 if L else 0.04), H * (0.05 if L else 0.035)
+        c, dk = YARN_COLS[RAINBOW[k % 6]]
+        d.polygon([(fx - fw, fy), (fx + fw, fy), (fx, fy + fh)], fill=c, outline=OUT, width=3)
+        d.line([(fx - fw * 0.4, fy + fh * 0.25), (fx, fy + fh * 0.5), (fx + fw * 0.4, fy + fh * 0.25)], fill=dk, width=3)
+    # cubby shelf with yarn balls (left wall)
+    shx0, shx1 = W * (0.03 if L else 0.03), W * (0.20 if L else 0.13)
+    shy0, shy1 = H * (0.16 if L else 0.47), H * (0.46 if L else 0.62)
+    if L:
+        d.rounded_rectangle([shx0, shy0, shx1, shy1], 10, fill=(214, 166, 118), outline=OUT, width=5)
+        cols = [["red", "yellow"], ["blue", "green"], ["purple", "orange"]]
+        rh = (shy1 - shy0) / 3
+        for r in range(3):
+            y0c = shy0 + r * rh
+            d.rounded_rectangle([shx0 + 12, y0c + 10, shx1 - 12, y0c + rh - 6], 8, fill=(240, 205, 160))
+            for c in range(2):
+                bx = shx0 + (shx1 - shx0) * (0.3 + 0.4 * c)
+                bs = int(min(rh * 0.78, (shx1 - shx0) * 0.38))
+                b = yarn_ball(col=cols[r][c], h=bs, face=False)
+                im.alpha_composite(b, (int(bx - bs / 2), int(y0c + rh - 6 - bs)))
+        d = ImageDraw.Draw(im)
+    # floor
+    d.rectangle([0, H * ground, W, H], fill=(225, 180, 135))
+    for k in range(1, 6):
+        yy = H * ground + (H - H * ground) * k / 6
+        d.line([(0, yy), (W, yy)], fill=(205, 158, 115), width=3)
+    # Mama's teal armchair + yarn basket (far right, landscape only)
+    if L:
+        ax = W * 0.90
+        d.rounded_rectangle([ax - W * 0.075, H * 0.50, ax + W * 0.075, H * 0.74], 50, fill=(90, 180, 175), outline=OUT, width=6)
+        d.rounded_rectangle([ax - W * 0.10, H * 0.62, ax + W * 0.10, H * 0.84], 40, fill=(110, 196, 190), outline=OUT, width=6)
+        for s in (-1, 1):
+            d.rounded_rectangle([ax + s * W * 0.10 - W * 0.022, H * 0.60, ax + s * W * 0.10 + W * 0.022, H * 0.84], 30,
+                                fill=(90, 180, 175), outline=OUT, width=6)
+        d.rounded_rectangle([ax - W * 0.07, H * 0.64, ax + W * 0.07, H * 0.70], 20, fill=(255, 205, 160), outline=OUT, width=4)
+        for s in (-1, 1):
+            d.rectangle([ax + s * W * 0.085 - 8, H * 0.84, ax + s * W * 0.085 + 8, H * ground + 6], fill=(150, 100, 70), outline=OUT, width=3)
+    # floor lamp (left)
+    lx = W * (0.24 if L else 0.08)
+    if L:
+        d.line([(lx, H * 0.30), (lx, H * ground)], fill=(150, 110, 90), width=10)
+        d.ellipse([lx - 40, H * ground - 14, lx + 40, H * ground + 10], fill=(150, 110, 90), outline=OUT, width=3)
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(glow).ellipse([lx - 110, H * 0.22, lx + 110, H * 0.40], fill=(255, 240, 170, 110))
+        im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(30)))
+        d = ImageDraw.Draw(im)
+        d.polygon([(lx - 70, H * 0.32), (lx + 70, H * 0.32), (lx + 45, H * 0.22), (lx - 45, H * 0.22)], fill=(255, 226, 140), outline=OUT, width=5)
+    # low table front-centre (top at y=0.74 landscape / 0.64 vertical)
+    ty = H * (0.74 if L else 0.64)
+    tx0, tx1 = W * (0.33 if L else 0.18), W * (0.67 if L else 0.82)
+    for lgx in (tx0 + 30, tx1 - 30):
+        d.rectangle([lgx - 14, ty, lgx + 14, H * (ground + 0.08)], fill=(185, 130, 90), outline=OUT, width=4)
+    d.rounded_rectangle([tx0, ty - 6, tx1, ty + H * 0.03], 14, fill=(210, 160, 110), outline=OUT, width=5)
+    d.rounded_rectangle([tx0 + 30, ty - 4, tx1 - 30, ty + 8], 6, fill=(255, 236, 240))
+    return im
+
+
+_background_base12 = background
+
+
+def background(kind, W, H):
+    if kind == "knit_nook":
+        return _knit_nook(W, H, 0.86 if W > H else 0.74, random.Random(51)), None, []
+    return _background_base12(kind, W, H)
+
+
+CHARS.update({
+    "yarn_basket": dict(fn=yarn_basket, kw=dict(), h=0.12),
+    "scarf_short": dict(fn=scarf_short, kw=dict(), h=0.06),
+    "scarf_rainbow": dict(fn=scarf_knit, kw=dict(n=12, needles=False, fringe=True), h=0.06),
+    "pip_tangle": dict(fn=pup_tangle, kw=dict(), h=0.40),
+    "pip_short": dict(fn=pup_short, kw=dict(), h=0.40),
+    "lulu_long": dict(fn=lamb_scarf, kw=dict(), h=0.40),
+    "lulu_wrap": dict(fn=lamb_scarf, kw=dict(wrap=True), h=0.40),
+    "pipnlulu_scarf": dict(fn=scarf_pair, kw=dict(), h=0.40),
+    "lulunpip_scarf": dict(fn=scarf_pair, kw=dict(), h=0.40),
+})
+for _c in RAINBOW:
+    CHARS["yarn_" + _c] = dict(fn=yarn_ball, kw=dict(col=_c), h=0.08)
+for _n in range(13):
+    CHARS["scarf_k%d" % _n] = dict(fn=scarf_knit, kw=dict(n=_n), h=0.06)
+
+
+def scarf_quiz(eyes="open", m=0, h=150, n=3):
+    """ep051 thumbnail/quiz prop: n rainbow stripes then one empty dashed stripe with a big '?' (what's next?)."""
+    base = scarf_knit(n=n, needles=False, total=n + 1, h=330)
+    W, H = base.size
+    d = ImageDraw.Draw(base)
+    x0 = 70 + 96 * n + 14
+    x1 = x0 + 96
+    for yy in range(95, 275, 26):
+        d.line([(x0, yy), (x0, yy + 14)], fill=OUT, width=6)
+        d.line([(x1, yy), (x1, yy + 14)], fill=OUT, width=6)
+    for xx in range(int(x0), int(x1), 26):
+        d.line([(xx, 95), (xx + 14, 95)], fill=OUT, width=6)
+        d.line([(xx, 275), (xx + 14, 275)], fill=OUT, width=6)
+    from PIL import ImageFont
+    try:
+        f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 150)
+    except Exception:
+        f = ImageFont.load_default()
+    d.text(((x0 + x1) / 2, 185), "?", font=f, fill=(255, 255, 255, 255), anchor="mm", stroke_width=10, stroke_fill=OUT)
+    return finish(base, (int(h * W / H), h))
+
+
+CHARS["scarf_q3"] = dict(fn=scarf_quiz, kw=dict(n=3), h=0.06)

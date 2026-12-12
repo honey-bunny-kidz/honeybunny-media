@@ -1,0 +1,916 @@
+{
+ "id": "ep051",
+ "title": "Pip Puppy and Lulu's Rainbow Scarf",
+ "thumbnail": {
+  "text": "One Scarf, Two Friends?!",
+  "badge": "Learn Colours",
+  "bg": "knit_nook",
+  "cast": [
+   {
+    "id": "pipnlulu_scarf",
+    "mouth": 2,
+    "x": 0.68,
+    "scale": 1.05
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip_tangle",
+     "x": 0.72
+    },
+    {
+     "id": "yarn_basket",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_tangle",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu",
+     "text": "Tangle, tangle! Oh my! Who is stuck in the yarn? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_tangle",
+     "text": "It's me, Pip! I'm all tangled up! Hee hee!"
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Rainbow Scarf"
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip_tangle",
+     "x": 0.72
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_basket",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_tangle",
+     "text": "I wanted to help Mama knit. Now I can't move!"
+    },
+    {
+     "who": "mama",
+     "text": "Silly Pip! Stand still. Twirl, twirl, twirl."
+    },
+    {
+     "who": "lulu",
+     "text": "Can you twirl your finger like Mama? Twirl, twirl!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_red",
+     "x": 0.45,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "yarn_blue",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Free! Thank you, Mama!"
+    },
+    {
+     "who": "mama",
+     "text": "When you're stuck, ask for help. That's what friends do."
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip_short",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Brrr! I want to play in the snow, but my neck feels chilly."
+    },
+    {
+     "who": "pip_short",
+     "text": "And look! My old scarf is too short now. It won't go round!"
+    },
+    {
+     "who": "mama",
+     "text": "You grew, Pip! I know! Let's knit a new scarf. A rainbow scarf!"
+    },
+    {
+     "who": "lulu",
+     "text": "A rainbow scarf! Yay!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_red",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_orange",
+     "x": 0.422,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_yellow",
+     "x": 0.474,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_green",
+     "x": 0.526,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_blue",
+     "x": 0.578,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_purple",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, we need yarn. Look at all the colours!"
+    },
+    {
+     "who": "lulu",
+     "text": "Red, orange, yellow, green, blue and purple. Say them with me!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip",
+     "text": "Which ball is green? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_red",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_orange",
+     "x": 0.422,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_yellow",
+     "x": 0.474,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_green",
+     "x": 0.526,
+     "y": 0.74,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "yarn_blue",
+     "x": 0.578,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_purple",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "This one! Green, like the pine trees!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now I knit. Click, clack, click, clack!",
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "knit",
+     "dur": 1.6
+    },
+    {
+     "who": "pip",
+     "text": "The first stripe is red!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_q3",
+     "x": 0.53,
+     "y": 0.74,
+     "scale": 3.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knit",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu",
+     "text": "Red, orange, yellow...",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "What colour comes next? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k4",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Green! It's a rainbow pattern!"
+    },
+    {
+     "who": "mama",
+     "text": "Then blue, and purple.",
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "knit",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k6",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's count the stripes. Count with us!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, four, five, six!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip",
+     "text": "Six stripes! Show me six fingers!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k9",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look! Red, orange, yellow again!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "What comes after yellow? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Green! You know the pattern!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k12",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knit",
+     "dur": 1.2
+    },
+    {
+     "who": "mama",
+     "text": "Blue, purple, and done! Finished!"
+    },
+    {
+     "who": "lulu",
+     "text": "Wow! Twelve stripes! A long, long rainbow scarf!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_short",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.8
+    },
+    {
+     "id": "scarf_rainbow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is Pip's old scarf, and here is the new rainbow scarf."
+    },
+    {
+     "who": "pip",
+     "text": "Which scarf is long? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "The rainbow scarf is long! Pip's old scarf is short."
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_short",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.8
+    },
+    {
+     "id": "scarf_rainbow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Stretch your arms out long, like this. Long!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu",
+     "text": "Now make them short. Short!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_long",
+     "x": 0.2
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_long",
+     "text": "Let me try it on! Ta-da!"
+    },
+    {
+     "who": "pip",
+     "text": "Lulu! It's so long! It goes all the way to the floor!"
+    },
+    {
+     "who": "lulu_long",
+     "text": "Then I will wrap it round and round. Let's sing!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_long",
+     "x": 0.2
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_long",
+     "text": "Wrap, wrap, wrap the scarf, round and round we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_long",
+     "text": "Red and yellow, green and blue, warm from head to toe!",
+     "pause": 0.4
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_wrap",
+     "x": 0.2
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Hee hee! Where did Lulu's nose go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_wrap",
+     "text": "It's in my scarf! Too much wrapping!"
+    },
+    {
+     "who": "pip",
+     "text": "Can you roll your arms round and round? Wrap, wrap!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.16
+    },
+    {
+     "id": "lulu_long",
+     "x": 0.4
+    },
+    {
+     "id": "pip_shiver",
+     "x": 0.64
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_shiver",
+     "text": "Brrr! It's so cold out here, and I don't have a scarf."
+    },
+    {
+     "who": "lulu_long",
+     "text": "Pip! My scarf is long enough for two."
+    },
+    {
+     "who": "lulu_long",
+     "text": "What can we do with one long scarf? Can you guess?",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.52,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_scarf",
+     "text": "We can share it! Round you, and round me!"
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "So warm and cosy! One scarf, two friends!"
+    },
+    {
+     "who": "mama",
+     "text": "Sharing makes everyone warm. I'm so proud of you."
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.48
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Ooh! A rainbow scarf! What colours can you see?",
+     "pause": 2.0
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Red, orange, yellow, green, blue, purple!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Quack! It's like a rainbow in the snow!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.48
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_scarf",
+     "text": "Wrap, wrap, wrap the scarf, round and round we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Red and yellow, green and blue, warm from head to toe!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Click, clack, knit a stripe, a rainbow long and bright!",
+     "pause": 0.2
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Share it with a friend you love, and hug it snug and tight!",
+     "pause": 0.4
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Give yourself a big, snug hug!",
+     "pause": 1.8
+    }
+   ],
+   "rainbow": true,
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.48
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_scarf",
+     "text": "One more time! Wrap, wrap, wrap the scarf, round and round we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Red and yellow, green and blue, warm from head to toe!",
+     "pause": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy plays in a jingle bell band. Bang! Who is playing the pot drum?",
+     "pause": 0.6
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "tail": 1.0
+  }
+ ]
+}

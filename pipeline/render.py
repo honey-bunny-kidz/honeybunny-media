@@ -21,7 +21,7 @@ for _k, _base in {"honey_berry": "honey", "honey_pj": "honey", "honey_rain": "ho
                   "dotty_beads": "dotty", "lulu_foam": "lulu", "cloudy_light": "cloudy",
                   "pip_muddy": "pip", "pip_bubbly": "pip", "pip_towel": "pip", "pip_pj": "pip",
                   "pip_cosy": "pip", "pip_elbow": "pip", "pip_bighat": "pip", "pip_soapy": "pip", "honey_cosy": "honey",
-                  "lulu_cosy": "lulu", "lulu_flake": "lulu", "lulu_night": "lulu", "lulu_night_flake": "lulu", "pip_snowy": "pip", "dotty_cosy": "dotty", "lulu_hat": "lulu", "lulu_hs": "lulu", "lulu_mitear": "lulu", "lulu_hsm1": "lulu", "lulu_hsm": "lulu", "lulu_winter": "lulu", "pip_shiver": "pip", "pip_wrapped": "pip", "pip_pj_cold": "pip", "pip_sockear": "pip", "pip_onesock": "pip", "pip_socks": "pip", "mimi_socks": "mimi", "mimi_stretch": "mimi", "pip_flakenose": "pip", "pip_nosedrip": "pip", "lulu_mittflake": "lulu", "pip_snowhead": "pip", "robin_puff": "robin", "pip_seedy": "pip", "pip_boots": "pip", "pip_bootswrong": "pip", "pip_bootsnowy": "pip", "pip_sled": "pip", "pip_sled_fast": "pip", "lulu_sled": "lulu", "lulu_sled_stuck": "lulu", "pipnlulu_sled": "pip", "pipnlulu_sled_fast": "pip", "lulunpip_sled": "lulu", "lulunpip_sled_fast": "lulu", "lulu_bowhead": "lulu", "pip_marshnose": "pip", "pip_starhead": "pip", "lulu_bellhat": "lulu", "pip_burrito": "pip", "sammy_nut": "sammy", "sammy_brella": "sammy", "sammy_snowy": "sammy", "sammy_curl": "sammy", "lulu_baker": "lulu", "lulu_floury": "lulu", "lulu_cookiehead": "lulu", "pip_freeze": "pip", "pip_sticker": "pip", "pip_cosy_sticker": "pip", "pip_bedhead": "pip", "pip_stretch": "pip", "pip_morning": "pip", "lulu_stretch": "lulu"}.items():
+                  "lulu_cosy": "lulu", "lulu_flake": "lulu", "lulu_night": "lulu", "lulu_night_flake": "lulu", "pip_snowy": "pip", "dotty_cosy": "dotty", "lulu_hat": "lulu", "lulu_hs": "lulu", "lulu_mitear": "lulu", "lulu_hsm1": "lulu", "lulu_hsm": "lulu", "lulu_winter": "lulu", "pip_shiver": "pip", "pip_wrapped": "pip", "pip_pj_cold": "pip", "pip_sockear": "pip", "pip_onesock": "pip", "pip_socks": "pip", "mimi_socks": "mimi", "mimi_stretch": "mimi", "pip_flakenose": "pip", "pip_nosedrip": "pip", "lulu_mittflake": "lulu", "pip_snowhead": "pip", "robin_puff": "robin", "pip_seedy": "pip", "pip_boots": "pip", "pip_bootswrong": "pip", "pip_bootsnowy": "pip", "pip_sled": "pip", "pip_sled_fast": "pip", "lulu_sled": "lulu", "lulu_sled_stuck": "lulu", "pipnlulu_sled": "pip", "pipnlulu_sled_fast": "pip", "lulunpip_sled": "lulu", "lulunpip_sled_fast": "lulu", "lulu_bowhead": "lulu", "pip_marshnose": "pip", "pip_starhead": "pip", "lulu_bellhat": "lulu", "pip_burrito": "pip", "sammy_nut": "sammy", "sammy_brella": "sammy", "sammy_snowy": "sammy", "sammy_curl": "sammy", "lulu_baker": "lulu", "lulu_floury": "lulu", "lulu_cookiehead": "lulu", "pip_freeze": "pip", "pip_sticker": "pip", "pip_cosy_sticker": "pip", "pip_bedhead": "pip", "pip_stretch": "pip", "pip_morning": "pip", "lulu_stretch": "lulu", "pip_tangle": "pip", "pip_short": "pip", "lulu_long": "lulu", "lulu_wrap": "lulu", "pipnlulu_scarf": "pip", "lulunpip_scarf": "lulu"}.items():
     VOICES[_k] = VOICES[_base]
     if _base in KIDS:
         KIDS.add(_k)
@@ -284,6 +284,13 @@ def sfx(kind, dur=1.8):
         L = min(n, int(0.6 * SR)); tt = np.arange(L) / SR
         fr = 220 + 260 * (1 - np.exp(-tt * 9)) + 40 * np.sin(2 * np.pi * 14 * tt) * np.exp(-tt * 4)
         a[:L] = np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-tt * 4.5) * 0.35
+    elif kind == "knit":  # ep051: soft wooden click-clack of knitting needles, one click every 0.3 s
+        a = np.zeros(n)
+        for k, c0 in enumerate(np.arange(0.05, dur - 0.1, 0.3)):
+            f0 = 1900 if k % 2 == 0 else 1450
+            L = int(0.035 * SR); tt = np.arange(L) / SR
+            w = (np.sin(2 * np.pi * f0 * tt) + 0.5 * np.sin(2 * np.pi * f0 * 2.3 * tt)) * np.exp(-tt * 140) * 0.26
+            s0 = int(c0 * SR); a[s0:s0 + L] += w[: max(0, min(L, n - s0))]
     else:
         raise ValueError(kind)
     fade = int(0.05 * SR)

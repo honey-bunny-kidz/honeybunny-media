@@ -1,0 +1,161 @@
+{
+ "id": "ep051_short3",
+ "title": "Wrap, Wrap! Where Did Lulu Lamb's Nose Go?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Where's Lulu's Nose?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_lane",
+  "cast": [
+   {
+    "id": "lulu_wrap",
+    "mouth": 2
+   },
+   {
+    "id": "pip",
+    "mouth": 2,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_wrap",
+     "x": 0.3,
+     "scale": 0.74
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_wrap",
+     "text": "Wrap, wrap, wrap!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Where did Lulu's nose go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_wrap",
+     "text": "It's in my scarf! Too much wrapping! Hee hee!"
+    }
+   ],
+   "lead": 0.1
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_long",
+     "x": 0.3,
+     "scale": 0.74
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_long",
+     "text": "Let's sing the scarf song! Roll your arms with us!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_long",
+     "x": 0.3,
+     "scale": 0.74
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_long",
+     "text": "Wrap, wrap, wrap the scarf, round and round we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Red and yellow, green and blue, warm from head to toe!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_long",
+     "text": "Can you roll your arms round and round? Wrap, wrap!",
+     "pause": 1.8
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_shiver",
+     "x": 0.5,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_shiver",
+     "text": "Brrr! My neck is cold!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.5,
+     "scale": 0.75,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_scarf",
+     "text": "My scarf is long enough for two. Let's share!"
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "One scarf, two friends! Give yourself a snug hug!",
+     "pause": 1.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true,
+   "tail": 0.8
+  }
+ ]
+}
