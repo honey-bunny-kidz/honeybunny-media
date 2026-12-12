@@ -1,0 +1,265 @@
+{
+ "id": "ep047_short",
+ "title": "Swoosh! Where Did Pip Puppy's Card Go?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Where Did It Go?!",
+  "badge": "Kids Story",
+  "bg": "snowy_owl_tree",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.62
+   },
+   {
+    "id": "card_fly",
+    "scale": 2.4,
+    "x": 0.32,
+    "y": 0.62
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_owl_tree",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.35,
+     "y": 0.405,
+     "scale": 0.45,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "scale": 0.62
+    },
+    {
+     "id": "card_fly",
+     "x": 0.6,
+     "y": 0.6,
+     "scale": 1.1,
+     "move": {
+      "to": 0.37,
+      "to_y": 0.47,
+      "t": 2.0,
+      "delay": 0.3
+     }
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Whoosh!",
+     "pause": 0.2,
+     "sfx": "wind",
+     "dur": 1.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Swoosh! My card flew away! Where did it go? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.35,
+     "y": 0.405,
+     "scale": 0.45,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "scale": 0.62
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "It's my thank-you card for Ollie Owl. I made it with crayons and stickers!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Shh! Ollie is sleeping. Owls sleep in the day."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.35,
+     "y": 0.405,
+     "scale": 0.45,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.35,
+     "y": 0.47,
+     "scale": 0.75
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "scale": 0.62
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Look up! There it is, at Ollie's door!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The wind delivered my card!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.35,
+     "y": 0.405,
+     "scale": 0.45,
+     "glow": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.35,
+     "y": 0.47,
+     "scale": 0.75
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "scale": 0.62
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! A card for me? A moon, stickers, and me!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, Ollie, for singing me a sleepy song!"
+    },
+    {
+     "who": "ollie",
+     "text": "Hoo! Your thank-you makes my heart warm and happy."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.35,
+     "y": 0.405,
+     "scale": 0.45
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.35,
+     "y": 0.47,
+     "scale": 0.75
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "scale": 0.62
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Who will you say thank you to today?",
+     "pause": 1.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

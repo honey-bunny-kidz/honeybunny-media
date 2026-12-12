@@ -1,0 +1,205 @@
+{
+ "id": "ep048_short3",
+ "title": "Stretch Up High with Lulu and Pip!",
+ "thumbnail": {
+  "text": "Stretch Up High!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "morning_room",
+  "cast": [
+   {
+    "id": "lulu_stretch",
+    "mouth": 2
+   },
+   {
+    "id": "pip_stretch"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "morning_dark",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95,
+     "sleep": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "swish",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Swish! Who opened the curtains? Me, Lulu! Wake up, Pip!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Yawn! Good morning, Lulu!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's sing the Hello Morning Song! Do the actions with us!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_stretch",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Hello morning, hello sun! Stretch up high, the day's begun!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Stretch up high! Can you reach?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Wiggle your toes and rub your eyes. Hello, winter morning skies!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Wiggle your toes! Rub your eyes! Can you do it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Open the curtains, swish, swish, swish! Warm socks on, one, two!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_stretch",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "One more big stretch! Reach!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Hello, winter morning!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

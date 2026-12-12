@@ -1,0 +1,289 @@
+{
+ "id": "ep040_short",
+ "title": "Pip Puppy's Winter Window Lights",
+ "thumbnail": {
+  "text": "What Comes Next?",
+  "badge": "Learn Patterns",
+  "bg": "light_window",
+  "cast": [
+   {
+    "id": "pip",
+    "mouth": 2,
+    "x": 0.5
+   },
+   {
+    "id": "wlight_red_nohang",
+    "scale": 2.6,
+    "x": 0.27,
+    "y": 0.64
+   },
+   {
+    "id": "wlight_yellow_nohang",
+    "scale": 2.6,
+    "x": 0.73,
+    "y": 0.64
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "light_window",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Red, yellow, red... What colour comes next? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Let's see!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "honey",
+     "text": "Yellow! Red, yellow, red, yellow!"
+    },
+    {
+     "who": "pip",
+     "text": "The colours take turns. That's a pattern!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    },
+    {
+     "id": "paperstar_blue",
+     "x": 0.2,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "paperstar_green",
+     "x": 0.4,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "paperstar_blue",
+     "x": 0.6,
+     "y": 0.47,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Now a tricky one! Blue, green, blue...",
+     "pause": 0.3
+    },
+    {
+     "who": "honey",
+     "text": "What colour comes next? Shout it out!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    },
+    {
+     "id": "paperstar_blue",
+     "x": 0.2,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "paperstar_green",
+     "x": 0.4,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "paperstar_blue",
+     "x": 0.6,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "paperstar_green",
+     "x": 0.8,
+     "y": 0.47,
+     "scale": 1.0,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Green! Blue, green, blue, green!"
+    },
+    {
+     "who": "honey",
+     "text": "You found the pattern! Hooray!"
+    },
+    {
+     "who": "pip",
+     "text": "Now let's hang our stars in the window!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "tail": 0.8,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

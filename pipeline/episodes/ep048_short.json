@@ -1,0 +1,172 @@
+{
+ "id": "ep048_short",
+ "title": "Who Is Still in Bed? It's Pip!",
+ "thumbnail": {
+  "text": "Who's Still in Bed?",
+  "badge": "Sing-Along Rhyme",
+  "bg": "morning_dark",
+  "cast": [
+   {
+    "id": "lulu_night",
+    "mouth": 2
+   },
+   {
+    "id": "pip_bedhead"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "morning_dark",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.68,
+     "y": 0.78,
+     "scale": 0.6,
+     "sleep": true
+    },
+    {
+     "id": "morning_lump",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Yawn! Who is still in bed? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Here's a clue. Floppy ears and a waggy tail!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_bedhead",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bedhead",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_bedhead",
+     "text": "It's me, Pip! Good morning!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hee hee! Pip, your fur is sticking up!"
+    },
+    {
+     "who": "pip_bedhead",
+     "text": "A silly bedhead! Pat, pat!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "It's so dark in here. What do we do first? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Open the curtains! Swish, swish, swish!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "y": 0.7,
+     "scale": 0.95,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Hello, sun! Hello, snowy morning!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hello morning, hello sun! Stretch up high, the day's begun!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "ep046_short3",
+ "title": "Cock-a-doodle-doo?! Silly Pip Puppy!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Puppy or Rooster?",
+  "badge": "Bedtime Story",
+  "bg": "winter_evening",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_winter",
+    "flip": true,
+    "mouth": 2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "winter_evening",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Cock-a-doodle-doo!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Who said that? A rooster? No, it's Pip Puppy!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "I'm trying to wake up the sun!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Hee hee! The sun goes to bed early in winter, silly puppy!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Then let's get cosy too! Do it with us!"
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.31,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Stretch up tall like a pine tree! Up, up, up!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Now curl up small like a snowball. Snug!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.31,
+     "scale": 0.45,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Long winter night, cosy and slow,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Moon on the snow, soft lights glow.",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Stretch up high, then curl up tight,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Snuggle down, it's a long winter night.",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

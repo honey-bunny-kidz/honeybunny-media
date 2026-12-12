@@ -1,0 +1,1023 @@
+{
+ "id": "ep043",
+ "title": "Where Did Sammy Hide the Nut? with Pip Puppy",
+ "thumbnail": {
+  "text": "Where's The Nut?",
+  "badge": "Kids Story",
+  "bg": "oak_wood",
+  "cast": [
+   {
+    "id": "sammy_nut",
+    "mouth": 2,
+    "x": 0.62
+   },
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.86,
+    "flip": true,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "oak_wood",
+   "lead": 0.2,
+   "banner": "Where Did Sammy Hide the Nut? with Pip Puppy",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.46
+    },
+    {
+     "id": "sammy",
+     "x": 0.7,
+     "y": 0.97
+    },
+    {
+     "id": "snow_mound",
+     "x": 0.68,
+     "y": 0.895,
+     "scale": 1.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Dig, dig, dig!",
+     "pause": 0.2,
+     "sfx": "dig",
+     "dur": 1.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Look! A fluffy tail is digging in the snow!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Who could it be? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "I see pointy ears and a big bushy tail!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.46
+    },
+    {
+     "id": "snow_mound_dug",
+     "x": 0.86,
+     "y": 0.895,
+     "scale": 1.3
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.66,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy_nut",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "sammy_nut",
+     "text": "Hello! I'm Sammy Squirrel!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hi, Sammy! I'm Pip Puppy, and this is Honey Bunny."
+    },
+    {
+     "who": "sammy_nut",
+     "text": "Look what I found. A nut!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.44
+    },
+    {
+     "id": "mama",
+     "x": 0.88,
+     "scale": 0.9,
+     "flip": true
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy_nut",
+     "text": "In autumn, I hid lots of nuts for the winter."
+    },
+    {
+     "who": "sammy_nut",
+     "text": "But now the snow covers everything! Where did I hide them?"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Don't worry, Sammy. We can help you find them!"
+    },
+    {
+     "who": "mama",
+     "text": "I'll stay right here and watch you, little ones."
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "sammy",
+     "x": 0.62
+    },
+    {
+     "id": "snow_mound",
+     "x": 0.4,
+     "y": 0.895,
+     "scale": 1.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I'll dig super fast!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_snowhead",
+     "x": 0.4,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "sammy",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_snowhead",
+     "text": "Did I find a nut?"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "No, Pip! That's a big lump of snow on your hat!"
+    },
+    {
+     "who": "pip_snowhead",
+     "text": "Oops! A snow hat! Brrr!"
+    },
+    {
+     "who": "sammy",
+     "text": "Hee hee! Let me show you a squirrel trick."
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.46
+    },
+    {
+     "id": "sammy",
+     "x": 0.64,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Squirrels find nuts with our super sniffy noses!"
+    },
+    {
+     "who": "sammy",
+     "text": "Sniff, sniff!",
+     "pause": 0.1,
+     "sfx": "sniff",
+     "dur": 1.4
+    },
+    {
+     "who": "sammy",
+     "text": "Can you sniff like a squirrel? Sniff, sniff!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Puppies have sniffy noses too!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.42
+    },
+    {
+     "id": "sammy",
+     "x": 0.58
+    },
+    {
+     "id": "snow_rock",
+     "x": 0.8,
+     "y": 0.9,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "I smell a nut by a big round rock!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Where is the rock? Can you point to it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "There it is! The rock with a snow hat!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.42
+    },
+    {
+     "id": "snow_rock",
+     "x": 0.84,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "sammy",
+     "x": 0.62
+    },
+    {
+     "id": "snow_mound_dug",
+     "x": 0.68,
+     "y": 0.895,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "acorn_pile1",
+     "x": 0.62,
+     "y": 0.42,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 1.0
+    },
+    {
+     "who": "sammy",
+     "text": "Yay! I found one nut!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hooray! One nut for Sammy!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "sammy",
+     "x": 0.56
+    },
+    {
+     "id": "snow_bush",
+     "x": 0.8,
+     "y": 0.9,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Sniff, sniff. Now I smell a nut by a bush!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "This bush has little berries. What colour are they?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Red! Red berries!"
+    },
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "snow_bush",
+     "x": 0.84,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "sammy",
+     "x": 0.6
+    },
+    {
+     "id": "snow_mound_dug",
+     "x": 0.68,
+     "y": 0.895,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "acorn_pile2",
+     "x": 0.6,
+     "y": 0.42,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Another nut! Now I have one, two nuts!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you show me two fingers?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.46
+    },
+    {
+     "id": "sammy_brella",
+     "x": 0.66,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Oh! Snowflakes are falling!"
+    },
+    {
+     "who": "sammy_brella",
+     "text": "Watch this! Swish!"
+    },
+    {
+     "who": "sammy_brella",
+     "text": "My big bushy tail is my umbrella!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "What does Sammy use as an umbrella? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "His tail!"
+    },
+    {
+     "who": "sammy_brella",
+     "text": "And at night, my tail is my cosy blanket."
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.42
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "sammy",
+     "x": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Look up! Can you see my home in the tree?",
+     "pause": 2.0
+    },
+    {
+     "who": "sammy",
+     "text": "It's a round nest made of leaves and twigs."
+    },
+    {
+     "who": "sammy",
+     "text": "A squirrel nest is called a drey."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A drey! Can you say drey?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "sammy",
+     "x": 0.92,
+     "scale": 0.9,
+     "flip": true
+    },
+    {
+     "id": "snow_mound",
+     "x": 0.48,
+     "y": 0.895,
+     "scale": 1.1
+    },
+    {
+     "id": "snow_mound",
+     "x": 0.63,
+     "y": 0.895,
+     "scale": 1.1
+    },
+    {
+     "id": "snow_mound",
+     "x": 0.78,
+     "y": 0.895,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now my puppy nose smells nuts! Sniff, sniff!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "sniff",
+     "dur": 1.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Three little snow bumps! How many bumps? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three bumps!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "sammy",
+     "x": 0.92,
+     "scale": 0.9,
+     "flip": true
+    },
+    {
+     "id": "snow_mound_dug",
+     "x": 0.48,
+     "y": 0.895,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "snow_mound_dug",
+     "x": 0.63,
+     "y": 0.895,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "snow_mound_dug",
+     "x": 0.78,
+     "y": 0.895,
+     "scale": 1.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 1.5
+    },
+    {
+     "who": "sammy",
+     "text": "Three more nuts! Thank you, Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "sammy",
+     "x": 0.76,
+     "flip": true
+    },
+    {
+     "id": "acorn_pile5",
+     "x": 0.57,
+     "y": 0.5,
+     "scale": 2.2,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Let's count all of Sammy's nuts. How many?",
+     "pause": 2.5
+    },
+    {
+     "who": "honey_cosy",
+     "text": "One, two, three, four, five!",
+     "pause": 0.4
+    },
+    {
+     "who": "sammy",
+     "text": "Five nuts! Can you show me five fingers?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "sammy",
+     "x": 0.56
+    },
+    {
+     "id": "snow_stump",
+     "x": 0.8,
+     "y": 0.9,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "I hid one more nut by the old stump. Let's look!"
+    },
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 1.0
+    },
+    {
+     "who": "sammy",
+     "text": "Hmm. No nut here. But what is this?"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "sammy",
+     "x": 0.54
+    },
+    {
+     "id": "snow_stump",
+     "x": 0.86,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "sapling",
+     "x": 0.68,
+     "y": 0.895,
+     "scale": 0.9,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sapling",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Look! A tiny tree is growing!"
+    },
+    {
+     "who": "sammy",
+     "text": "I forgot that nut last year, and it grew into a baby oak tree!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wow! Can you say wow?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "sammy",
+     "x": 0.54
+    },
+    {
+     "id": "sapling",
+     "x": 0.68,
+     "y": 0.895,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.88,
+     "scale": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Squirrels help plant new trees in the forest."
+    },
+    {
+     "who": "sammy",
+     "text": "Grow big and tall, little tree!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you stretch up tall like a tree? Stretch!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.48
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.64,
+     "move": {
+      "to": 0.36,
+      "to_y": 0.32,
+      "t": 3.0,
+      "delay": 4.5
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy_nut",
+     "text": "Thank you, Pip and Honey. You are kind friends!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Friends help friends!"
+    },
+    {
+     "who": "sammy_nut",
+     "text": "Now I'll keep my nuts safe in my cosy drey. Up I go!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.46
+    },
+    {
+     "id": "sammy",
+     "x": 0.64
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Let's sing my nut song!",
+     "pause": 0.3
+    },
+    {
+     "who": "sammy",
+     "text": "Dig, dig, hide the nut,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Pat the snow on top!",
+     "pause": 0.2
+    },
+    {
+     "who": "sammy",
+     "text": "Sniff, sniff, find the nut,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Hop, hop, hop!",
+     "pause": 0.3
+    },
+    {
+     "who": "sammy",
+     "text": "Dig with your paws like me! Dig, dig!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.46
+    },
+    {
+     "id": "sammy_brella",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy_brella",
+     "text": "Swish, swish, bushy tail,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Snowflakes falling down,",
+     "pause": 0.2
+    },
+    {
+     "who": "sammy_brella",
+     "text": "Curl it up, a cosy hat,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Snug in squirrel town!",
+     "pause": 0.3
+    },
+    {
+     "who": "sammy_brella",
+     "text": "Swish your tail with me!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.46
+    },
+    {
+     "id": "sammy",
+     "x": 0.64
+    },
+    {
+     "id": "sapling",
+     "x": 0.84,
+     "y": 0.895,
+     "scale": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "One more time! Dig, dig, hide the nut,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Pat the snow on top!",
+     "pause": 0.2
+    },
+    {
+     "who": "sammy",
+     "text": "Sniff, sniff, find the nut,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Hop, hop, hop! Hop with us!",
+     "pause": 1.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Lulu Lamb bakes winter cookies. How many cookies? Let's count!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye-bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "ep038_short3",
+ "title": "Lulu Lamb's Sharing Gift Song",
+ "thumbnail": {
+  "text": "Fold! Wrap! Hug!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "thanks_nook",
+  "cast": [
+   {
+    "id": "lulu_bowhead",
+    "mouth": 2
+   },
+   {
+    "id": "pip_cosy",
+    "scale": 0.85,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "thanks_nook",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_bowhead",
+     "x": 0.25,
+     "scale": 0.7,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "scale": 0.65,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Where is the bow? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "On Lulu's head! Hee hee!"
+    },
+    {
+     "who": "lulu_bowhead",
+     "text": "Sing my Sharing Gift Song, and copy me!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.25,
+     "scale": 0.7
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "scale": 0.65,
+     "flip": true
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.84,
+     "y": 0.6,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold the paper. Press your hands together!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu",
+     "text": "Wrap, wrap, wrap it round. Roll your arms around!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Tie a big bow on top. Pull your hands apart!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu",
+     "text": "Give it with a hug, and say: this is for you!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.25,
+     "scale": 0.7
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "scale": 0.65,
+     "flip": true
+    },
+    {
+     "id": "gift_opened",
+     "x": 0.84,
+     "y": 0.6,
+     "scale": 1.2,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now give yourself a big hug! Squeeze!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu",
+     "text": "Sharing makes friends happy!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

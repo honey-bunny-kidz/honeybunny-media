@@ -1,0 +1,279 @@
+{
+ "id": "ep046_short2",
+ "title": "Twinkle! Count the Stars with Pip Puppy!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Twinkle Count!",
+  "badge": "Learn Counting",
+  "bg": "winter_night",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.36
+   },
+   {
+    "id": "star_friend",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 2.4
+   },
+   {
+    "id": "star_pink",
+    "x": 0.8,
+    "y": 0.86,
+    "scale": 2.0
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "winter_night",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.13,
+     "y": 0.4,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Twinkle!",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Who is peeking out of the sky? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A little star! Can you say one?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.13,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "star_pink",
+     "x": 0.28,
+     "y": 0.31,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Another star! A pink one! How many now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Two stars!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.13,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "star_pink",
+     "x": 0.28,
+     "y": 0.31,
+     "scale": 1.1
+    },
+    {
+     "id": "star_blue",
+     "x": 0.43,
+     "y": 0.4,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A blue star! One, two, three!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.13,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "star_pink",
+     "x": 0.28,
+     "y": 0.31,
+     "scale": 1.1
+    },
+    {
+     "id": "star_blue",
+     "x": 0.43,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "star_friend",
+     "x": 0.58,
+     "y": 0.32,
+     "scale": 1.1
+    },
+    {
+     "id": "star_pink",
+     "x": 0.14,
+     "y": 0.27,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "More stars! Count them all with us!",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four, five!",
+     "pause": 0.8
+    },
+    {
+     "who": "moon",
+     "text": "Five twinkly stars! Show me five fingers!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wiggle your fingers like twinkly stars!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

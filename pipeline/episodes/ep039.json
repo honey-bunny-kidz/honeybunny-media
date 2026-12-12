@@ -1,0 +1,789 @@
+{
+ "id": "ep039",
+ "title": "Pip Puppy's Hot and Cold",
+ "thumbnail": {
+  "text": "Marshmallow Nose?!",
+  "badge": "Learn Opposites",
+  "bg": "snowy_garden",
+  "cast": [
+   {
+    "id": "pip_marshnose",
+    "mouth": 2
+   },
+   {
+    "id": "cocoa_mug",
+    "scale": 2.6
+   },
+   {
+    "id": "icicle",
+    "scale": 2.6
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "banner": "Pip Puppy's Hot and Cold",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Ooh! Is this cocoa hot or cold? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It's warm! Warm and cosy, like a hug."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "And the snow outside the window? Hot or cold?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Cold! Brrr!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "mama",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.89,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's play the Hot and Cold game! Hot and cold are opposites."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oppo... what?"
+    },
+    {
+     "who": "mama",
+     "text": "Opposites! Two things that are very, very different."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Like big and small! Or in and out!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "I want to find them all!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "cocoa_mug2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "mama",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.89,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Cocoa is warm, so we blow on it first. Gently!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Okay! One big, big blow!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Plop!",
+     "pause": 0.4,
+     "sfx": "pop",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_marshnose",
+     "x": 0.17,
+     "glow": true
+    },
+    {
+     "id": "cocoa_mug2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "mama",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.89,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Oh! Where did the marshmallow go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "On Pip's nose! Hee hee!"
+    },
+    {
+     "who": "pip_marshnose",
+     "text": "A soft, squishy marshmallow nose!"
+    },
+    {
+     "who": "mama",
+     "text": "Not so hard, Pip. Can you blow gently, like this? Whoo.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "icicle",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "I found this hanging by the window. Is it hot or cold?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Cold! It's an icicle. Frozen water."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "My paws feel chilly! Can you shiver like me? Brrr!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "mittens_yellow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "What keeps chilly paws cosy? Mittens!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Are mittens warm or cold?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Warm! Warm and snuggly."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "How many mittens? Count with me!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "One, two! Two mittens, one for each paw."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "soup_bowl",
+     "x": 0.39,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "snowball",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Quick game! Point to the warm one!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The soup! Yummy warm carrot soup."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Now point to the cold one!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "The snowball! Warm and cold. Opposites!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.36
+    },
+    {
+     "id": "mama",
+     "x": 0.56,
+     "flip": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.76,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now let's find big and small, in the snow!"
+    },
+    {
+     "who": "mama",
+     "text": "Hats on, scarves on, mittens on."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Are we going in, or out?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Out! Out we go!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "snowball",
+     "x": 0.47,
+     "y": 0.92,
+     "scale": 2.3,
+     "glow": true
+    },
+    {
+     "id": "snowball",
+     "x": 0.62,
+     "y": 0.92,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.79,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll! I made a snowball!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Me too! Which snowball is big?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Pip's snowball is big! Mine is small."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you make big arms, like this? Now make small hands!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.99
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.62,
+     "y": 0.95,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "flump",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Pip? Where are you?"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Is Pip in the snow, or out of the snow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "In! I'm in the snow pile!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "pip_snowy",
+     "x": 0.62,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_snowy",
+     "text": "Pop! Now I'm out!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "In and out are opposites too!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Can you jump in, and jump out? In! Out!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_snowy",
+     "text": "Hee hee! Snow on my hat!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.37,
+     "y": 0.93,
+     "scale": 1.4
+    },
+    {
+     "id": "snowbunny",
+     "x": 0.55,
+     "y": 0.92
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Look, our snow bunny! He looks so cold."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Let's give him some warm cocoa!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wait, Pip! What happens to snow when it gets warm?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "It melts! Drip, drop."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowbunny",
+     "x": 0.55,
+     "y": 0.92,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Oh! Snow bunny likes cold. Cold is just right for him!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Let's give him a cold present. A little snow friend!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Roll, pat, pat! Ears up!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "snowbunny",
+     "x": 0.48,
+     "y": 0.92
+    },
+    {
+     "id": "snowbunny_small",
+     "x": 0.66,
+     "y": 0.92,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One big snow bunny, and one small snow bunny!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Which one is small? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "This one! Now he has a cold, happy friend."
+    },
+    {
+     "who": "mama",
+     "text": "Come in, little ones! Out of the cold, into the warm!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "cocoa_mug2",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Warm cocoa for us, and cold snow for snow bunny!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Everyone is happy!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Let's take a cosy breath. Smell the warm cocoa.",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And blow it gently. Whoo.",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Now let's sing the Hot and Cold Song! Do the actions!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Warm, warm cocoa! Hug yourself tight!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Cold, cold snow! Shiver, brrr, brrr!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Big, big snowball! Arms out wide!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Small, small snowflake! Tiny little hands!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Jump in, jump out! Opposites are fun!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowbunny",
+     "x": 0.48,
+     "y": 0.92
+    },
+    {
+     "id": "snowbunny_small",
+     "x": 0.66,
+     "y": 0.92
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "One more time! Hug and shiver!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Warm, warm cocoa! Cold, cold snow!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Big, big snowball! Small, small snowflake!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Jump in, jump out! Opposites are fun!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy makes winter window lights! What colour comes next?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

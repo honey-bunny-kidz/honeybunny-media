@@ -1,0 +1,829 @@
+{
+ "id": "ep045",
+ "title": "Pip Puppy's Snowman Dance Song",
+ "thumbnail": {
+  "text": "Freeze Like Me?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_freeze",
+    "mouth": 2
+   },
+   {
+    "id": "snowman_wave",
+    "scale": 0.95
+   },
+   {
+    "id": "robin",
+    "scale": 1.6
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "lead": 0.2,
+   "snow": true,
+   "banner": "Pip Puppy's Snowman Dance Song",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll the snow! Stack it up, and up we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your arms and wiggle so!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Then freeze! Like a snowman in the snow!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you freeze like a snowman? Ready... freeze!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.4
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Pip, your tail is wiggling!"
+    },
+    {
+     "who": "pip_freeze",
+     "text": "Oh! Freezing is hard! My tail wants to dance!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Snowmen are very good at standing still."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Let's build a snowman and learn from him!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "snowball",
+     "x": 0.42,
+     "y": 0.86,
+     "scale": 1.4,
+     "move": {
+      "to": 0.58,
+      "t": 3.0
+     }
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "crunch",
+     "dur": 1.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll! My snowball is getting bigger!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Careful, Pip! Look at that snowy branch!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_snowhead",
+     "x": 0.42,
+     "glow": true
+    },
+    {
+     "id": "snowball",
+     "x": 0.6,
+     "y": 0.86,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "What is on Pip's head? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_snowhead",
+     "text": "Plop! It's a snowball hat! Hee hee!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Silly Pip! Let's use the snow for our snowman."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman1",
+     "x": 0.5,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "First, a big ball. It goes on the bottom."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Now a middle ball. Roll it, lift it, stack it!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman2",
+     "x": 0.5,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "And a little ball for his head!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman3",
+     "x": 0.5,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Which ball is the biggest? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The bottom ball! Big, middle, and small."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "How many snowballs? Count with us!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three! Three snowballs!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.31
+    },
+    {
+     "id": "snowman4",
+     "x": 0.52,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.79,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here are some pebbles and a carrot for his face."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Two pebble eyes, and an orange carrot nose!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "How many buttons on his tummy? Let's count!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "One, two, three buttons!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.31
+    },
+    {
+     "id": "snowman",
+     "x": 0.52,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.79,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Twig arms, a cosy hat, and a stripy scarf!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What colour is his hat? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Green!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "And what colour is his scarf?",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Blue! Hello, Mister Snowman!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.5,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now let's learn the snowman dance!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Roll your arms, round and round. Can you roll your arms?",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Stack your fists, up, up, up!",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your twig arms, high in the sky!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.52,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Wiggle fast! Wiggle, wiggle, wiggle!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Now wiggle slow... wiggle... wiggle...",
+     "pause": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fast or slow? Which one do you like?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "I like both!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_flakenose",
+     "x": 0.3,
+     "glow": true
+    },
+    {
+     "id": "snowman",
+     "x": 0.52,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Ready? Freeze!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_flakenose",
+     "text": "Oh! A snowflake landed on my nose!"
+    },
+    {
+     "who": "pip_flakenose",
+     "text": "Hee hee! It tickles! I wiggled again!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "That's okay, Pip. Let's ask Mama."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.22
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.44
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.66
+    },
+    {
+     "id": "snowman",
+     "x": 0.86,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is a snowman secret. Take a big slow breath in...",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "And blow it out, like a little cloud.",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Now stand tall and still, like a snowman. Can you do it too?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "I feel calm and still now!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman",
+     "x": 0.5,
+     "scale": 1.1
+    },
+    {
+     "id": "robin",
+     "x": 0.92,
+     "y": 0.4,
+     "move": {
+      "to": 0.585,
+      "to_y": 0.595,
+      "t": 2.0
+     }
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Look! Who is flying to our snowman? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "robin",
+     "text": "Tweet tweet! Hello, it's me, Robin!",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.0
+    },
+    {
+     "who": "robin",
+     "text": "What a nice branch for my feet!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "That's not a branch, Robin! It's a twig arm!"
+    },
+    {
+     "who": "robin",
+     "text": "Oh! Hee hee! Can I play too?"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.3
+    },
+    {
+     "id": "robin",
+     "x": 0.3,
+     "y": 0.475,
+     "glow": true
+    },
+    {
+     "id": "snowman",
+     "x": 0.56,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Everybody... freeze!",
+     "pause": 1.4
+    },
+    {
+     "who": "narrator",
+     "text": "Pip is so still. Robin hops onto his hat!"
+    },
+    {
+     "who": "robin",
+     "text": "Tweet! Is this a new snowman?"
+    },
+    {
+     "who": "pip_freeze",
+     "text": "It's me, Pip! I froze like a real snowman!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Hooray, Pip! You did it!",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.45
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.63,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.82,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.7,
+     "y": 0.555,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Can I dance too? Let's all sing the snowman song!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll the snow! Stack it up, and up we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your arms and wiggle so!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Then freeze! Like a snowman in the snow!",
+     "pause": 1.6
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Wiggle fast, then wiggle slow. Wave hello to friends you know!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.45,
+     "move": {
+      "to": 0.45,
+      "to_y": 0.97,
+      "t": 3.5,
+      "delay": 1.0
+     }
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.45,
+     "y": 0.97,
+     "scale": 0.95
+    },
+    {
+     "id": "snowman",
+     "x": 0.66,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Then melt down slowly... low, low, low. Can you melt like Pip?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Drip, drop! I'm a little snowy puddle! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.45
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.63,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.82,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.7,
+     "y": 0.555,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One more time! Roll, roll, roll the snow! Stack it up, and up we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your arms and wiggle so! Then freeze!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, Mister Snowman, for teaching us to be still!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Lulu stay up on a long winter night. Why is it dark so early?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
