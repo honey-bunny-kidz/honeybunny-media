@@ -1,0 +1,337 @@
+{
+ "id": "ep047_short2",
+ "title": "Scribble! What Is Pip Puppy Drawing?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Guess the Drawing!",
+  "badge": "Learn Colours",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "pip",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "crayon_yellow",
+    "scale": 3.4,
+    "x": 0.68,
+    "y": 0.97
+   },
+   {
+    "id": "crayon_blue",
+    "scale": 3.4,
+    "x": 0.85,
+    "y": 0.97
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_brown",
+     "x": 0.7,
+     "y": 0.645,
+     "scale": 0.9
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Scribble, scribble! What am I drawing? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Is it a bird? Is it a cat?"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard1",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "It's an owl! It's Ollie, with big round eyes!"
+    },
+    {
+     "who": "honey",
+     "text": "And a moon! Let's finish your thank-you card."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "crayon_red",
+     "x": 0.32,
+     "y": 0.645,
+     "scale": 1.2
+    },
+    {
+     "id": "crayon_yellow",
+     "x": 0.44,
+     "y": 0.645,
+     "scale": 1.2
+    },
+    {
+     "id": "crayon_blue",
+     "x": 0.56,
+     "y": 0.645,
+     "scale": 1.2
+    },
+    {
+     "id": "crayon_green",
+     "x": 0.68,
+     "y": 0.645,
+     "scale": 1.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Red, yellow, blue and green crayons."
+    },
+    {
+     "who": "pip",
+     "text": "Which crayon is blue? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "crayon_red",
+     "x": 0.32,
+     "y": 0.645,
+     "scale": 1.2
+    },
+    {
+     "id": "crayon_yellow",
+     "x": 0.44,
+     "y": 0.645,
+     "scale": 1.2
+    },
+    {
+     "id": "crayon_blue",
+     "x": 0.56,
+     "y": 0.645,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "crayon_green",
+     "x": 0.68,
+     "y": 0.645,
+     "scale": 1.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "This one! Blue, like the sky."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "sticker_star",
+     "x": 0.32,
+     "y": 0.55,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.68,
+     "y": 0.55,
+     "scale": 1.4
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Now stickers! A star, a heart and a circle."
+    },
+    {
+     "who": "honey",
+     "text": "Which one is the circle? Can you find it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "sticker_star",
+     "x": 0.32,
+     "y": 0.55,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.68,
+     "y": 0.55,
+     "scale": 1.4,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "The round blue circle!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard_s5",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "How many stickers on my card? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four, five!"
+    },
+    {
+     "who": "honey",
+     "text": "Five stickers for Ollie!",
+     "pause": 0.3
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

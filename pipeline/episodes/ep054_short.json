@@ -1,0 +1,204 @@
+{
+ "id": "ep054_short",
+ "title": "Knock Knock! Who Lives in the Tree? Guess!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Who Lives Here?",
+  "badge": "Kids Story",
+  "bg": "snowy_owl_tree",
+  "cast": [
+   {
+    "id": "pip_post",
+    "mouth": 2,
+    "x": 0.66
+   },
+   {
+    "id": "env_blue",
+    "scale": 1.8,
+    "x": 0.3,
+    "y": 0.62
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "pip_post",
+     "x": 0.62,
+     "scale": 0.6
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    },
+    {
+     "id": "env_blue",
+     "x": 0.62,
+     "y": 0.47,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knock",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_post",
+     "text": "Knock, knock! Who lives in this tree? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Here's a clue. This friend says hoo-hoo!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.1
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.35,
+     "y": 0.405,
+     "scale": 0.45,
+     "glow": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "pip_post",
+     "x": 0.62,
+     "scale": 0.6
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! It's me, Ollie Owl!"
+    },
+    {
+     "who": "pip_post",
+     "text": "Hello, Ollie! I'm the post puppy today."
+    },
+    {
+     "who": "pip_post",
+     "text": "I have a blue letter for you!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.35,
+     "y": 0.405,
+     "scale": 0.45
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.35,
+     "y": 0.44,
+     "scale": 0.6
+    },
+    {
+     "id": "env_blue",
+     "x": 0.35,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_post",
+     "x": 0.62,
+     "scale": 0.6
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.86,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "A letter for me? Thank you! What a kind hello."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Giving letters makes our friends happy."
+    },
+    {
+     "who": "pip_post",
+     "text": "Who would you send a letter to? Tell me!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "Knock, knock, knock! Here's a letter for you!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_cosy",
+     "text": "A happy winter hello, from me to you!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0,
+   "snow": true
+  }
+ ]
+}

@@ -1,0 +1,1087 @@
+{
+ "id": "ep047",
+ "title": "Pip Puppy's Thank-You Card",
+ "thumbnail": {
+  "text": "A Card for Ollie?!",
+  "badge": "Kids Story",
+  "bg": "snowy_owl_tree",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.6
+   },
+   {
+    "id": "tcard_glow",
+    "scale": 2.6,
+    "x": 0.84,
+    "y": 0.62
+   },
+   {
+    "id": "ollie",
+    "flip": true,
+    "x": 0.86,
+    "y": 1.0
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "banner": "Pip Puppy's Thank-You Card",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "honey",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Shh! I'm making a secret card!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "It's for a friend who says hoo-hoo. Who is it? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Hoo-hoo? It's Ollie Owl!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Yes! Ollie sang me a sleepy song when I could not sleep."
+    },
+    {
+     "who": "pip",
+     "text": "I want to say thank you. But my card is empty!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's fill it up together. Colours, shapes and kind words!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.41,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.59,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Ooh, shiny stickers! I will peel the star. Pull, pull..."
+    },
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_sticker",
+     "x": 0.17
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.41,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.59,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sticker",
+     "text": "Uh oh! Where did my star sticker go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Hee hee! It's on your nose, Pip!"
+    },
+    {
+     "who": "pip_sticker",
+     "text": "Silly sticker! You go on the card, not on my nose!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "crayon_red",
+     "x": 0.38,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_yellow",
+     "x": 0.46,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_blue",
+     "x": 0.54,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_green",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, let's draw a picture. Here are the crayons."
+    },
+    {
+     "who": "honey",
+     "text": "Red, yellow, blue and green!"
+    },
+    {
+     "who": "pip",
+     "text": "I want to draw the moon. Which crayon is yellow? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "crayon_red",
+     "x": 0.38,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_yellow",
+     "x": 0.46,
+     "y": 0.74,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "crayon_blue",
+     "x": 0.54,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_green",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "This one! Yellow, like the moon."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "crayon_brown",
+     "x": 0.66,
+     "y": 0.66,
+     "scale": 1.1
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Scribble, scribble! A yellow moon..."
+    },
+    {
+     "who": "pip",
+     "text": "And a brown owl with big round eyes!"
+    },
+    {
+     "who": "honey",
+     "text": "It looks just like Ollie! What does Ollie say? Can you say hoo-hoo?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Hoo-hoo!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "sticker_star",
+     "x": 0.37,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.63,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now the stickers. A star, a heart and a circle."
+    },
+    {
+     "who": "mama",
+     "text": "Which one is the heart? Can you find it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "The pink heart! It goes on the card."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard_s3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Stick, stick, stick! And two more!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard_s5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "How many stickers now? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four, five! Five stickers!"
+    },
+    {
+     "who": "mama",
+     "text": "Can you show me five fingers? Wiggle them!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard_s5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now the kind words. I will write them for you."
+    },
+    {
+     "who": "mama",
+     "text": "What do we say when someone is kind to us?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Thank you!"
+    },
+    {
+     "who": "mama",
+     "text": "Yes! Thank you. Can you say it too?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "And my paw print, so Ollie knows it's from me. Press!"
+    },
+    {
+     "who": "honey",
+     "text": "It's the best card ever! Let's take it to Ollie!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "tcard3",
+     "x": 0.41,
+     "y": 0.75,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.66,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Crunch, crunch!",
+     "pause": 0.2,
+     "sfx": "crunch",
+     "dur": 1.4
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Our boots go crunch in the snow! Can you stomp with us?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Hello, friends! Where are you going?"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "To Ollie's tree! I made him a thank-you card."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "tcard3",
+     "x": 0.63,
+     "y": 0.75,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Here is Ollie's big tree! Ollie! I have a..."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Shh, Pip! Look. Ollie is still sleeping."
+    },
+    {
+     "who": "mama",
+     "text": "Owls sleep in the day and wake up at night."
+    },
+    {
+     "who": "mama",
+     "text": "Is it day or night now? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "The sun is going down. Soon Ollie will wake up."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "card_fly",
+     "x": 0.64,
+     "y": 0.74,
+     "scale": 1.0,
+     "move": {
+      "to": 0.36,
+      "to_y": 0.53,
+      "t": 2.2,
+      "delay": 0.6
+     }
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Whoosh!",
+     "pause": 0.3,
+     "sfx": "wind",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oh! Swoosh! My card flew away! Where did it go? Can you see it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Look! It's up at Ollie's door!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The wind took my card right to Ollie's home!"
+    },
+    {
+     "who": "mama",
+     "text": "Now let's wait very quietly. Shh!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "glow": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! Good evening! What is this? A card, for me?"
+    },
+    {
+     "who": "ollie",
+     "text": "A yellow moon, five stickers, and a picture of me!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, Ollie, for singing me a sleepy song!"
+    },
+    {
+     "who": "ollie",
+     "text": "Hoo! Your thank-you makes my heart feel warm and happy."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "How does a thank-you make you feel? Show me a big smile!",
+     "pause": 2.0
+    },
+    {
+     "who": "ollie",
+     "text": "And now I have a surprise. Thank YOU, Pip, for being my friend!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Let's sing our thank-you song for Ollie!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "rainbow": true,
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, thank you, it's nice to say,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "A little thank-you makes a happy day!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hug yourself and wave hello,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Say thank you everywhere you go!",
+     "pause": 0.6
+    },
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! Hug yourself like this. Can you do it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Who can YOU say thank you to today? A friend, or your family?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One more time! Clap with us!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, thank you, it's nice to say,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "A little thank-you makes a happy day!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip and Lulu sing the Hello Winter Morning Song!",
+     "pause": 0.6
+    },
+    {
+     "who": "ollie",
+     "text": "Goodnight, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

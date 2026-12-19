@@ -1,0 +1,174 @@
+{
+ "id": "ep053_short3",
+ "title": "Boing! Pip Puppy Is a Wiggly Snow Globe!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Wiggle, Wiggle, SHAKE!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "sleepover_room",
+  "cast": [
+   {
+    "id": "pip_swirly",
+    "mouth": 2,
+    "x": 0.42
+   },
+   {
+    "id": "lulu_night",
+    "flip": true,
+    "x": 0.84
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "sleepover_room",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip_swirly",
+     "x": 0.36,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.78,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_swirly",
+     "text": "Boing!",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_night",
+     "text": "Who is that wiggly snow globe?",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "It's Pip Puppy!"
+    },
+    {
+     "who": "pip_swirly",
+     "text": "Wiggle, wiggle, shake! Wiggle with me!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "pip_swirly",
+     "x": 0.36,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.78,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Hee hee! Your ears are flying! Now let's settle down. Sing with us!"
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.31,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Shake, shake, the snowflakes fly,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Swirl, swirl, across the sky.",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Settle, settle, soft and deep,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Snuggle down and go to sleep.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.31,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Now float your arms down slowly, like snow.",
+     "pause": 2.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

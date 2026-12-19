@@ -1,0 +1,186 @@
+{
+ "id": "ep057_short",
+ "title": "Poof! Who Got So Round?",
+ "thumbnail": {
+  "text": "Who's So Round?",
+  "badge": "Kids Story",
+  "bg": "frosty_fence",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "lulu_cosy",
+    "flip": true,
+    "x": 0.72
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "pop",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Poof! Who got so round? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "I can hear a little tweet!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "tweet",
+     "dur": 1.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "robin_puff",
+     "x": 1.2,
+     "y": 0.4,
+     "scale": 1.2,
+     "move": {
+      "to": 0.5,
+      "t": 1.2
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "It's Robin! He looks like a little red ball!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Robin, did you eat too many seeds?"
+    },
+    {
+     "who": "robin_puff",
+     "text": "Hee hee! No, Pip. I puffed up on purpose!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_fluffy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_fluffy",
+     "text": "Poof! Look, now I'm puffy too!",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Hee hee! Pip, you look like a fluffy dandelion!"
+    },
+    {
+     "who": "robin_puff",
+     "text": "Why do I puff up? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "To keep warm! My fluffy feathers hold warm air close, like a cosy blanket."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "A puffy bird is a warm bird!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "ep038_short2",
+ "title": "Lulu Lamb's Sharing Gift Song",
+ "thumbnail": {
+  "text": "Pink? Green? Blue?",
+  "badge": "Learn Colours",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "lulu",
+    "mouth": 2
+   },
+   {
+    "id": "paper_green",
+    "scale": 1.6
+   },
+   {
+    "id": "paper_blue",
+    "scale": 1.6
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "paper_pink",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.3,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "What colour is this paper? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Pink! Pink with white dots."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "paper_blue",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.3,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "And this one? What colour?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Blue! Like the sky."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "paper_green",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.3,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "And this one?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Green! Like a little frog."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "gift_bow_glow",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "honey",
+     "text": "Now the big bow! What colour is the bow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yellow! Bright yellow, like the sun."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17,
+     "scale": 0.65
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 2.6
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Pink, blue, green and yellow! Great job!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

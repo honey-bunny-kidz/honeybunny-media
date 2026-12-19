@@ -1,0 +1,218 @@
+{
+ "id": "ep052_short",
+ "title": "Bang! Who's Playing the Pot Drum? Guess!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Who's In The Box?",
+  "badge": "Sing-Along Rhyme",
+  "bg": "band_room",
+  "cast": [
+   {
+    "id": "pip_pothat",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_bells",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "band_room",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "pip",
+     "x": 0.64,
+     "y": 0.775,
+     "scale": 0.62
+    },
+    {
+     "id": "box_plain",
+     "x": 0.62,
+     "y": 0.84,
+     "scale": 1.35
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Bang! Bang!",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Who is playing the pot drum in the box? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "pip",
+     "x": 0.64,
+     "y": 0.64,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "box_plain",
+     "x": 0.62,
+     "y": 0.84,
+     "scale": 1.35
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip",
+     "text": "It's me, Pip Puppy! I'm making a band!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pothat",
+     "x": 0.68,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pothat",
+     "text": "Look! A drum hat!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_pothat",
+     "text": "Bong! Bong!",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Pip, does a drum go on your head? Yes or no?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pothat",
+     "text": "No! It goes on the floor! Silly me!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.68,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "text": "Bang, bang, bang!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Now tap softly, like falling snow.",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "tap... tap... tap...",
+     "pause": 0.2,
+     "sfx": "drum_soft",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_drum",
+     "text": "Was that loud or soft? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Soft! Soft like snow!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu_jingle",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.68,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "text": "Tap your knees softly with me. Tap, tap, tap!",
+     "pause": 1.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

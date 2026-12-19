@@ -1,0 +1,294 @@
+{
+ "id": "ep057_short2",
+ "title": "Tweet! Count the Puffy Birds",
+ "thumbnail": {
+  "text": "Count Puffy Birds!",
+  "badge": "Learn Counting",
+  "bg": "frosty_fence",
+  "cast": [
+   {
+    "id": "lulu_cosy",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "birdie_puff_pink",
+    "x": 0.7,
+    "y": 0.74,
+    "scale": 1.4
+   },
+   {
+    "id": "birdie_puff_yellow",
+    "x": 0.86,
+    "y": 0.92,
+    "scale": 1.2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.16,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "tweet",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Tweet tweet! Who is landing on the fence? Look!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Puffy birds! Let's count them!"
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.16,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "birdie_puff",
+     "x": 1.2,
+     "y": 0.4,
+     "scale": 1.0,
+     "move": {
+      "to": 0.39,
+      "t": 1.0
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One, Robin. Two, a little bird! What colour is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Blue! A blue puffy bird."
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.16,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.39,
+     "y": 0.4,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 1.2,
+     "y": 0.4,
+     "scale": 1.0,
+     "move": {
+      "to": 0.61,
+      "t": 1.0
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Three! And what colour is this one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Pink! A pink puffy bird."
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.16,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.39,
+     "y": 0.4,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 0.61,
+     "y": 0.4,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 1.2,
+     "y": 0.4,
+     "scale": 1.0,
+     "move": {
+      "to": 0.84,
+      "t": 1.0
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Here comes one more! How many puffy birds now? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "One, two, three, four! Four puffy birds!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.16,
+     "y": 0.4,
+     "scale": 1.1
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.39,
+     "y": 0.4,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 0.61,
+     "y": 0.4,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 0.84,
+     "y": 0.4,
+     "scale": 1.0
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "And what colour is my friend at the end?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Yellow! Four warm, puffy birds."
+    },
+    {
+     "who": "robin_puff",
+     "text": "We fluff our feathers to keep warm. Show me four fingers!",
+     "pause": 1.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "ep044_short",
+ "title": "How Many Cookies? Count with Lulu Lamb!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Where's Cookie 10?",
+  "badge": "Kids Story",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "lulu_cookiehead",
+    "mouth": 2,
+    "x": 0.32,
+    "scale": 0.85
+   },
+   {
+    "id": "pip",
+    "mouth": 2,
+    "x": 0.76,
+    "scale": 0.75,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cookie_plate9",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "How many cookies? Count with me!",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_baker",
+     "text": "One, two, three, four, five, six, seven, eight, nine..."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cookie_plate9",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Nine? We baked ten cookies!"
+    },
+    {
+     "who": "pip",
+     "text": "Where is cookie number ten? Can you find it?",
+     "pause": 2.2
+    },
+    {
+     "who": "pip",
+     "text": "Is it under the table? No!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_cookiehead",
+     "x": 0.17,
+     "scale": 0.64,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cookie_plate9",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look at Lulu's head!"
+    },
+    {
+     "who": "pip",
+     "text": "The yellow star cookie is stuck in your fluffy wool!"
+    },
+    {
+     "who": "lulu_cookiehead",
+     "text": "Hee hee! My wool is so fluffy!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cookie_plate_glow",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Now let's count again. One, two, three, four, five, six, seven, eight, nine, ten!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Ten cookies! Hooray!",
+     "pause": 0.3,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

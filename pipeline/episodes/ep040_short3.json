@@ -1,0 +1,220 @@
+{
+ "id": "ep040_short3",
+ "title": "Pip Puppy's Winter Window Lights",
+ "thumbnail": {
+  "text": "Star on My Head?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "light_window",
+  "cast": [
+   {
+    "id": "pip_starhead",
+    "mouth": 2
+   },
+   {
+    "id": "honey",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Watch Pip make his paper star! What will happen?",
+     "pause": 1.4
+    },
+    {
+     "who": "pip",
+     "text": "Fold, fold, and a big, big dab of glue!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Boing!",
+     "pause": 0.4,
+     "sfx": "pop",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_starhead",
+     "x": 0.17,
+     "scale": 0.63,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Where did the star go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "On Pip's head! Hee hee!"
+    },
+    {
+     "who": "pip_starhead",
+     "text": "I'm a star puppy! Twinkle, twinkle!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Sing the Window Lights Song! Do the actions!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Fold the paper, pinch the points! Pinch, pinch, pinch!",
+     "pause": 0.4
+    },
+    {
+     "who": "honey",
+     "text": "Click the light and watch it glow! Open your hands wide!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Red and yellow, in a row! Clap, clap, clap!",
+     "pause": 0.4
+    },
+    {
+     "who": "honey",
+     "text": "Share a star with a friend you know! Give a great big hug!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Window lights, glow, glow, glow!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "tail": 0.8,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

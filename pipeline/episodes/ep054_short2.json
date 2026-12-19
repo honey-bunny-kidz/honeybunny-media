@@ -1,0 +1,294 @@
+{
+ "id": "ep054_short2",
+ "title": "Swish! What Colour Is Pip Puppy's Letter?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Shout The Colour!",
+  "badge": "Learn Colours",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "pip_post",
+    "mouth": 2,
+    "x": 0.34
+   },
+   {
+    "id": "env_red",
+    "scale": 1.6,
+    "x": 0.72,
+    "y": 0.6
+   },
+   {
+    "id": "env_yellow",
+    "scale": 1.4,
+    "x": 0.74,
+    "y": 0.78
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_post",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "env_red",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "swish",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_post",
+     "text": "Swish! A letter! What colour is it? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Red! A red letter for Mimi Kitten."
+    }
+   ],
+   "lead": 0.1
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_post",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "env_yellow",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "swish",
+     "dur": 0.8
+    },
+    {
+     "who": "honey_cosy",
+     "text": "And this one? What colour?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_post",
+     "text": "Yellow! Yellow for Dotty Duck."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_post",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "env_purple",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "swish",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_post",
+     "text": "What colour is this one?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Purple! Purple for Lulu Lamb."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_post",
+     "x": 0.84,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "env_red",
+     "x": 0.26,
+     "y": 0.645,
+     "scale": 0.6
+    },
+    {
+     "id": "env_yellow",
+     "x": 0.38,
+     "y": 0.645,
+     "scale": 0.6
+    },
+    {
+     "id": "env_purple",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.6
+    },
+    {
+     "id": "env_blue",
+     "x": 0.62,
+     "y": 0.645,
+     "scale": 0.6
+    },
+    {
+     "id": "env_green",
+     "x": 0.74,
+     "y": 0.645,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Now count all the letters with us!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_post",
+     "text": "One, two, three, four, five!",
+     "pause": 0.8
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Five letters! Show me five fingers!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.36,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post",
+     "x": 0.64,
+     "scale": 0.72
+    },
+    {
+     "id": "env_red",
+     "x": 0.64,
+     "y": 0.47,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "Which mailbox is red? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "That one! The red mailbox at Mimi's house!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.16,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.45,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post",
+     "x": 0.74,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "A red letter for me? Thank you, Pip!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "ep048_short2",
+ "title": "Plop! Count Pip's Blueberries!",
+ "thumbnail": {
+  "text": "Plop! How Many?",
+  "badge": "Learn Counting",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "pip_socks",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "lulu_night",
+    "x": 0.74
+   },
+   {
+    "id": "porridge5",
+    "scale": 2.2,
+    "y": 0.6,
+    "x": 0.5
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_socks",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "porridge5",
+     "x": 0.5,
+     "y": 0.61,
+     "scale": 1.7
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "pop",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_socks",
+     "text": "Plop, plop! What fell in Pip's porridge? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Blueberries! Yummy blueberries!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_socks",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "porridge5",
+     "x": 0.5,
+     "y": 0.61,
+     "scale": 1.7,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "How many blueberries? Count with me!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "One...",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "two...",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "three...",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "four...",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "five!",
+     "pause": 0.8
+    },
+    {
+     "who": "pip_socks",
+     "text": "Five blueberries! Show me five fingers!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_socks",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "blueberry",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "What colour is a blueberry? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Blue! Blueberries are blue!"
+    },
+    {
+     "who": "pip_socks",
+     "text": "Blow, blow, it's warm. Yummy breakfast, yum, yum, yum!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_socks",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "porridge0",
+     "x": 0.5,
+     "y": 0.61,
+     "scale": 1.7
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "All gone! Thank you for breakfast!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

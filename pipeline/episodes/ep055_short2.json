@@ -1,0 +1,419 @@
+{
+ "id": "ep055_short2",
+ "title": "Pick a Mug! Colours and Counting with Pip Puppy",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Pink or Yellow?",
+  "badge": "Learn Colours",
+  "bg": "cocoa_cafe",
+  "cast": [
+   {
+    "id": "honey_cosy",
+    "mouth": 2,
+    "x": 0.32
+   },
+   {
+    "id": "cmug_pink_2",
+    "scale": 2.0,
+    "x": 0.72,
+    "y": 0.62
+   },
+   {
+    "id": "cmug_yellow_4",
+    "scale": 2.0,
+    "x": 0.72,
+    "y": 0.84
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "cocoa_cafe",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.26,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.38,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.62,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.74,
+     "y": 0.645,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Knock, knock, knock!",
+     "pause": 0.1,
+     "sfx": "knock",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Welcome to the Cocoa Cafe! Pick a mug, Honey!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Pink, please! Which mug is pink? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.26,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.38,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.62,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.74,
+     "y": 0.645,
+     "scale": 0.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "This one! The pink mug!"
+    },
+    {
+     "who": "pip_cafe",
+     "text": "How many marshmallows, Honey?"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Two, please!"
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Count with me! One, two!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Plop! Plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.17,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Two marshmallows! Thank you, Pip!"
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Can you show me two fingers?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "dotty_cosy",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.26,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.38,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.62,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.74,
+     "y": 0.645,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Quack! My turn! I want a mug like my feathers."
+    },
+    {
+     "who": "pip_cafe",
+     "text": "What colour are Dotty's feathers? Shout it out!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "dotty_cosy",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.26,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.38,
+     "y": 0.645,
+     "scale": 0.8,
+     "glow": true
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.62,
+     "y": 0.645,
+     "scale": 0.8
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.74,
+     "y": 0.645,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Yellow! And four marshmallows, please!"
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "dotty_cosy",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Let's count! One, two, three, four!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Plop! Plop! Plop! Plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "dotty_cosy",
+     "x": 0.2,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "pip_cafe",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_yellow_4",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Four! Show me four fingers!",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Quack, quack, thank you!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}
