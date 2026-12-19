@@ -9806,3 +9806,303 @@ CHARS.update({
     "birdbath": dict(fn=birdbath, kw=dict(), h=0.16),
     "pip_fluffy": dict(fn=pup_fluffy, kw=dict(), h=0.50),
 })
+
+
+# ---------------------------------------------------------------- ep058: Pip Puppy and Lulu's Get-Dressed-for-Snow Song
+MITT_COLS = {"red": ((232, 72, 80, 255), "heart"), "yellow": ((255, 205, 60, 255), "plain"),
+             "blue": ((90, 150, 235, 255), "star"), "green": ((95, 190, 120, 255), "stripes"),
+             "pink": ((255, 150, 190, 255), "dots"), "purple": ((165, 120, 220, 255), "flake")}
+
+
+def _mitten(d, cx, cy, side, s=1.0, col="yellow", face=False):
+    """One knitted mitten (front view): rounded hand + thumb on `side`, white ribbed cuff, and the colour's
+    pattern (red heart, yellow plain, blue star, green stripes, pink dots, purple snowflake). face=True adds
+    a tiny happy face (for prop close-ups)."""
+    C, pat = MITT_COLS[col]
+    E(d, cx, cy, 62 * s, 70 * s, C)
+    E(d, cx + side * 52 * s, cy - 30 * s, 22 * s, 30 * s, C, w=6)
+    E(d, cx, cy, 58 * s, 66 * s, C, w=0)
+    light = tuple(min(255, v + 60) for v in C[:3]) + (255,)
+    if pat == "heart":
+        hx, hy = cx, cy - 8 * s
+        d.polygon([(hx - 22 * s, hy - 4 * s), (hx, hy + 22 * s), (hx + 22 * s, hy - 4 * s)], fill=(255, 200, 215, 255))
+        E(d, hx - 11 * s, hy - 7 * s, 12 * s, 11 * s, (255, 200, 215, 255), w=0)
+        E(d, hx + 11 * s, hy - 7 * s, 12 * s, 11 * s, (255, 200, 215, 255), w=0)
+    elif pat == "star":
+        d.polygon(star_pts(cx, cy - 8 * s, 26 * s), fill=(255, 225, 90, 255))
+    elif pat == "stripes":
+        for yy in (-36, 0):
+            d.rounded_rectangle([cx - 54 * s, cy + (yy - 7) * s, cx + 54 * s, cy + (yy + 7) * s], int(6 * s), fill=(255, 255, 255, 255))
+    elif pat == "dots":
+        for (x, y) in ((-28, -30), (22, -36), (0, -2), (-30, 22), (28, 18)):
+            E(d, cx + x * s, cy + y * s, 9 * s, 9 * s, (255, 255, 255, 255), w=0)
+    elif pat == "flake":
+        _flake(d, cx, cy - 8 * s, 26 * s, w=max(3, int(6 * s)))
+    else:
+        E(d, cx - 22 * s, cy - 30 * s, 14 * s, 18 * s, light, w=0)
+    if face:
+        for k in (-1, 1):
+            E(d, cx + k * 20 * s, cy + 22 * s, 6 * s, 8 * s, (45, 32, 40, 255), w=0)
+        d.arc([cx - 12 * s, cy + 26 * s, cx + 12 * s, cy + 42 * s], 20, 160, fill=(45, 32, 40, 255), width=max(3, int(4 * s)))
+    d.rounded_rectangle([cx - 58 * s, cy + 48 * s, cx + 58 * s, cy + 78 * s], int(12 * s), fill=(255, 255, 255, 255), outline=OUT, width=5)
+    for k in range(-2, 3):
+        d.line([(cx + k * 20 * s, cy + 52 * s), (cx + k * 20 * s, cy + 74 * s)], fill=(225, 228, 240, 255), width=max(2, int(4 * s)))
+
+
+def mitt_single(eyes="open", m=0, h=150, col="yellow"):
+    W, H = 300, 340
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    _mitten(ImageDraw.Draw(im), 150, 170, 1, 1.9, col, face=True)
+    return finish(im, (int(h * W / H), h))
+
+
+def mitt_pair(eyes="open", m=0, h=150, col="yellow", odd=None):
+    """Two mittens side by side (thumbs inward). odd = colour of the right one (a 'not a pair' example)."""
+    W, H = 560, 340
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    _mitten(d, 150, 170, 1, 1.8, col, face=True)
+    _mitten(d, 410, 170, -1, 1.8, odd or col, face=True)
+    return finish(im, (int(h * W / H), h))
+
+
+def mitt_basket(eyes="open", m=0, h=150, tipped=False, n=6):
+    """A round wicker basket full of colourful mittens. tipped=True: the basket lies on its side and the
+    mittens have tumbled out across the floor (the ep058 'flop!' mess)."""
+    W, H = 1000, 520
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    WK, WK2 = (214, 160, 95, 255), (186, 130, 72, 255)
+    cols = ["red", "blue", "green", "pink", "purple", "yellow", "red", "blue", "green", "pink", "purple"]
+    if not tipped:
+        bx, top, bot = 500, 230, 500
+        for k, c in enumerate(cols[:n]):
+            _mitten(d, 330 + k * 68, 200 + (k % 2) * 30, 1 if k % 2 else -1, 1.15, c)
+        d.polygon([(bx - 260, top), (bx + 260, top), (bx + 210, bot), (bx - 210, bot)], fill=WK, outline=OUT)
+        d.line([(bx - 260, top), (bx - 210, bot)], fill=OUT, width=8); d.line([(bx + 260, top), (bx + 210, bot)], fill=OUT, width=8)
+        d.line([(bx - 210, bot), (bx + 210, bot)], fill=OUT, width=8)
+        for yy in range(top + 50, bot, 50):
+            d.line([(bx - 250 + (yy - top) * 0.2, yy), (bx + 250 - (yy - top) * 0.2, yy)], fill=WK2, width=7)
+        for xx in range(bx - 200, bx + 220, 50):
+            d.line([(xx, top + 20), (xx * 0.96 + bx * 0.04, bot - 10)], fill=WK2, width=5)
+        d.rounded_rectangle([bx - 275, top - 22, bx + 275, top + 22], 20, fill=WK2, outline=OUT, width=7)
+    else:
+        # basket on its side, opening facing right
+        bx, by = 260, 330
+        d.polygon([(bx - 200, by - 120), (bx + 140, by - 175), (bx + 140, by + 175), (bx - 200, by + 120)], fill=WK, outline=OUT)
+        for k in range(1, 6):
+            t = k / 6
+            d.line([(bx - 200 + 340 * t, by - 120 - 55 * t), (bx - 200 + 340 * t, by + 120 + 55 * t)], fill=WK2, width=6)
+        E(d, bx + 140, by, 60, 180, (150, 100, 55, 255), w=8)
+        E(d, bx + 140, by, 40, 160, (120, 80, 45, 255), w=0)
+        spots = [(470, 420, 1), (560, 360, -1), (650, 440, 1), (740, 380, -1), (830, 450, 1), (900, 370, -1),
+                 (520, 470, -1), (700, 480, 1), (610, 300, 1), (860, 300, -1), (400, 440, 1)]
+        for k, (x, y, sd) in enumerate(spots[:n + 5]):
+            _mitten(d, x, y, sd, 0.95, cols[k % len(cols)])
+    return finish(im, (int(h * W / H), h))
+
+
+def _pip_hat(d):
+    RED, RL = (236, 78, 82, 255), (250, 130, 130, 255)
+    d.chord([238, 70, 662, 440], 180, 360, fill=RED, outline=OUT, width=8)
+    for xx in (320, 385, 450, 515, 580):
+        d.line([(xx, 110 + abs(xx - 450) * 0.35), (xx, 250)], fill=RL, width=10)
+    d.rounded_rectangle([220, 222, 680, 292], 30, fill=(255, 245, 240, 255), outline=OUT, width=8)
+    for xx in range(250, 660, 34):
+        d.line([(xx, 232), (xx, 282)], fill=(240, 215, 215, 255), width=6)
+    E(d, 450, 72, 62, 58, (255, 255, 255, 255), w=7)
+    E(d, 432, 56, 18, 14, (235, 240, 250, 255), w=0)
+
+
+def _pip_scarf(d):
+    BLUE, BL2 = (95, 155, 235, 255), (150, 195, 250, 255)
+    d.polygon([(372, 640), (452, 640), (440, 860), (360, 860)], fill=BLUE, outline=OUT, width=7)
+    for yy in (700, 770):
+        d.line([(368, yy), (446, yy)], fill=(255, 255, 255, 255), width=12)
+    for k in range(4):
+        d.line([(370 + k * 22, 860), (366 + k * 22, 900)], fill=BLUE, width=10)
+    d.rounded_rectangle([270, 585, 630, 680], 44, fill=BLUE, outline=OUT, width=8)
+    for xx in (340, 450, 560):
+        d.line([(xx, 592), (xx, 673)], fill=BL2, width=16)
+
+
+def pup_dress(eyes="open", m=0, h=400, parts=""):
+    """ep058 getting-dressed stages for Pip, any '+'-joined parts: hat (red pompom knit hat), scarf (blue
+    striped), mitts (yellow mittens on his paws), boots (shiny red snow boots; sprite 10% taller - use
+    h=0.44), mitears (funny: his yellow mittens flopped over the ends of his floppy ears), hatmitt (twist:
+    the missing purple snowflake mitten pokes out from under his hat). voice = pip."""
+    P = set(parts.split("+")) if parts else set()
+    base = _puppy_base(eyes=eyes, m=m, h=1000)
+    tall = "boots" in P
+    im = Image.new("RGBA", (900, 1100 if tall else 1000), (0, 0, 0, 0))
+    im.alpha_composite(base, (0, 0))
+    d = ImageDraw.Draw(im)
+    if tall:
+        for side in (-1, 1):
+            _boot(d, 450 + side * 100, side, side, s=1.1, y0=935, y1=1094)
+    if "scarf" in P:
+        _pip_scarf(d)
+    if "mitts" in P:
+        for side in (-1, 1):
+            _mitten(d, 450 + side * 128, 880, side, 0.95, "yellow")
+    if "hatmitt" in P:   # drawn BEFORE the hat so the hat brim covers its cuff
+        mi = Image.new("RGBA", (400, 400), (0, 0, 0, 0))
+        _mitten(ImageDraw.Draw(mi), 200, 200, 1, 1.5, "purple")
+        mi = mi.rotate(-28, resample=Image.BICUBIC)
+        im.alpha_composite(mi, (480, -40))
+        d = ImageDraw.Draw(im)
+    if "hat" in P:
+        _pip_hat(d)
+    if "mitears" in P:
+        for side in (-1, 1):
+            _mitten(d, 450 + side * 290, 540, -side, 1.05, "yellow")
+        for side in (-1, 1):   # little 'flop' wobble lines
+            x = 450 + side * 380
+            d.arc([x - 30, 470, x + 30, 560], 300 if side > 0 else 120, 60 if side > 0 else 240, fill=(120, 140, 200, 255), width=8)
+    W, H = im.size
+    return finish(im, (int(h * W / H), h))
+
+
+def _boot_room(W, H, ground, rnd):
+    """ep058: Pip's cosy boot room (the little hall by the back door) on a snowy morning: sky-blue wall with
+    white snowflake stencils over a mint wooden wainscot, a row of wooden coat pegs with a striped hat, a
+    pink scarf and a little backpack, a big arched window onto the snowy garden (pine + snowman far away),
+    a wooden bench with a yellow cushion far left, a low cubby shelf with a pair of blue boots + a plant far
+    right, a warm wooden floor and a round braided rainbow rug front-centre. Centre front kept clear."""
+    L = W > H
+    im = grad(W, H, (196, 224, 250), (222, 238, 252))
+    d = ImageDraw.Draw(im)
+    for i in range(int(36 * W * H / (1920 * 1080))):
+        x, y = rnd.uniform(0, W), rnd.uniform(H * 0.03, H * (ground - 0.25))
+        _flake(d, x, y, 9, col=(255, 255, 255, 255), ol=(255, 255, 255, 255), w=3)
+    wy = H * (ground - (0.2 if L else 0.12))
+    d.rectangle([0, wy, W, H * ground], fill=(170, 220, 196))
+    step = W * (0.05 if L else 0.09)
+    xx = 0
+    while xx < W:
+        d.line([(xx, wy), (xx, H * ground)], fill=(145, 198, 172), width=4)
+        xx += step
+    d.rectangle([0, wy - 10, W, wy + 6], fill=(205, 150, 115))
+    # floor
+    d.rectangle([0, H * ground, W, H], fill=(214, 160, 112))
+    for k in range(1, 7):
+        yy = H * ground + (H - H * ground) * (k / 7) ** 1.2
+        d.line([(0, yy), (W, yy)], fill=(196, 140, 96), width=3)
+    d.line([(0, H * ground), (W, H * ground)], fill=OUT, width=4)
+    # arched window (centre-left)
+    if L:
+        wx0, wx1, wy0, wy1 = W * 0.36, W * 0.62, H * 0.13, H * (ground - 0.24)
+    else:
+        wx0, wx1, wy0, wy1 = W * 0.2, W * 0.8, H * 0.16, H * 0.40
+    ww, wh = int(wx1 - wx0), int(wy1 - wy0)
+    win = grad(ww, wh, (175, 205, 245), (240, 244, 255))
+    wd = ImageDraw.Draw(win)
+    hills(wd, ww, wh, 0.80, 0.07, (250, 252, 255), 3)
+    for (px, ps) in ((0.18, 1.0), (0.82, 0.8)):
+        cx, base, s = ww * px, wh * 0.86, wh * 0.30 * ps
+        wd.polygon([(cx - s * 0.45, base), (cx + s * 0.45, base), (cx, base - s * 1.2)], fill=(90, 160, 120))
+        wd.polygon([(cx - s * 0.25, base - s * 0.62), (cx + s * 0.25, base - s * 0.62), (cx, base - s * 1.2)], fill=(255, 255, 255))
+    # tiny snowman far away
+    sx, sb, sr = ww * 0.55, wh * 0.90, wh * 0.06
+    wd.ellipse([sx - sr, sb - 2 * sr, sx + sr, sb], fill=(255, 255, 255), outline=(170, 185, 225), width=3)
+    wd.ellipse([sx - sr * 0.7, sb - 3.3 * sr, sx + sr * 0.7, sb - 1.9 * sr], fill=(255, 255, 255), outline=(170, 185, 225), width=3)
+    wd.rectangle([sx - sr * 0.7, sb - 3.0 * sr, sx + sr * 0.7, sb - 2.75 * sr], fill=(230, 80, 90))
+    for _ in range(40):
+        fx, fy = rnd.uniform(0, ww), rnd.uniform(0, wh * 0.8)
+        wd.ellipse([fx - 4, fy - 4, fx + 4, fy + 4], fill=(255, 255, 255))
+    mask = Image.new("L", (ww, wh), 0)
+    md = ImageDraw.Draw(mask)
+    md.rectangle([0, ww * 0.5, ww, wh], fill=255)
+    md.ellipse([0, 0, ww, ww], fill=255)
+    frame = int(min(W, H) * 0.018)
+    fr = Image.new("L", (ww + 2 * frame, wh + 2 * frame), 0)
+    fd = ImageDraw.Draw(fr)
+    fd.rectangle([0, (ww + 2 * frame) * 0.5, ww + 2 * frame, wh + 2 * frame], fill=255)
+    fd.ellipse([0, 0, ww + 2 * frame, ww + 2 * frame], fill=255)
+    im.paste(Image.new("RGBA", fr.size, (255, 250, 240, 255)), (int(wx0 - frame), int(wy0 - frame)), fr)
+    im.paste(win, (int(wx0), int(wy0)), mask)
+    d = ImageDraw.Draw(im)
+    d.line([(wx0 + ww / 2, wy0), (wx0 + ww / 2, wy1)], fill=(255, 250, 240), width=frame)
+    d.line([(wx0, wy0 + ww * 0.5 + (wh - ww * 0.5) * 0.45), (wx1, wy0 + ww * 0.5 + (wh - ww * 0.5) * 0.45)], fill=(255, 250, 240), width=frame)
+    d.rounded_rectangle([wx0 - frame * 2, wy1, wx1 + frame * 2, wy1 + frame * 1.8], 8, fill=(205, 150, 115), outline=OUT, width=4)
+    # peg rail with things hanging (top right in landscape, top in vertical)
+    if L:
+        rx0, rx1, ry = W * 0.67, W * 0.97, H * 0.22
+    else:
+        rx0, rx1, ry = W * 0.06, W * 0.94, H * 0.085
+    d.rounded_rectangle([rx0, ry - H * 0.014, rx1, ry + H * 0.014], 10, fill=(205, 150, 115), outline=OUT, width=4)
+    pegs = [rx0 + (rx1 - rx0) * f for f in (0.17, 0.5, 0.83)]
+    for px in pegs:
+        d.ellipse([px - 12, ry - 12, px + 12, ry + 12], fill=(255, 215, 120), outline=OUT, width=3)
+    u = H * (0.9 if L else 0.45)
+    px = pegs[0]   # green and white striped beanie
+    d.chord([px - u * 0.06, ry, px + u * 0.06, ry + u * 0.13], 180, 360, fill=(110, 195, 125), outline=OUT, width=5)
+    for k in (0.025, 0.045):
+        d.line([(px - u * 0.055 + k * u * 0.4, ry + u * k), (px + u * 0.055 - k * u * 0.4, ry + u * k)], fill=(255, 255, 255), width=6)
+    d.rounded_rectangle([px - u * 0.068, ry + u * 0.055, px + u * 0.068, ry + u * 0.078], 8, fill=(255, 255, 255), outline=OUT, width=4)
+    E(d, px, ry - u * 0.004, u * 0.016, u * 0.016, (255, 215, 90, 255), w=3)
+    px = pegs[1]   # pink scarf
+    for sgn in (-1, 1):
+        d.rounded_rectangle([px + sgn * u * 0.026 - u * 0.02, ry, px + sgn * u * 0.026 + u * 0.02, ry + u * (0.17 if sgn < 0 else 0.13)], 10, fill=(255, 150, 190), outline=OUT, width=4)
+        for k in (0.05, 0.1):
+            d.ellipse([px + sgn * u * 0.026 - 6, ry + u * k - 6, px + sgn * u * 0.026 + 6, ry + u * k + 6], fill=(255, 255, 255))
+    d.chord([px - u * 0.05, ry - u * 0.025, px + u * 0.05, ry + u * 0.045], 180, 360, fill=(255, 150, 190), outline=OUT, width=4)
+    px = pegs[2]   # little orange backpack
+    d.rounded_rectangle([px - u * 0.05, ry + u * 0.02, px + u * 0.05, ry + u * 0.15], 18, fill=(255, 170, 80), outline=OUT, width=5)
+    d.rounded_rectangle([px - u * 0.035, ry + u * 0.08, px + u * 0.035, ry + u * 0.13], 10, fill=(255, 205, 130), outline=OUT, width=4)
+    d.arc([px - u * 0.03, ry - u * 0.01, px + u * 0.03, ry + u * 0.05], 180, 360, fill=OUT, width=5)
+    # bench (far left) with a yellow cushion
+    bx0, bx1 = (W * 0.0, W * 0.2) if L else (W * -0.05, W * 0.22)
+    by = H * (ground - (0.1 if L else 0.065))
+    d.rounded_rectangle([bx0, by, bx1, by + H * 0.025], 8, fill=(196, 140, 98), outline=OUT, width=5)
+    for lx in (bx0 + (bx1 - bx0) * 0.12, bx1 - (bx1 - bx0) * 0.12):
+        d.rectangle([lx - 10, by + H * 0.025, lx + 10, H * ground], fill=(176, 120, 82), outline=OUT, width=3)
+    d.rounded_rectangle([bx0 + 10, by - H * 0.03, bx1 - 10, by + 4], 18, fill=(255, 215, 100), outline=OUT, width=5)
+    # cubby shelf (far right) with blue boots + plant
+    cx0, cx1 = (W * 0.84, W * 1.0) if L else (W * 0.80, W * 1.03)
+    cy0 = H * (ground - (0.16 if L else 0.1))
+    d.rectangle([cx0, cy0, cx1, H * ground], fill=(205, 150, 115), outline=OUT, width=5)
+    d.line([(cx0, (cy0 + H * ground) / 2), (cx1, (cy0 + H * ground) / 2)], fill=OUT, width=4)
+    d.rectangle([cx0 + 10, cy0 + 10, cx1 - 10, (cy0 + H * ground) / 2 - 6], fill=(176, 120, 82))
+    bs = (H * ground - cy0) * 0.4
+    for k in (0, 1):
+        x = cx0 + (cx1 - cx0) * (0.3 + 0.35 * k)
+        d.rounded_rectangle([x - bs * 0.25, (cy0 + H * ground) / 2 + bs * 0.15, x + bs * 0.2, H * ground - 6], 10, fill=(90, 150, 235), outline=OUT, width=4)
+        E(d, x + bs * 0.12, H * ground - 14, bs * 0.3, bs * 0.12, (90, 150, 235, 255), w=4)
+    px = (cx0 + cx1) / 2
+    d.polygon([(px - bs * 0.3, cy0), (px + bs * 0.3, cy0), (px + bs * 0.22, cy0 - bs * 0.5), (px - bs * 0.22, cy0 - bs * 0.5)], fill=(235, 120, 90), outline=OUT)
+    for a in (-0.6, -0.2, 0.2, 0.6):
+        E(d, px + a * bs * 0.7, cy0 - bs * 0.75 - abs(a) * -bs * 0.2, bs * 0.16, bs * 0.3, (90, 175, 110, 255), w=4)
+    # round braided rainbow rug, front-centre
+    rcx, rcy = W * 0.5, H * (ground + (0.075 if L else 0.1))
+    rrx, rry = W * (0.27 if L else 0.42), H * (0.06 if L else 0.07)
+    for k, c in enumerate([(255, 140, 140), (255, 200, 110), (140, 210, 150), (130, 180, 240), (200, 160, 235)]):
+        f = 1 - k * 0.18
+        d.ellipse([rcx - rrx * f, rcy - rry * f, rcx + rrx * f, rcy + rry * f], fill=c, outline=(150, 110, 90) if k == 0 else None, width=3)
+    return im
+
+
+_background_base18 = background
+
+
+def background(kind, W, H):
+    if kind == "boot_room":
+        return _boot_room(W, H, 0.86 if W > H else 0.74, random.Random(58)), None, []
+    return _background_base18(kind, W, H)
+
+
+CHARS.update({
+    "pip_d0": dict(fn=pup_dress, kw=dict(parts=""), h=0.40),
+    "pip_mitears": dict(fn=pup_dress, kw=dict(parts="mitears"), h=0.40),
+    "pip_d_hat": dict(fn=pup_dress, kw=dict(parts="hat"), h=0.40),
+    "pip_d_hatmitt": dict(fn=pup_dress, kw=dict(parts="hatmitt+hat"), h=0.40),
+    "pip_d_hs": dict(fn=pup_dress, kw=dict(parts="hat+scarf"), h=0.40),
+    "pip_d_hsm": dict(fn=pup_dress, kw=dict(parts="hat+scarf+mitts"), h=0.40),
+    "pip_d_all": dict(fn=pup_dress, kw=dict(parts="hat+scarf+mitts+boots"), h=0.44),
+    "mitt_basket": dict(fn=mitt_basket, kw=dict(), h=0.13),
+    "mitt_basket_tipped": dict(fn=mitt_basket, kw=dict(tipped=True), h=0.13),
+})
+for _c in MITT_COLS:
+    CHARS["mitt_" + _c] = dict(fn=mitt_single, kw=dict(col=_c), h=0.08)
+    CHARS["mittpair_" + _c] = dict(fn=mitt_pair, kw=dict(col=_c), h=0.08)
+CHARS["mittpair_odd"] = dict(fn=mitt_pair, kw=dict(col="blue", odd="green"), h=0.08)

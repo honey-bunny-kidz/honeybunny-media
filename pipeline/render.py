@@ -27,6 +27,11 @@ for _k, _base in {"honey_berry": "honey", "honey_pj": "honey", "honey_rain": "ho
         KIDS.add(_k)
 
 
+# ep058: Pip's getting-dressed stages speak with Pip's voice
+for _k in ("pip_d0", "pip_mitears", "pip_d_hat", "pip_d_hatmitt", "pip_d_hs", "pip_d_hsm", "pip_d_all"):
+    VOICES[_k] = VOICES["pip"]
+    KIDS.add(_k)
+
 def sentences(t):
     parts = re.split(r"(?<=[.!?])\s+", t.strip())
     out, cur = [], ""

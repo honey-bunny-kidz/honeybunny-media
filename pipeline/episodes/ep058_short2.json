@@ -1,0 +1,223 @@
+{
+ "id": "ep058_short2",
+ "title": "Pop! Find the Mitten Pairs with Pip Puppy",
+ "thumbnail": {
+  "text": "Same or Different?",
+  "badge": "Learn Pairs",
+  "bg": "boot_room",
+  "cast": [
+   {
+    "id": "pip",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "mittpair_odd",
+    "x": 0.66,
+    "y": 0.66,
+    "scale": 2.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "boot_room",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "mittpair_odd",
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "Pop! A blue mitten and a green mitten. Same or different?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Different! They are not a pair."
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "mittpair_red",
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Two red mittens with hearts. Are they the same?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Yes! Two the same make a pair!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "mitt_blue",
+     "x": 0.4,
+     "y": 0.56,
+     "scale": 1.0
+    },
+    {
+     "id": "mitt_blue",
+     "x": 0.6,
+     "y": 0.56,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "What shape is on the blue mittens?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A star! A blue star pair!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "mittpair_pink",
+     "x": 0.5,
+     "y": 0.56,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Two mittens with white dots. What colour are they?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Pink! Pink polka dots!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2,
+     "scale": 0.66
+    },
+    {
+     "id": "mittpair_red",
+     "x": 0.38,
+     "y": 0.48,
+     "scale": 0.75
+    },
+    {
+     "id": "mittpair_blue",
+     "x": 0.62,
+     "y": 0.48,
+     "scale": 0.75
+    },
+    {
+     "id": "mittpair_pink",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.75
+    },
+    {
+     "id": "lulu",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "How many pairs did we find? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three! Three pairs of mittens!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}
