@@ -4673,5 +4673,65 @@
   "youtube_long": "sonap",
   "sonap_post_id": "79c176c5-09d4-4429-8612-e89f32eb3c19",
   "sonap_scheduled_at": "2026-12-19T23:00:00Z"
+ },
+ {
+  "id": "ep058",
+  "date": "2026-12-19",
+  "title": "Pip Puppy and Lulu's Get-Dressed-for-Snow Song",
+  "type": "learn-along (matching mitten pairs: same/different, colours red/yellow/blue/green/pink/purple, patterns heart/star/stripes/dots/snowflake, count 5 pairs, count 10 fingers; getting dressed in order hat-scarf-mittens-boots; original 'Hat, Scarf, Mittens, Boots' get-dressed song with pull-down/turn-around/wiggle/stomp actions)",
+  "trend": "LEARN - calendar row 2026-12-19 (Pip Puppy and Lulu's Get-Dressed-for-Snow Song; routine-song rule from week 7); Pip + Lulu lead, Mama (no new friend); new setting vs ep027 (Pip's boot room, mitten-pair matching game, lost-mitten twist); 7-beat 5:27 with banner cold open ('Flop! Who's wearing mittens on his ears?'); ask-and-pause x14 (who has mittens on ears, where do mittens go, same?, same or different, pink colour, how many pairs + five fingers, where is the purple mitten, what goes on first, what's peeking out, what goes on next, turn around, where did Lulu's mitten go, wiggle + count ten fingers, what goes on feet, three stomps, why wear mittens) + funny mittens on ears (Pip, then Lulu) + gentle twist (the lost purple mitten was hiding in Pip's hat - it is Mama's, so Mama comes out to play); teaser for ep059 Winter Wiggle Parade; new art: boot_room bg, mitt_*/mittpair_* mittens, mitt_basket(_tipped), pip_d_* dressing stages, pip_mitears",
+  "duration_s": 326.9,
+  "shorts": {
+   "short": {
+    "title": "Flop! Mittens on Pip Puppy's Ears? #shorts",
+    "hook": "Flop! Who's wearing mittens on his ears? + purple mitten in Pip's hat",
+    "duration_s": 68.9
+   },
+   "short2": {
+    "title": "Pop! Find the Mitten Pairs with Pip Puppy #shorts",
+    "hook": "Pop! Same or different? match pairs, star shape, pink, count 3 pairs",
+    "duration_s": 65.2
+   },
+   "short3": {
+    "title": "Hat, Scarf, Mittens, Boots! Pip Puppy's Song #shorts",
+    "hook": "Stomp, stomp! Who is ready for the snow? sing-along with pull/turn/wiggle/stomp actions",
+    "duration_s": 60.7
+   }
+  },
+  "video_files": [
+   "videos/ep058_full.mp4",
+   "videos/ep058_full.srt",
+   "videos/ep058_short.mp4",
+   "videos/ep058_short.srt",
+   "videos/ep058_short2.mp4",
+   "videos/ep058_short2.srt",
+   "videos/ep058_short3.mp4",
+   "videos/ep058_short3.srt"
+  ],
+  "thumbnail_files": [
+   "thumbnails/ep058_thumb.jpg",
+   "thumbnails/ep058_short_thumb.jpg",
+   "thumbnails/ep058_short2_thumb.jpg",
+   "thumbnails/ep058_short3_thumb.jpg"
+  ],
+  "thumbnail_text": {
+   "full": "Mittens on Ears?!",
+   "short": "Who's That?",
+   "short2": "Same or Different?",
+   "short3": "Stomp, Stomp!"
+  },
+  "buffer_post_ids": [
+   "6b2652acb69b913abbb85961",
+   "6b2652b087352906be14be0f"
+  ],
+  "buffer_posts": {
+   "6b2652acb69b913abbb85961": "FB reel short3 2026-12-19 16:30 +05:30",
+   "6b2652b087352906be14be0f": "FB reel short2 2026-12-19 18:30 +05:30"
+  },
+  "youtube_long": "sonap",
+  "sonap_post_id": "ee69896e-c93c-49d6-9632-287f9843db15",
+  "sonap_scheduled_at": "2026-12-20T00:00:00Z",
+  "youtube_title": "Pip Puppy and Lulu's Get-Dressed-for-Snow Song 🧤 Hat, Scarf, Mittens, Boots! | Honey Bunny Kidz",
+  "notes": "full video re-encoded crf30 AAC-LC (17.1 MB). Sonap github_path import OK, scheduled 12-20 00:00Z (7 PM ET). LEARN day: no FB full-video post; guess short (ep058_short) not posted (no YT Shorts since 12-01) - kept for compilations. Cleanup 12-19: removed published ep057 files; ep048_short2 kept (Buffer FB Reel still 'error' - Facebook permissions); mini012 kept (Sonap scheduled 12-19 23:00Z)."
  }
 ]
