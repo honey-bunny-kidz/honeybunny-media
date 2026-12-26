@@ -4076,7 +4076,7 @@
    "6b19223f1e49d360850b1239": "FB full video post 22:30 (SING day)"
   },
   "youtube_long": "sonap",
-  "notes": "Sonap failed again: import_media github_path -> 'GitHub Bad credentials' (token expired); media_url (15.3 MB, AAC-LC crf 30) import and schedule_post -> 'Bad Request'. No Sonap post created. Upload ep048 by hand. Short guess (ep048_short) not posted anywhere (YouTube Shorts stopped 12-01; FB gets short3+short2) - kept for compilations. 2026-12-15: ep048_short2 FB Reel still Buffer 'error' (Facebook permissions) - ep048_short2 files kept. 2026-12-25: ep048_short2 FB Reel still Buffer 'error' (permissions) - files kept.",
+  "notes": "Sonap failed again: import_media github_path -> 'GitHub Bad credentials' (token expired); media_url (15.3 MB, AAC-LC crf 30) import and schedule_post -> 'Bad Request'. No Sonap post created. Upload ep048 by hand. Short guess (ep048_short) not posted anywhere (YouTube Shorts stopped 12-01; FB gets short3+short2) - kept for compilations. 2026-12-15: ep048_short2 FB Reel still Buffer 'error' (Facebook permissions) - ep048_short2 files kept. 2026-12-25: ep048_short2 FB Reel still Buffer 'error' (permissions) - files kept. 2026-12-26: ep048_short2 FB Reel still Buffer 'error' (permissions) - files kept.",
   "sonap_post_id": "be4b82d1-b623-4a39-8795-ba26cc2cd7b2",
   "sonap_scheduled_at": "2026-12-14T01:00Z",
   "sonap_video_file": "videos/ep048_full.mp4",
@@ -5209,5 +5209,65 @@
   "youtube_long": "sonap",
   "sonap_post_id": "95a1c388-5e74-47f6-a284-e243cbba1e6f",
   "sonap_scheduled_at": "2026-12-26T23:00:00Z"
+ },
+ {
+  "id": "ep065",
+  "date": "2026-12-26",
+  "title": "Pip Puppy and Lulu's Snack Time Manners",
+  "type": "learn-along (manners: wash, sit, please, thank you, wait your turn, share; fruit colours red apple / yellow banana / orange orange / green grapes; take turns with the fruit bowl first-next-last + count to three while waiting; a grown-up cuts an apple into two halves (same size?) and finds the five-point seed star inside, then four pieces (count 1-4, one left over); little bites - chew, swallow, then talk; grown-up halves the grapes so they are safe, count 6 and share 3 + 3 fairly; twist: Sammy Squirrel knocks and Pip shares the leftover apple piece; wipe crumbs + help clear plates; original 'Snack Time Song' taught line by line then sung through)",
+  "trend": "LEARN - calendar row 2026-12-26 (Pip Puppy and Lulu's Snack Time Manners, hook 'Crunch, crunch! Can you munch like Pip Puppy?'; short2 = halve-the-apple countdown game per week-8 note); Pip + Lulu lead, Mama, Sammy Squirrel returns (no new friend); new setting snack_nook + fruit/apple-board/grape-plate props; 7 beats: banner cold open on the munch copy-me action, problem 0:12, funny 1 banana hat 0:39, 4 learn segments (fruit colours / please + turns / halves + star / count + share grapes), funny 2 puffy cheeks, twist Sammy shares, song taught + sung, chorus ending + teaser for ep066 Penny Penguin; 42 scenes, 11:40, ask-and-pause x39",
+  "duration_s": 699.9,
+  "shorts": {
+   "short": {
+    "title": "Who's Wearing a Banana Hat? Pip Puppy #shorts",
+    "hook": "Crunch, crunch! Can you munch like Pip? -> grab, Boing! who's wearing a banana hat? -> Pip; please + thank you",
+    "duration_s": 63.9
+   },
+   "short2": {
+    "title": "3, 2, 1... Chop! Count Apple Pieces with Lulu #shorts",
+    "hook": "countdown game: 3-2-1 chop = 2 halves + a star inside, 3-2-1 chop = 4 pieces; payoff: one for each friend, the last for Sammy",
+    "duration_s": 75.0
+   },
+   "short3": {
+    "title": "Nibble, Nibble! Can You Nibble Like Pip Puppy? #shorts",
+    "hook": "Puff! whose cheeks? -> Pip; Nibble, nibble! can you nibble like Pip? + Snack Time Song with actions",
+    "duration_s": 70.2
+   }
+  },
+  "video_files": [
+   "videos/ep065_full.mp4",
+   "videos/ep065_full.srt",
+   "videos/ep065_short.mp4",
+   "videos/ep065_short.srt",
+   "videos/ep065_short2.mp4",
+   "videos/ep065_short2.srt",
+   "videos/ep065_short3.mp4",
+   "videos/ep065_short3.srt"
+  ],
+  "thumbnail_files": [
+   "thumbnails/ep065_thumb.jpg",
+   "thumbnails/ep065_short_thumb.jpg",
+   "thumbnails/ep065_short2_thumb.jpg",
+   "thumbnails/ep065_short3_thumb.jpg"
+  ],
+  "thumbnail_text": {
+   "full": "Banana Hat?!",
+   "short": "Who's That?!",
+   "short2": "Star Inside?!",
+   "short3": "Puffy Cheeks?!"
+  },
+  "buffer_post_ids": [
+   "6b2f8ef72b0a87107432a65c",
+   "6b2f8ef72b0a87107432a69d"
+  ],
+  "buffer_posts": {
+   "6b2f8ef72b0a87107432a65c": "FB reel short3 2026-12-26 16:30 +05:30",
+   "6b2f8ef72b0a87107432a69d": "FB reel short2 2026-12-26 18:30 +05:30"
+  },
+  "youtube_long": "sonap",
+  "sonap_post_id": "fcb7069c-dc9b-4fef-8be9-c9b7840c432e",
+  "sonap_scheduled_at": "2026-12-27T00:00:00Z",
+  "youtube_title": "Pip Puppy and Lulu's Snack Time Manners 🍎 Please, Thank You & Sharing for Kids | Honey Bunny Kidz",
+  "notes": "full re-encoded AAC-LC 96k (34 MB; sandbox forced x264 veryfast crf 28). Sonap github_path import OK, scheduled 12-27 00:00Z (7 PM ET). LEARN day: no FB full-video post. YouTube Shorts not on Buffer (channel removed 12-01); short (guess) kept for compilations. Unknown folder videos/political-exposed/ left untouched."
  }
 ]
