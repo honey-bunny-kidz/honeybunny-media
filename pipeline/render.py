@@ -63,6 +63,11 @@ for _k, _b in (("pip_sparkle", "pip"), ("lulu_sparkle", "lulu")):
     VOICES[_k] = VOICES[_b]
     KIDS.add(_k)
 
+# ep065: Snack Time Manners - Pip's banana-hat / puffy-cheeks / munching variants speak with Pip's voice
+for _k, _b in (("pip_bananahat", "pip"), ("pip_cheeks", "pip"), ("pip_munch", "pip")):
+    VOICES[_k] = VOICES[_b]
+    KIDS.add(_k)
+
 def sentences(t):
     parts = re.split(r"(?<=[.!?])\s+", t.strip())
     out, cur = [], ""

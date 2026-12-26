@@ -11604,3 +11604,354 @@ CHARS.update({
 for _k in _WCARD:
     CHARS["wcard_" + _k] = dict(fn=wash_card, kw=dict(kind=_k), h=0.10)
     CHARS["wcard_%s_glow" % _k] = dict(fn=wash_card, kw=dict(kind=_k, glow=True), h=0.10)
+
+
+# ---------------------------------------------------------------- ep065: Pip Puppy and Lulu's Snack Time Manners
+FRUIT_RED, FRUIT_YEL, FRUIT_ORA = (235, 80, 85, 255), (255, 220, 90, 255), (255, 160, 60, 255)
+FRUIT_GRN, FRUIT_GRN2 = (150, 210, 95, 255), (190, 235, 140, 255)
+
+
+def _banana(d, cx, cy, s, face=True, eyes="open"):
+    """a curved yellow banana (smile shape) centred at cx, cy; s = half length."""
+    pts_top, pts_bot = [], []
+    for k in range(21):
+        t = -1 + 2 * k / 20
+        x = cx + t * s
+        yc = cy + (t * t) * (-s * 0.32) + s * 0.10
+        th = s * 0.26 * (1 - 0.55 * t * t)
+        pts_top.append((x, yc - th)); pts_bot.append((x, yc + th))
+    d.polygon(pts_top + pts_bot[::-1], fill=FRUIT_YEL, outline=OUT)
+    d.line(pts_top, fill=OUT, width=max(4, int(s * 0.04))); d.line(pts_bot, fill=OUT, width=max(4, int(s * 0.04)))
+    for p in (pts_top[0], pts_top[-1]):
+        E(d, p[0], p[1] + s * 0.06, s * 0.06, s * 0.06, (120, 85, 60, 255), w=0)
+    d.line([(cx - s * 0.6, cy - s * 0.02), (cx + s * 0.6, cy - s * 0.02)], fill=(255, 240, 160, 255), width=max(3, int(s * 0.05)))
+    if face:
+        _face(d, cx, cy + s * 0.08, s * 0.42, eyes)
+
+
+def _orange(d, cx, cy, r, face=True, eyes="open"):
+    E(d, cx, cy, r, r, FRUIT_ORA, w=max(5, int(r * 0.06)))
+    for k in range(9):
+        a = k * 0.7
+        E(d, cx + math.cos(a) * r * 0.62, cy + math.sin(a) * r * 0.62, r * 0.03, r * 0.03, (230, 130, 40, 255), w=0)
+    E(d, cx - r * 0.42, cy - r * 0.45, r * 0.16, r * 0.1, (255, 205, 140, 255), w=0)
+    d.ellipse([cx + r * 0.02, cy - r * 1.18, cx + r * 0.55, cy - r * 0.86], fill=(110, 190, 110, 255), outline=OUT, width=5)
+    d.line([cx, cy - r * 0.98, cx + r * 0.02, cy - r * 0.85], fill=(120, 80, 55, 255), width=8)
+    if face:
+        _face(d, cx, cy + r * 0.1, r * 0.85, eyes)
+
+
+def _grape(d, x, y, r, col=FRUIT_GRN, half=False):
+    if half:   # a grape cut in half by a grown-up: flat side up, pale inside
+        d.chord([x - r, y - r * 0.9, x + r, y + r * 1.1], 0, 180, fill=col, outline=OUT, width=4)
+        E(d, x, y + r * 0.08, r * 0.86, r * 0.32, (215, 245, 175, 255), ol=OUT, w=3)
+    else:
+        E(d, x, y, r, r, col, w=4)
+        E(d, x - r * 0.35, y - r * 0.35, r * 0.25, r * 0.18, (235, 255, 220, 255), w=0)
+
+
+def _grape_bunch(d, cx, cy, r, face=True, eyes="open"):
+    d.line([cx, cy - r * 3.1, cx + r * 0.3, cy - r * 3.9], fill=(120, 80, 55, 255), width=max(6, int(r * 0.25)))
+    d.ellipse([cx + r * 0.3, cy - r * 4.1, cx + r * 1.7, cy - r * 3.3], fill=(110, 190, 110, 255), outline=OUT, width=5)
+    rows = [(-2.4, [-1.5, -0.5, 0.5, 1.5]), (-0.9, [-1.0, 0.0, 1.0]), (0.6, [-0.5, 0.5]), (1.9, [0.0])]
+    for (ry, xs) in rows:
+        for rx in xs:
+            _grape(d, cx + rx * r * 1.75, cy + ry * r * 0.95, r)
+    if face:
+        _face(d, cx, cy - r * 0.9, r * 1.6, eyes)
+
+
+def _apple_half(d, cx, cy, r, star=True):
+    """an apple cut ACROSS: red rim, cream flesh, a five-point seed star in the middle."""
+    E(d, cx, cy, r, r * 0.95, FRUIT_RED, w=max(5, int(r * 0.05)))
+    E(d, cx, cy, r * 0.86, r * 0.82, (255, 246, 214, 255), ol=(235, 200, 150, 255), w=3)
+    if star:
+        pts = []
+        for k in range(10):
+            a = -math.pi / 2 + k * math.pi / 5
+            rr = r * (0.36 if k % 2 == 0 else 0.15)
+            pts.append((cx + math.cos(a) * rr, cy + math.sin(a) * rr))
+        d.polygon(pts, fill=(245, 225, 170, 255), outline=(200, 160, 100, 255))
+        for k in range(5):
+            a = -math.pi / 2 + k * 2 * math.pi / 5
+            E(d, cx + math.cos(a) * r * 0.24, cy + math.sin(a) * r * 0.24, r * 0.05, r * 0.08, (120, 80, 55, 255), w=0)
+
+
+def _apple_wedge(d, cx, cy, r, face=True):
+    """an apple quarter lying down: red skin curve on the bottom, cream flesh on top (seeds removed)."""
+    d.pieslice([cx - r, cy - r * 0.9, cx + r, cy + r * 0.9], 0, 180, fill=FRUIT_RED, outline=OUT, width=max(4, int(r * 0.06)))
+    d.pieslice([cx - r * 0.86, cy - r * 0.75, cx + r * 0.86, cy + r * 0.75], 0, 180, fill=(255, 246, 214, 255))
+    d.line([cx - r, cy, cx + r, cy], fill=OUT, width=max(4, int(r * 0.06)))
+    if face:
+        _tiny_face(d, cx, cy + r * 0.32, r * 0.42)
+
+
+def _board(d, cx, cy, w, h):
+    d.rounded_rectangle([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], h * 0.3, fill=(225, 175, 120, 255), outline=OUT, width=7)
+    d.rounded_rectangle([cx + w / 2 - 6, cy - h * 0.14, cx + w / 2 + h * 0.5, cy + h * 0.14], h * 0.12, fill=(225, 175, 120, 255), outline=OUT, width=7)
+    E(d, cx + w / 2 + h * 0.36, cy, h * 0.06, h * 0.06, (160, 115, 80, 255), w=0)
+    d.line([cx - w * 0.4, cy - h * 0.2, cx + w * 0.3, cy - h * 0.2], fill=(240, 200, 150, 255), width=5)
+
+
+def fruit_prop(eyes="open", m=0, h=150, kind="banana"):
+    W, H = 520, 520
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if kind == "banana":
+        _banana(d, 260, 250, 230, eyes=eyes)
+    elif kind == "orange":
+        _orange(d, 260, 300, 190, eyes=eyes)
+    elif kind == "grapes":
+        _grape_bunch(d, 250, 330, 52, eyes=eyes)
+    elif kind == "applepiece":
+        _apple_wedge(d, 260, 230, 220, face=True)
+    return finish(im, (int(h * W / H), h))
+
+
+def fruit_bowl(eyes="open", m=0, h=150):
+    """ep065: a wooden fruit bowl: red apple, yellow banana, orange, green grapes and two blueberries."""
+    W, H = 900, 600
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    _grape_bunch(d, 640, 330, 38, face=False)
+    E(d, 290, 330, 120, 112, FRUIT_RED, w=8)
+    d.line([290, 225, 300, 175], fill=(120, 80, 55, 255), width=12)
+    d.ellipse([300, 170, 390, 215], fill=(110, 190, 110, 255), outline=OUT, width=5)
+    _orange(d, 470, 350, 105, face=False)
+    _banana(d, 450, 250, 230, face=False)
+    for x in (380, 560):
+        E(d, x, 420, 34, 34, (80, 110, 210, 255), w=5)
+    d.chord([90, 250, 810, 590], 0, 180, fill=(215, 160, 110, 255), outline=OUT, width=9)
+    d.line([110, 420, 790, 420], fill=OUT, width=9)
+    for k in range(5):
+        d.arc([150 + k * 125, 440, 260 + k * 125, 520], 20, 160, fill=(185, 130, 85, 255), width=6)
+    _face(d, 450, 500, 120, eyes)
+    return finish(im, (int(h * W / H), h))
+
+
+def apple_board(eyes="open", m=0, h=150, stage="whole"):
+    """ep065: Mama's wooden cutting board (grown-up job). stage whole / halves (cut across: a star inside!) /
+    quarters (four pieces, seeds out)."""
+    W, H = 1000, 520
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    _board(d, 460, 380, 820, 220)
+    if stage == "whole":
+        d.ellipse([310, 120, 520, 420], fill=FRUIT_RED, outline=OUT, width=8)
+        d.ellipse([400, 120, 610, 420], fill=FRUIT_RED, outline=OUT, width=8)
+        d.rectangle([380, 140, 540, 400], fill=FRUIT_RED)
+        d.line([460, 140, 470, 50], fill=(120, 80, 55, 255), width=14)
+        d.ellipse([475, 45, 590, 105], fill=(110, 190, 110, 255), outline=OUT, width=6)
+        E(d, 360, 200, 28, 36, (255, 170, 170, 255), w=0)
+        _tiny_face(d, 460, 300, 100, eyes)
+    elif stage == "halves":
+        _apple_half(d, 300, 300, 150)
+        _apple_half(d, 640, 300, 150)
+        for x, y in ((470, 120), (130, 150), (800, 140)):
+            _sparkle(d, x, y, 26)
+    else:
+        for (x, y) in ((200, 300), (400, 270), (600, 300), (800, 270)):
+            _apple_wedge(d, x, y - 60, 120)
+    return finish(im, (int(h * W / H), h))
+
+
+def grape_plate(eyes="open", m=0, h=150, n=6, half=True):
+    """ep065: a round blue plate with n grapes (cut in halves by a grown-up = safe for little mouths)."""
+    W, H = 900, 420
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    E(d, 450, 300, 420, 95, (150, 200, 245, 255), w=7)
+    E(d, 450, 288, 340, 65, (200, 230, 255, 255), w=0)
+    slots = [(270, 240), (390, 240), (510, 240), (630, 240), (330, 305), (570, 305)]
+    order = [0, 1, 2, 3, 4, 5]
+    for k in order[:n]:
+        x, y = slots[k]
+        _grape(d, x, y - 10, 52, half=half)
+    return finish(im, (int(h * W / H), h))
+
+
+def _pip_canvas(eyes, m, pad_top=150, pad_side=80):
+    base = puppy(eyes=eyes, m=m, h=1000)
+    bw, bh = base.size
+    big = Image.new("RGBA", (bw + pad_side * 2, bh + pad_top), (0, 0, 0, 0))
+    big.alpha_composite(base, (pad_side, pad_top))
+    return big, ImageDraw.Draw(big), (lambda x: x + pad_side), (lambda y: y + pad_top)
+
+
+def pup_bananahat(eyes="open", m=0, h=400):
+    """ep065: funny - Pip grabbed too fast and the banana flopped onto his head like a hat (voice = pip)."""
+    big, d, X, Y = _pip_canvas(eyes, m)
+    _banana(d, X(450), Y(120), 250, face=False)
+    for (x, y) in ((170, 110), (730, 110)):
+        d.arc([X(x) - 40, Y(y) - 40, X(x) + 40, Y(y) + 40], 200, 340, fill=OUT, width=7)
+    W2, H2 = big.size
+    return finish(big, (int(h * W2 / H2), h))
+
+
+def pup_cheeks(eyes="open", m=0, h=400):
+    """ep065: funny - Pip talking with his mouth full: big round puffy cheeks + a few crumbs (voice = pip)."""
+    big, d, X, Y = _pip_canvas(eyes, 0)
+    fur = (240, 200, 140, 255)
+    for sx in (-1, 1):
+        E(d, X(450 + sx * 150), Y(530), 120, 100, fur, w=7)
+        E(d, X(450 + sx * 165), Y(540), 45, 26, (255, 160, 170, 210), w=0)
+    E(d, X(450), Y(540), 120, 90, (253, 242, 225, 255), w=7)
+    E(d, X(450), Y(478), 42, 28, (70, 45, 50, 255), w=0)
+    E(d, X(440), Y(470), 12, 7, (255, 255, 255, 255), w=0)
+    d.line([X(420), Y(565), X(480), Y(565)], fill=OUT, width=8)
+    for (x, y) in ((380, 640), (520, 650), (455, 660)):
+        E(d, X(x), Y(y), 9, 7, (245, 225, 170, 255), w=3)
+    W2, H2 = big.size
+    return finish(big, (int(h * W2 / H2), h))
+
+
+def pup_munch(eyes="open", m=0, h=400):
+    """ep065: Pip munching an apple piece: paw up with a wedge, 'crunch' zigzags (song action; voice = pip)."""
+    big, d, X, Y = _pip_canvas(eyes, m)
+    E(d, X(655), Y(650), 62, 72, (236, 190, 125, 255), w=7)
+    _apple_wedge(d, X(640), Y(560), 110, face=False)
+    for (x, y, s) in ((800, 450, 1), (820, 560, -1)):
+        pts = [(X(x) + k * 22, Y(y) + (18 if k % 2 else -18) * s) for k in range(5)]
+        d.line(pts, fill=OUT, width=7)
+    W2, H2 = big.size
+    return finish(big, (int(h * W2 / H2), h))
+
+
+def _snack_nook(W, H, ground, rnd):
+    """ep065: Lulu's cosy cottage kitchen snack nook on a snowy afternoon: lemon wall with tiny fruit dots,
+    lilac wainscot, round window onto the snowy garden with green gingham curtains, paper-heart garland,
+    plate rack with three coloured plates (landscape right), wooden floor and a low snack table with a
+    mint gingham cloth front-centre: props stand ON it at y=0.74 landscape (x 0.36-0.64) / y=0.64 vertical.
+    Friends beside it (landscape x<=0.24 / >=0.74; vertical 0.17/0.83 scale 0.62)."""
+    L = W > H
+    im = grad(W, H, (255, 243, 200), (255, 248, 225))
+    d = ImageDraw.Draw(im)
+    cols = [(240, 120, 120), (255, 175, 90), (150, 210, 110), (140, 170, 240)]
+    step = int(W * (0.06 if L else 0.1))
+    for j, y in enumerate(range(int(step * 0.6), int(H * ground), step)):
+        for i, x in enumerate(range((step // 2) * (j % 2), W + step, step)):
+            c = cols[(i + j) % 4]
+            E(d, x, y, step * 0.08, step * 0.08, c + (255,), w=0)
+            d.line([x, y - step * 0.08, x + step * 0.04, y - step * 0.15], fill=(120, 170, 90), width=3)
+    wy = H * (ground - (0.17 if L else 0.11))
+    d.rectangle([0, wy, W, H * ground], fill=(215, 200, 240))
+    for k in range(0, W, int(W * (0.035 if L else 0.06))):
+        d.line([k, wy, k, H * ground], fill=(195, 180, 225), width=3)
+    d.rectangle([0, wy - 8, W, wy + 6], fill=(255, 252, 244), outline=OUT, width=3)
+    # round window with the snowy garden
+    cx, cy = W * 0.5, H * (0.32 if L else 0.27)
+    r = H * (0.19 if L else 0.13) if L else W * 0.24
+    sw2 = int(r * 2)
+    sky = grad(sw2, sw2, (165, 200, 245), (240, 228, 245))
+    sd = ImageDraw.Draw(sky)
+    hills(sd, sw2, sw2, 0.66, 0.08, (246, 248, 255), 6)
+    sd.rectangle([0, sw2 * 0.78, sw2, sw2], fill=(250, 252, 255))
+    for (px, s) in ((0.22, 0.34), (0.80, 0.28)):
+        bx, base = sw2 * px, sw2 * 0.80
+        for j in range(3):
+            yy = base - sw2 * s * (0.25 + j * 0.28)
+            ww = sw2 * s * (0.36 - j * 0.09)
+            sd.polygon([(bx - ww, yy + sw2 * s * 0.18), (bx + ww, yy + sw2 * s * 0.18), (bx, yy - sw2 * s * 0.2)], fill=(110, 170, 140))
+            sd.polygon([(bx - ww * 0.6, yy - sw2 * s * 0.02), (bx + ww * 0.6, yy - sw2 * s * 0.02), (bx, yy - sw2 * s * 0.2)], fill=(255, 255, 255))
+    for i in range(40):
+        x, y = rnd.uniform(0, sw2), rnd.uniform(0, sw2 * 0.9)
+        rr = rnd.uniform(3, 6)
+        sd.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(255, 255, 255))
+    mask = Image.new("L", (sw2, sw2), 0)
+    ImageDraw.Draw(mask).ellipse([0, 0, sw2 - 1, sw2 - 1], fill=255)
+    d.ellipse([cx - r - 18, cy - r - 18, cx + r + 18, cy + r + 18], fill=(255, 250, 240), outline=OUT, width=6)
+    im.paste(sky, (int(cx - r), int(cy - r)), mask)
+    d = ImageDraw.Draw(im)
+    d.line([(cx, cy - r), (cx, cy + r)], fill=(255, 250, 240), width=12)
+    d.line([(cx - r, cy), (cx + r, cy)], fill=(255, 250, 240), width=12)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=OUT, width=4)
+    # gingham curtains
+    for sx in (-1, 1):
+        x0 = cx + sx * (r + 10)
+        x1 = cx + sx * (r + W * (0.07 if L else 0.10))
+        xa, xb = min(x0, x1), max(x0, x1)
+        ytop, ybot = cy - r - H * 0.04, cy + r + H * 0.03
+        d.rectangle([xa, ytop, xb, ybot], fill=(200, 235, 190), outline=OUT, width=4)
+        gs = (xb - xa) / 4
+        for k in range(4):
+            d.rectangle([xa + k * gs + gs * 0.3, ytop + 4, xa + k * gs + gs * 0.7, ybot - 4], fill=(165, 215, 150))
+        for k in range(int((ybot - ytop) / gs)):
+            d.rectangle([xa + 4, ytop + k * gs + gs * 0.3, xb - 4, ytop + k * gs + gs * 0.7], fill=(175, 222, 160))
+        d.ellipse([xa + (xb - xa) * 0.2, cy + r * 0.2, xb - (xb - xa) * 0.2, cy + r * 0.35], fill=(240, 120, 140), outline=OUT, width=3)
+    d.rounded_rectangle([cx - W * (0.2 if L else 0.36), cy - r - H * 0.06, cx + W * (0.2 if L else 0.36), cy - r - H * 0.04], 6,
+                        fill=(205, 150, 105), outline=OUT, width=3)
+    # paper-heart garland across the top
+    gy = H * (0.035 if L else 0.05)
+    pts = [(x, gy + math.sin(x / W * math.pi) * H * 0.02) for x in range(0, W + 1, 20)]
+    d.line(pts, fill=(150, 110, 90), width=4)
+    nf = 11 if L else 6
+    hc = [(255, 140, 160), (255, 200, 90), (160, 210, 120), (150, 180, 245)]
+    for k in range(nf):
+        fx = W * (k + 0.5) / nf
+        fy = gy + math.sin(fx / W * math.pi) * H * 0.02 + H * 0.02
+        s = H * (0.016 if L else 0.011)
+        d.polygon([(fx - s * 1.1, fy - s * 0.3), (fx, fy + s * 1.2), (fx + s * 1.1, fy - s * 0.3)], fill=hc[k % 4], outline=OUT)
+        E(d, fx - s * 0.55, fy - s * 0.35, s * 0.6, s * 0.55, hc[k % 4] + (255,), w=0)
+        E(d, fx + s * 0.55, fy - s * 0.35, s * 0.6, s * 0.55, hc[k % 4] + (255,), w=0)
+    if L:
+        # plate rack (right) and a jar shelf (left)
+        sx0, sx1, sy = W * 0.80, W * 0.97, H * 0.42
+        d.rounded_rectangle([sx0, sy, sx1, sy + 18], 6, fill=(205, 150, 105), outline=OUT, width=4)
+        for j, c in enumerate(((240, 130, 150), (255, 200, 90), (140, 190, 240))):
+            px = sx0 + (sx1 - sx0) * (0.2 + j * 0.3)
+            E(d, px, sy - H * 0.065, H * 0.065, H * 0.065, c + (255,), w=5)
+            E(d, px, sy - H * 0.065, H * 0.04, H * 0.04, (255, 252, 244, 255), w=0)
+        jx0, jx1, jy = W * 0.03, W * 0.20, H * 0.40
+        d.rounded_rectangle([jx0, jy, jx1, jy + 18], 6, fill=(205, 150, 105), outline=OUT, width=4)
+        for j, c in enumerate(((255, 200, 120), (240, 140, 140), (200, 170, 235))):
+            jx = jx0 + (jx1 - jx0) * (0.2 + j * 0.3)
+            d.rounded_rectangle([jx - W * 0.022, jy - H * 0.10, jx + W * 0.022, jy], 14, fill=(235, 245, 255), outline=OUT, width=4)
+            d.rounded_rectangle([jx - W * 0.018, jy - H * 0.06, jx + W * 0.018, jy - 6], 10, fill=c)
+            d.rectangle([jx - W * 0.024, jy - H * 0.115, jx + W * 0.024, jy - H * 0.095], fill=(240, 120, 140), outline=OUT, width=3)
+    # floor
+    d.rectangle([0, H * ground, W, H], fill=(230, 190, 145))
+    for k in range(1, 6):
+        yy = H * ground + (H - H * ground) * k / 6
+        d.line([(0, yy), (W, yy)], fill=(210, 168, 125), width=3)
+    # snack table with a mint gingham cloth
+    ty = H * (0.74 if L else 0.64)
+    tx0, tx1 = W * (0.33 if L else 0.18), W * (0.67 if L else 0.82)
+    for lgx in (tx0 + 40, tx1 - 40):
+        d.rectangle([lgx - 14, ty, lgx + 14, H * (ground + 0.08)], fill=(185, 130, 90), outline=OUT, width=4)
+    cl = H * (0.075 if L else 0.05)
+    d.rounded_rectangle([tx0, ty - 6, tx1, ty + cl], 10, fill=(240, 252, 245), outline=OUT, width=5)
+    cs = (tx1 - tx0) / 16
+    for k in range(16):
+        if k % 2 == 0:
+            d.rectangle([tx0 + k * cs + 3, ty - 2, tx0 + (k + 1) * cs, ty + cl - 3], fill=(170, 225, 200))
+    d.rectangle([tx0 + 3, ty + cl * 0.35, tx1 - 3, ty + cl * 0.65], fill=(190, 235, 215))
+    for k in range(16):
+        d.chord([tx0 + k * cs, ty + cl - cs * 0.4, tx0 + (k + 1) * cs, ty + cl + cs * 0.4], 0, 180,
+                fill=(170, 225, 200) if k % 2 == 0 else (240, 252, 245), outline=OUT, width=3)
+    return im
+
+
+_background_base_ep065 = background
+
+
+def background(kind, W, H):
+    if kind == "snack_nook":
+        return _snack_nook(W, H, 0.86 if W > H else 0.74, random.Random(65)), None, []
+    return _background_base_ep065(kind, W, H)
+
+
+CHARS.update({
+    "banana": dict(fn=fruit_prop, kw=dict(kind="banana"), h=0.07),
+    "orange_fruit": dict(fn=fruit_prop, kw=dict(kind="orange"), h=0.07),
+    "apple_piece": dict(fn=fruit_prop, kw=dict(kind="applepiece"), h=0.07),
+    "grapes": dict(fn=fruit_prop, kw=dict(kind="grapes"), h=0.08),
+    "fruit_bowl": dict(fn=fruit_bowl, kw=dict(), h=0.09),
+    "apple_board": dict(fn=apple_board, kw=dict(stage="whole"), h=0.09),
+    "apple_halves": dict(fn=apple_board, kw=dict(stage="halves"), h=0.09),
+    "apple_quarters": dict(fn=apple_board, kw=dict(stage="quarters"), h=0.09),
+    "pip_bananahat": dict(fn=pup_bananahat, kw=dict(), h=0.40 * 1150 / 1000),
+    "pip_cheeks": dict(fn=pup_cheeks, kw=dict(), h=0.40 * 1150 / 1000),
+    "pip_munch": dict(fn=pup_munch, kw=dict(), h=0.40 * 1150 / 1000),
+})
+for _n in range(7):
+    CHARS["gplate%d" % _n] = dict(fn=grape_plate, kw=dict(n=_n), h=0.09)

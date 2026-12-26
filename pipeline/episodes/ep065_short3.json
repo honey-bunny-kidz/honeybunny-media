@@ -1,0 +1,257 @@
+{
+ "id": "ep065_short3",
+ "title": "Nibble Like Pip Puppy!",
+ "thumbnail": {
+  "text": "Puffy Cheeks?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snack_nook",
+  "cast": [
+   {
+    "id": "pip_cheeks",
+    "mouth": 2
+   },
+   {
+    "id": "lulu"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_cheeks",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "Puff!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Whose cheeks are so big and round?",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_cheeks",
+     "x": 0.17,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cheeks",
+     "text": "Mm-hmm! It's me, Pip!"
+    },
+    {
+     "who": "lulu",
+     "text": "Too much apple, Pip! Little bites. Chew, chew, swallow!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_munch",
+     "sfx": "crunch",
+     "text": "Nibble, nibble!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_munch",
+     "text": "Can you nibble like Pip Puppy? Tiny bites! Nibble, nibble!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's sing the snack time song! Do the actions with us!"
+    },
+    {
+     "who": "lulu",
+     "text": "Wash your paws, then sit, sit, sit! Say please, please, and wait a bit!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate3",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Take your turn, and share with me! Little bites, one, two, three!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_piece",
+     "x": 0.5,
+     "y": 0.52,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Say thank you! Crunch, crunch, yum!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_munch",
+     "text": "Sing it with us! Wash, sit, please, thank you, yum!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

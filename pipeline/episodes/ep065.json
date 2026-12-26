@@ -1,0 +1,1757 @@
+{
+ "id": "ep065",
+ "title": "Pip Puppy and Lulu's Snack Time Manners",
+ "thumbnail": {
+  "text": "Banana Hat?!",
+  "badge": "Learn Manners",
+  "bg": "snack_nook",
+  "cast": [
+   {
+    "id": "pip_bananahat",
+    "mouth": 2
+   },
+   {
+    "id": "lulu"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_munch",
+     "sfx": "crunch",
+     "text": "Crunch, crunch!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_munch",
+     "text": "Crunch, crunch! Can you munch like me, Pip Puppy? Munch, munch!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yum! But wait, Pip. Did you say please?",
+     "pause": 1.2
+    }
+   ],
+   "banner": "Pip Puppy and Lulu's Snack Time Manners",
+   "lead": 0.2
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Snack time, little ones! Look, a big bowl of fruit."
+    },
+    {
+     "who": "pip",
+     "text": "Fruit! I want it all, right now! Grab, grab, grab!"
+    },
+    {
+     "who": "lulu",
+     "text": "Oh, Pip! Snack time has manners. Please, thank you, and wait your turn!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_bananahat",
+     "x": 0.15,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bananahat",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Hee hee! Pip, what's on your head? Look!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_bananahat",
+     "text": "A banana hat! Oops. I grabbed too fast."
+    },
+    {
+     "who": "mama",
+     "text": "Silly puppy! Let's slow down and learn the snack time way."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is our snack time rule. Wash, sit, please, thank you, yum!"
+    },
+    {
+     "who": "lulu",
+     "text": "Can you say it with us? Wash, sit, please, thank you, yum!",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Wash, sit, please, thank you, yum! I like it!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "soap_bar",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu",
+     "x": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "First, wash! Do you remember how we wash our paws?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Wet, soap, scrub, rinse, dry! Scrub a dub dub!"
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Clean paws! Now we are ready for snack time."
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Next, sit. We always sit down when we eat. No running with snacks!"
+    },
+    {
+     "who": "pip",
+     "text": "Sit, sit! I'm sitting nicely, Mama."
+    },
+    {
+     "who": "lulu",
+     "text": "Are you sitting down too? Wiggle, wiggle, and sit!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_whole",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's look in the fruit bowl! What is this round fruit?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "An apple!"
+    },
+    {
+     "who": "lulu",
+     "text": "What colour is the apple?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Red! A red, shiny apple!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "banana",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "This one is long and curvy. What is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "A banana! The banana that was on my head!"
+    },
+    {
+     "who": "lulu",
+     "text": "What colour is the banana?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yellow! A yellow banana."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "orange_fruit",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "This one is round and bumpy. What is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "It's an orange! Now guess what colour it is.",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Orange! The orange is orange! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "grapes",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Lots of little round fruits, all together. What are they?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Grapes! Green grapes!"
+    },
+    {
+     "who": "mama",
+     "text": "Yes! A bunch of green grapes."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_whole",
+     "x": 0.37,
+     "y": 0.6,
+     "scale": 1.3
+    },
+    {
+     "id": "banana",
+     "x": 0.46,
+     "y": 0.6,
+     "scale": 1.3
+    },
+    {
+     "id": "orange_fruit",
+     "x": 0.55,
+     "y": 0.6,
+     "scale": 1.3
+    },
+    {
+     "id": "grapes",
+     "x": 0.64,
+     "y": 0.6,
+     "scale": 1.3
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's say them all! Red apple. Yellow banana. Orange orange. Green grapes!"
+    },
+    {
+     "who": "pip",
+     "text": "Which one is your favourite fruit?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "I like them all!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now, how do we ask for a snack?"
+    },
+    {
+     "who": "pip",
+     "text": "Um... gimme, gimme?"
+    },
+    {
+     "who": "lulu",
+     "text": "Not gimme! We use a magic word. Do you know the magic word?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Please! May I have a banana, please?"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "May I have an apple, please?"
+    },
+    {
+     "who": "mama",
+     "text": "What lovely manners! Yes, you may."
+    },
+    {
+     "who": "lulu",
+     "text": "When we say please, everybody smiles. Can you say please?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Please! Please is a happy word!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "We take turns with the fruit bowl. Lulu first, then Pip, then Mama."
+    },
+    {
+     "who": "pip",
+     "text": "But I want to go first!"
+    },
+    {
+     "who": "lulu",
+     "text": "Waiting is hard. Let's count to three while we wait."
+    },
+    {
+     "who": "lulu",
+     "text": "Count with us! One... two... three!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "My turn! I take one banana. Just one."
+    },
+    {
+     "who": "lulu",
+     "text": "Whose turn is next?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "My turn! I waited! I take one apple."
+    },
+    {
+     "who": "mama",
+     "text": "Well done, Pip! You waited for your turn."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And who is last?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Mama is last! I take one orange."
+    },
+    {
+     "who": "lulu",
+     "text": "First Lulu, then Pip, then Mama. Taking turns is fair!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_board",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Mama, this apple is too big for my mouth!"
+    },
+    {
+     "who": "mama",
+     "text": "Then I will cut it. Cutting is a grown-up job. Little paws stay back."
+    },
+    {
+     "who": "lulu",
+     "text": "Let's count down! Three... two... one...",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_halves",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "Chop!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "One apple, cut in two. How many pieces now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Two! Two halves!"
+    },
+    {
+     "who": "mama",
+     "text": "Two halves. Are they the same size?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! Two halves are the same size."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_halves",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Wait! Look inside the apple! What shape can you see?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A star! There's a star inside the apple!"
+    },
+    {
+     "who": "mama",
+     "text": "When we cut an apple across the middle, we find a little star."
+    },
+    {
+     "who": "pip",
+     "text": "Let's count the points! One, two, three, four, five!",
+     "pause": 1.0
+    }
+   ],
+   "rainbow": false
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_board",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "We don't eat the seeds. I take them out, and cut each half again."
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "Chop! Chop!",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "How many apple pieces now? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four! Four pieces!"
+    },
+    {
+     "who": "lulu",
+     "text": "One piece for Pip, one for Lulu, and one for Mama."
+    },
+    {
+     "who": "pip",
+     "text": "One piece is left! Who is it for?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Hmm. Let's keep it on the plate and see."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_piece",
+     "x": 0.32,
+     "y": 0.66,
+     "scale": 2.8
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Thank you, Mama!"
+    },
+    {
+     "who": "lulu",
+     "text": "Thank you is a magic word too! Can you say thank you?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "sfx": "crunch",
+     "text": "Crunch, crunch!",
+     "dur": 1.2,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip_cheeks",
+     "x": 0.15,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cheeks",
+     "text": "Mm-hmm! Thank... you... Lulu!"
+    },
+    {
+     "who": "lulu",
+     "text": "Hee hee! Pip, your cheeks are so big and round! What's in your mouth?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Apple! Too much apple!"
+    },
+    {
+     "who": "mama",
+     "text": "Little bites, Pip. Chew, chew, swallow, then talk."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_munch",
+     "text": "Chew, chew... gulp! Now I can talk!"
+    },
+    {
+     "who": "lulu",
+     "text": "Can you take a tiny bite, like a little mouse? Nibble, nibble!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_munch",
+     "text": "Nibble, nibble. Little bites are better!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate6",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now the green grapes. I cut every grape in half, so they are safe for little mouths."
+    },
+    {
+     "who": "lulu",
+     "text": "How many grapes are on the plate? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, four, five, six! Six grapes!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate6",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Six grapes! Can I have them all?"
+    },
+    {
+     "who": "lulu",
+     "text": "Let's share! Sharing means some for you, and some for me."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "gplate2",
+     "x": 0.29,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "gplate2",
+     "x": 0.71,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "pip",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.84
+    },
+    {
+     "id": "mama",
+     "x": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "One for Pip, one for Lulu. Two for Pip, two for Lulu."
+    },
+    {
+     "who": "lulu",
+     "text": "How many grapes are left on the big plate?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Two left! One more for you, and one more for me!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "gplate3",
+     "x": 0.29,
+     "y": 0.62,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "gplate3",
+     "x": 0.71,
+     "y": 0.62,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.84
+    },
+    {
+     "id": "mama",
+     "x": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "How many grapes does Pip have now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three! Three grapes!"
+    },
+    {
+     "who": "lulu",
+     "text": "And I have three too! The same! Sharing is fair."
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "knock",
+     "text": "Knock, knock, knock!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Knock, knock! Who is at the door? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "sammy",
+     "x": 0.27,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Hello! It's me, Sammy Squirrel! It's so snowy, and my tummy is rumbly."
+    },
+    {
+     "who": "pip",
+     "text": "Sammy! Would you like a snack?"
+    },
+    {
+     "who": "sammy",
+     "text": "Yes, please!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_piece",
+     "x": 0.5,
+     "y": 0.68,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "sammy",
+     "x": 0.27
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Remember the apple piece that was left? Who is it for now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "It's for Sammy! Here you go, Sammy. I share!"
+    },
+    {
+     "who": "sammy",
+     "text": "Thank you, Pip! Crunch, crunch, yum!"
+    },
+    {
+     "who": "mama",
+     "text": "Pip, you said please, you waited, and you shared. Such good manners!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "sammy",
+     "x": 0.27
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Snack time is almost done. What do we do with crumbs on our face?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Wipe, wipe, with a napkin!"
+    },
+    {
+     "who": "pip",
+     "text": "And we help clear the plates. Carry, carry, to the sink!"
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "sammy",
+     "x": 0.33
+    },
+    {
+     "id": "lulu",
+     "x": 0.68
+    },
+    {
+     "id": "mama",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Thank you for the yummy snack, Mama!"
+    },
+    {
+     "who": "sammy",
+     "text": "Thank you!"
+    },
+    {
+     "who": "mama",
+     "text": "You're welcome! What a happy snack time."
+    },
+    {
+     "who": "lulu",
+     "text": "Now let's sing our snack time song!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "soap_bar",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.8
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "I sing a line, then you sing it back. Ready?"
+    },
+    {
+     "who": "lulu",
+     "text": "Wash your paws, then sit, sit, sit!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Your turn! Sing it with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Wash your paws, then sit, sit, sit!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Say please, please, and wait a bit!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Now you sing!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Say please, please, and wait a bit!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "gplate3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Take your turn, and share with me!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Your turn!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Take your turn, and share with me!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Little bites, one, two, three!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Now you sing!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_munch",
+     "text": "Little bites, one, two, three!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_piece",
+     "x": 0.5,
+     "y": 0.68,
+     "scale": 3.0
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Say thank you! Crunch, crunch, yum!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Your turn!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_munch",
+     "text": "Say thank you! Crunch, crunch, yum!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wash, sit, please, thank you, yum!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Now you sing!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Wash, sit, please, thank you, yum!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "sammy",
+     "x": 0.27
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now let's sing it all together, with actions!"
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Wash your paws, then sit, sit, sit! Say please, please, and wait a bit! Take your turn, and share with me!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Little bites, one, two, three! Say thank you! Crunch, crunch, yum! Wash, sit, please, thank you, yum!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.15
+    },
+    {
+     "id": "sammy",
+     "x": 0.27
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_munch",
+     "text": "One more time! Crunch, crunch, can you munch like me?",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu",
+     "text": "Wash, sit, please, thank you, yum!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_munch",
+     "text": "Wash, sit, please, thank you, yum!",
+     "pause": 0.6
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy meets Penny Penguin! Waddle, waddle! Can you waddle like Penny Penguin?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0
+  }
+ ]
+}
