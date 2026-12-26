@@ -1,0 +1,209 @@
+{
+ "id": "ep059_short2",
+ "title": "Bong! Fast or Slow? Pip Puppy's Drum",
+ "thumbnail": {
+  "text": "Fast or Slow?",
+  "badge": "Learn Fast & Slow",
+  "bg": "parade_lane",
+  "cast": [
+   {
+    "id": "pip_parade_fast",
+    "mouth": 2
+   },
+   {
+    "id": "dotty_shaker",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade",
+     "text": "Bong... bong... bong...",
+     "pause": 0.2,
+     "sfx": "drum_slow",
+     "dur": 2.8
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Bong! Is Pip's drum fast, or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_parade",
+     "text": "Slow! Big, slow steps. Step, step, step!"
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade_fast",
+     "text": "Bong, bong, bong, bong, bong!",
+     "pause": 0.2,
+     "sfx": "drum_fast",
+     "dur": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Fast, or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Fast! Tiny, quick steps! Tip, tip, tip!"
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade",
+     "text": "bong, bong, bong",
+     "pause": 0.2,
+     "sfx": "drum_soft",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Was that loud, or soft?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Soft, like falling snow!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade_fast",
+     "text": "Bong! Bong! Bong!",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Loud, or soft?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "Loud! Big, happy noises!"
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.12,
+     "scale": 0.6
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.32,
+     "scale": 0.6
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.52,
+     "scale": 0.58
+    },
+    {
+     "id": "pip_parade",
+     "x": 0.7,
+     "scale": 0.6
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.88,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "Our friends came to march too! How many friends are in the parade?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_parade",
+     "text": "Count with us! One, two, three, four, five!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8,
+   "snow": true
+  }
+ ]
+}

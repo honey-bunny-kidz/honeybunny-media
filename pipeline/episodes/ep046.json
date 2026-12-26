@@ -1,0 +1,799 @@
+{
+ "id": "ep046",
+ "title": "Pip Puppy and Lulu's Long Winter Night",
+ "thumbnail": {
+  "text": "Dark Already?!",
+  "badge": "Bedtime Story",
+  "bg": "winter_evening",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_winter",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "winter_evening",
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Long Winter Night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.36
+    },
+    {
+     "id": "snowball",
+     "x": 0.5,
+     "y": 0.93,
+     "scale": 1.4
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Look, Lulu! The sun is going down already!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "But we just had lunch! Why is it getting dark so early? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Hello, my little snow friends. Look at the garden clock."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The little hand is on the four!"
+    },
+    {
+     "who": "mama",
+     "text": "Yes. It's only four o'clock, but the sun is saying goodnight."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Oh! But we still want to play in the snow!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.42,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I know! I will wake the sun up!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Cock-a-doodle-doo!",
+     "pause": 0.8
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hee hee! Pip, you are a puppy, not a rooster!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oops! The sun did not hear me."
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "The sun is not sleepy, little ones. In winter, it just goes to bed early."
+    },
+    {
+     "who": "mama",
+     "text": "Let's ask a friend who knows all about the night."
+    },
+    {
+     "who": "mama",
+     "text": "Who comes out when the sun goes down? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Good evening, little friends. It's me, Moon!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hello, Moon! Why does the sun go to bed so early?"
+    },
+    {
+     "who": "moon",
+     "text": "In winter, the sun takes a short little walk across the sky."
+    },
+    {
+     "who": "moon",
+     "text": "So the days are short, and the nights are long."
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Long nights? Is that good?"
+    },
+    {
+     "who": "moon",
+     "text": "Oh yes! Long, cosy nights. Lots of time to rest and grow."
+    },
+    {
+     "who": "moon",
+     "text": "And lots of time for stars! Shall we count them as they come out?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.12,
+     "y": 0.36,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Look! Here comes one star. Can you say one?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.12,
+     "y": 0.36,
+     "scale": 1.3
+    },
+    {
+     "id": "star_pink",
+     "x": 0.25,
+     "y": 0.27,
+     "scale": 1.3
+    },
+    {
+     "id": "star_blue",
+     "x": 0.38,
+     "y": 0.38,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Two pink and blue stars! One, two, three!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "How many stars now? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Three stars!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.12,
+     "y": 0.36,
+     "scale": 1.3
+    },
+    {
+     "id": "star_pink",
+     "x": 0.25,
+     "y": 0.27,
+     "scale": 1.3
+    },
+    {
+     "id": "star_blue",
+     "x": 0.38,
+     "y": 0.38,
+     "scale": 1.3
+    },
+    {
+     "id": "star_friend",
+     "x": 0.52,
+     "y": 0.42,
+     "scale": 1.3
+    },
+    {
+     "id": "star_pink",
+     "x": 0.6,
+     "y": 0.3,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "More stars! Let's count them all. Ready?",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four, five!",
+     "pause": 1.0
+    },
+    {
+     "who": "moon",
+     "text": "Five twinkly stars! Can you show me five fingers?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wiggle, wiggle, five little stars!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's play the day and night game. Are you ready?"
+    },
+    {
+     "who": "mama",
+     "text": "In the day, the sky is light. At night, the sky is...?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Dark!"
+    },
+    {
+     "who": "mama",
+     "text": "The sun goes down, and the moon comes...?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Up!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "In the day, we run and play. At night, we...?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Sleep!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Yawn! My eyes feel sleepy now."
+    },
+    {
+     "who": "mama",
+     "text": "A long night means a long, cosy sleep. Let's go inside."
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    },
+    {
+     "id": "ollie",
+     "x": 0.66,
+     "y": 0.585,
+     "scale": 0.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! Good evening, Pip and Lulu!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Ollie! Are you going to sleep too?"
+    },
+    {
+     "who": "ollie",
+     "text": "No! Owls wake up at night. Who else wakes up at night? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "ollie",
+     "text": "Me! Hoo-hoo! A long night is a long, happy time for me!"
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    },
+    {
+     "id": "ollie",
+     "x": 0.66,
+     "y": 0.585,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "So the long night is good for everyone!"
+    },
+    {
+     "who": "ollie",
+     "text": "And look! The moon makes the snow sparkle."
+    },
+    {
+     "who": "pip_pj",
+     "text": "It's like the snow is wearing little stars!"
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's do snowflake breaths. Breathe with us!"
+    },
+    {
+     "who": "mama",
+     "text": "Smell the snowflake. Breathe in slowly...",
+     "pause": 2.2
+    },
+    {
+     "who": "mama",
+     "text": "Now blow it gently away. Whoo...",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Can you stretch up tall like a pine tree? Up, up, up!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Now curl up small like a snowball. Snug!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Long winter night, cosy and slow,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Moon on the snow, soft lights glow.",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Stretch up high, then curl up tight,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Snuggle down, it's a long winter night.",
+     "pause": 0.8
+    },
+    {
+     "who": "moon",
+     "text": "Short little day, long sleepy night,",
+     "pause": 0.2
+    },
+    {
+     "who": "moon",
+     "text": "Close your eyes, and sleep tight.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    },
+    {
+     "id": "ollie",
+     "x": 0.66,
+     "y": 0.585,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "One more time, soft and sleepy. Stretch up high with them!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Long winter night, cosy and slow,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Snuggle down, it's a long winter night.",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy makes a thank-you card for Ollie Owl. Swoosh! Where did it go?",
+     "pause": 0.6
+    },
+    {
+     "who": "ollie",
+     "text": "Goodnight, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

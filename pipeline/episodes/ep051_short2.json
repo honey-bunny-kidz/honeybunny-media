@@ -1,0 +1,221 @@
+{
+ "id": "ep051_short2",
+ "title": "Click, Clack! What Colour Comes Next?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "What Colour Next?",
+  "badge": "Learn Colours",
+  "bg": "knit_nook",
+  "cast": [
+   {
+    "id": "lulu",
+    "mouth": 2,
+    "x": 0.25
+   },
+   {
+    "id": "pip",
+    "x": 0.8,
+    "flip": true
+   },
+   {
+    "id": "scarf_q3",
+    "scale": 3.2,
+    "y": 0.6,
+    "x": 0.56
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "scarf_k1",
+     "x": 0.6,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knit",
+     "dur": 1.2
+    },
+    {
+     "who": "pip",
+     "text": "Click, clack! What is Mama making? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A scarf! A rainbow scarf!"
+    }
+   ],
+   "lead": 0.1
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    },
+    {
+     "id": "scarf_q3",
+     "x": 0.53,
+     "y": 0.64,
+     "scale": 2.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Red, orange, yellow...",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "What colour comes next?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "scarf_k4",
+     "x": 0.6,
+     "y": 0.64,
+     "scale": 1.5,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Green! Then blue and purple!",
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "knit",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "scarf_k6",
+     "x": 0.6,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Count the stripes with me!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, four, five, six!",
+     "pause": 0.8
+    },
+    {
+     "who": "pip",
+     "text": "Six stripes! Show me six fingers!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "scarf_k9",
+     "x": 0.6,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Again! Red, orange, yellow... what comes next? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Green! You know the pattern!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "ep041_short3",
+ "title": "Who Is Jingling? Sing Jingle Bells with Lulu Lamb!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Jingle Hat?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "thanks_nook",
+  "cast": [
+   {
+    "id": "lulu_bellhat",
+    "mouth": 2
+   },
+   {
+    "id": "pip_cosy"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_bellhat",
+     "x": 0.3,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.74,
+     "scale": 0.7,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bellhat",
+     "text": "Jingle!",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_bellhat",
+     "text": "Who is jingling? Listen!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It's your hat, Lulu! A yellow bell is on your pompom!"
+    },
+    {
+     "who": "lulu_bellhat",
+     "text": "Nod, nod, jingle! Can you nod your head like me?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.76,
+     "scale": 0.5
+    },
+    {
+     "id": "box_plain",
+     "x": 0.62,
+     "y": 0.8,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_bellhat",
+     "x": 0.15,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bellhat",
+     "text": "Oh! Where did Pip go? Can you find him?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "y": 0.69,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "box_plain",
+     "x": 0.62,
+     "y": 0.8,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_bellhat",
+     "x": 0.15,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Boing! Here I am! This box is our sleigh!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.72,
+     "scale": 0.7,
+     "flip": true
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.42,
+     "y": 0.62,
+     "scale": 1.3
+    },
+    {
+     "id": "bell_stick",
+     "x": 0.84,
+     "y": 0.62,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Sing with us! Shake your bells high, up to the sky!",
+     "pause": 1.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Shake them low, down to your toes!",
+     "pause": 1.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Jingle bells, jingle bells, jingle all the way!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oh, what fun it is to ride in a cardboard sleigh! Hey!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.72,
+     "scale": 0.7,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now give a friend a big warm hug!",
+     "pause": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

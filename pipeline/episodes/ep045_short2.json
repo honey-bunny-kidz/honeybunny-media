@@ -1,0 +1,195 @@
+{
+ "id": "ep045_short2",
+ "title": "Count the Snowballs with Lulu and Pip!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "How Many Balls?",
+  "badge": "Learn Counting",
+  "bg": "snowy_meadow",
+  "cast": [
+   {
+    "id": "lulu_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "snowman4"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_meadow",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "snowman1",
+     "x": 0.5,
+     "scale": 0.62,
+     "glow": true,
+     "y": 0.665
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "How many snowballs make a snowman? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Let's build one and count! First, a big ball."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "snowman2",
+     "x": 0.5,
+     "scale": 0.62,
+     "y": 0.665
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Then a middle ball. Roll it, lift it, stack it!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "snowman3",
+     "x": 0.5,
+     "scale": 0.62,
+     "glow": true,
+     "y": 0.665
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And a little ball for his head!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Which ball is the smallest? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The top ball! Now count with us!",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "One, two, three! Three snowballs!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "snowman",
+     "x": 0.5,
+     "scale": 0.62,
+     "glow": true,
+     "y": 0.665
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "What colour is his hat? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Green!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "And what colour is his scarf?",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Blue! Hello, Mister Snowman!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "id": "ep044_short2",
+ "title": "Star, Heart or Circle? Learn Shapes with Lulu Lamb!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Which Is The Heart?",
+  "badge": "Learn Shapes",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "lulu_baker",
+    "mouth": 2,
+    "x": 0.2,
+    "scale": 0.7
+   },
+   {
+    "id": "pip",
+    "x": 0.82,
+    "scale": 0.66,
+    "flip": true
+   },
+   {
+    "id": "cutter_heart",
+    "x": 0.5,
+    "y": 0.79,
+    "scale": 1.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cutter_star",
+     "x": 0.31,
+     "y": 0.57,
+     "scale": 1.25
+    },
+    {
+     "id": "cutter_heart",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 1.25
+    },
+    {
+     "id": "cutter_circle",
+     "x": 0.69,
+     "y": 0.57,
+     "scale": 1.25
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Which cookie cutter makes a heart? Point to it!",
+     "pause": 2.2
+    },
+    {
+     "who": "pip",
+     "text": "The pink one! A heart!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cutter_star",
+     "x": 0.31,
+     "y": 0.57,
+     "scale": 1.25
+    },
+    {
+     "id": "cutter_heart",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 1.25,
+     "glow": true
+    },
+    {
+     "id": "cutter_circle",
+     "x": 0.69,
+     "y": 0.57,
+     "scale": 1.25
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Which one is round, like a ball?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The blue circle!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "And the red one is a star! Say it with me. Star, heart, circle!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "dough_cut",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Press down, and lift up. Pop!",
+     "pause": 0.3,
+     "sfx": "pop",
+     "dur": 0.7
+    },
+    {
+     "who": "pip",
+     "text": "A star, a heart and a circle cookie!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "icing_pink",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "What colour is this icing?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Pink! Pink like Lulu's apron!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cookie_heart_pink",
+     "x": 0.36,
+     "y": 0.6,
+     "scale": 1.3
+    },
+    {
+     "id": "icing_yellow",
+     "x": 0.64,
+     "y": 0.6,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "What colour is my icing?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Yellow, like the sun!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cookie_circle_blue",
+     "x": 0.32,
+     "y": 0.6,
+     "scale": 1.1
+    },
+    {
+     "id": "cookie_star_green",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.1
+    },
+    {
+     "id": "cookie_star_yellow",
+     "x": 0.68,
+     "y": 0.6,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "A blue circle, a green star and a yellow star!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Sprinkle, sprinkle! Wiggle your fingers!",
+     "pause": 1.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

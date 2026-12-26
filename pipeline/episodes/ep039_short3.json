@@ -1,0 +1,190 @@
+{
+ "id": "ep039_short3",
+ "title": "Pip Puppy's Hot and Cold",
+ "thumbnail": {
+  "text": "Plop! Oh No!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "thanks_nook",
+  "cast": [
+   {
+    "id": "pip_marshnose",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_cosy",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "cocoa_mug2",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Where will the marshmallow go? Watch!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One big, big blow!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Plop!",
+     "pause": 0.4,
+     "sfx": "pop",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_marshnose",
+     "x": 0.17,
+     "scale": 0.63,
+     "glow": true
+    },
+    {
+     "id": "cocoa_mug2",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "On Pip's nose! Hee hee!"
+    },
+    {
+     "who": "pip_marshnose",
+     "text": "A soft, squishy marshmallow nose!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Blow gently, like this. Whoo.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Sing the Hot and Cold Song! Do the actions!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Warm, warm cocoa! Hug yourself tight!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Cold, cold snow! Shiver, brrr, brrr!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Big, big snowball! Arms out wide!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Small, small snowflake! Tiny little hands!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Jump in, jump out! Opposites are fun!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

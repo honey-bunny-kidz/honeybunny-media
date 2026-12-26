@@ -1,0 +1,278 @@
+{
+ "id": "ep056_short2",
+ "title": "Click! Count the Lights",
+ "thumbnail": {
+  "text": "Which Light Sleeps?",
+  "badge": "Learn Counting",
+  "bg": "twinkle_floor",
+  "cast": [
+   {
+    "id": "pip_pj",
+    "mouth": 2,
+    "x": 0.32
+   },
+   {
+    "id": "tlights2",
+    "scale": 1.25,
+    "x": 0.5,
+    "y": 0.585
+   },
+   {
+    "id": "lulu_night",
+    "flip": true,
+    "x": 0.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click! Which twinkle light will go to sleep first? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's count them first. One, two, three, four, five!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor4",
+   "cast": [
+    {
+     "id": "tlights4",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "The pink one, at the end! Goodnight, pink light."
+    },
+    {
+     "who": "pip_pj",
+     "text": "How many lights are still on? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Four lights!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor3",
+   "cast": [
+    {
+     "id": "tlights3",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Goodnight, blue light! Now there are three."
+    },
+    {
+     "who": "lulu_night",
+     "text": "Which colour is next? Green, or red?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Green!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor2",
+   "cast": [
+    {
+     "id": "tlights2",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Goodnight, green light. Two lights left. Show me two fingers!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor1",
+   "cast": [
+    {
+     "id": "tlights1",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Goodnight, yellow light. What colour is the last one?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Red!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor0",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "tlights0",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Goodnight, red light! Five, four, three, two, one. Zero!"
+    },
+    {
+     "who": "moon",
+     "text": "Now my moonlight keeps watch all night. Sleep tight!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "id": "ep043_short",
+ "title": "Where Did Sammy Hide the Nut? Guess with Pip Puppy!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Which Spot?",
+  "badge": "Kids Story",
+  "bg": "oak_wood",
+  "cast": [
+   {
+    "id": "sammy_nut",
+    "mouth": 2,
+    "x": 0.35,
+    "scale": 0.8
+   },
+   {
+    "id": "snow_bush",
+    "x": 0.75,
+    "scale": 0.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "oak_wood",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "sammy_nut",
+     "x": 0.66,
+     "y": 0.53,
+     "scale": 0.55
+    },
+    {
+     "id": "snow_rock",
+     "x": 0.44,
+     "y": 0.635,
+     "scale": 0.5
+    },
+    {
+     "id": "snow_bush",
+     "x": 0.66,
+     "y": 0.635,
+     "scale": 0.5
+    },
+    {
+     "id": "snow_stump",
+     "x": 0.88,
+     "y": 0.635,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy_nut",
+     "text": "Where did I hide my nut? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "sammy_nut",
+     "text": "By the rock, the bush, or the stump? Point!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Hi, I'm Pip! Let's find Sammy Squirrel's nut!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "sniff",
+     "dur": 1.4
+    },
+    {
+     "who": "sammy",
+     "text": "Clue number one. It's near something green!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "snow_bush",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.75,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Clue number two. It has little red berries!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you say where it is?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.74,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "snow_bush",
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 0.7
+    },
+    {
+     "id": "snow_mound_dug",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.9,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy_nut",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 1.0
+    },
+    {
+     "who": "sammy_nut",
+     "text": "By the berry bush! You found it!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Squirrels find nuts with their sniffy noses!"
+    },
+    {
+     "who": "sammy_nut",
+     "text": "Thank you for helping me!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

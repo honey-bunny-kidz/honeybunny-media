@@ -1,0 +1,190 @@
+{
+ "id": "ep058_short3",
+ "title": "Hat, Scarf, Mittens, Boots! Pip Puppy's Song",
+ "thumbnail": {
+  "text": "Stomp, Stomp!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_d_all",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_winter",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "boot_room",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_d_all",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_all",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Stomp, stomp! Who is ready for the snow? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_d_all",
+     "text": "Pip Puppy and Lulu Lamb! Sing and do the moves with us!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hat",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_hat",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hat",
+     "text": "Hat on my head, pull it down, down, down!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_hat",
+     "text": "Pull your hat down with us!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hs",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_hs",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_hs",
+     "text": "Scarf round my neck, round and round and round!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_hs",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_d_hs",
+     "text": "Now turn around with us!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hsm",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_hsm",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hsm",
+     "text": "Mittens on my paws, wiggle, wiggle, wiggle!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_hsm",
+     "text": "Wiggle your fingers with us!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_d_all",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Boots on my feet, stomp, stomp, stomp!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_d_all",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_d_all",
+     "text": "Stomp with us! Let's go and play in the snow!",
+     "pause": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

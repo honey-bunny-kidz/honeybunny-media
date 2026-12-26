@@ -1,0 +1,246 @@
+{
+ "id": "ep062_short3",
+ "title": "Flap, Flap! Can You Flap Like Pip Puppy?",
+ "thumbnail": {
+  "text": "Flap Like Pip!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "birdie_garden",
+  "cast": [
+   {
+    "id": "pip_flap",
+    "mouth": 2,
+    "x": 0.5,
+    "scale": 0.95
+   },
+   {
+    "id": "robin",
+    "x": 0.85,
+    "y": 0.62,
+    "scale": 1.4
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "robin",
+     "x": 0.771,
+     "y": 0.566,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.3,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "sfx": "flap",
+     "text": "Flap, flap, flap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_flap",
+     "text": "Can you flap like Pip? Flap your wings!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s3",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "pip_garland",
+     "x": 0.3,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_garland",
+     "text": "Whoa! Wiggle, wiggle! I'm all tangled in the berries!"
+    },
+    {
+     "who": "pip_garland",
+     "text": "Can you wiggle like Pip? Wiggle, wiggle!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_garland",
+     "text": "Hee hee! Now I'm a birdie tree too!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "robin",
+     "x": 0.771,
+     "y": 0.566,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.3,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "text": "Sing with me, and do the actions!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Flap, flap, flap, little birdie, fly!",
+     "pause": 0.3
+    },
+    {
+     "who": "robin",
+     "text": "Peck, peck, peck, a snack up high!",
+     "pause": 1.6
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "robin",
+     "x": 0.771,
+     "y": 0.566,
+     "scale": 0.9
+    },
+    {
+     "id": "birdie",
+     "x": 0.469,
+     "y": 0.566,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.3,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "sfx": "stomp",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.1
+    },
+    {
+     "who": "pip_flap",
+     "text": "Hop, hop, hop, on the snowy ground!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Shh, shh, shh, don't make a sound!",
+     "pause": 1.6
+    },
+    {
+     "who": "robin",
+     "text": "Tweet, tweet, tweet! Thank you, birdie tree!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_glow",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "robin",
+     "x": 0.771,
+     "y": 0.566,
+     "scale": 0.9
+    },
+    {
+     "id": "birdie",
+     "x": 0.469,
+     "y": 0.566,
+     "scale": 0.9
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.537,
+     "y": 0.451,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.3,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "text": "One more time, faster! Flap, peck, hop, shh!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Tweet, tweet! Can you wave to the birdies?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_flap",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "rainbow": true,
+   "tail": 0.8
+  }
+ ]
+}

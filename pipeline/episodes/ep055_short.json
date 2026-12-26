@@ -1,0 +1,251 @@
+{
+ "id": "ep055_short",
+ "title": "Plop! Cocoa Count with Pip Puppy",
+ "vertical": true,
+ "thumbnail": {
+  "text": "How Many Plops?",
+  "badge": "Kids Story",
+  "bg": "cocoa_cafe",
+  "cast": [
+   {
+    "id": "pip_cafe",
+    "mouth": 2,
+    "x": 0.34
+   },
+   {
+    "id": "cmug_red_3",
+    "scale": 2.6,
+    "x": 0.72,
+    "y": 0.72
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "cocoa_cafe",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Plop! Plop! Plop!",
+     "pause": 0.1,
+     "sfx": "pop",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_baker",
+     "text": "How many marshmallows fell in Pip's cocoa? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Let's count! One, two, three!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Three marshmallows! Did you guess three?",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_hot",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Look at all that steam! Is it too hot, or just warm?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Too hot! Wait a little, and blow.",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Whoo! Whoo!",
+     "pause": 0.6,
+     "sfx": "wind",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Now it's just warm. A tiny taste test. Sip!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe_tache",
+     "x": 0.17,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_2",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Hee hee! What is on Pip's face?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cafe_tache",
+     "text": "A cocoa moustache! Do I look like a grown-up?"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Wipe, wipe, with a napkin, please!"
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_2",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "All clean! Wait until it's just warm, then sip slowly.",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

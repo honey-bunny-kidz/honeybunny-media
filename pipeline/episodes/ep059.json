@@ -1,0 +1,1049 @@
+{
+ "id": "ep059",
+ "title": "Lulu Lamb and Pip's Winter Wiggle Parade",
+ "thumbnail": {
+  "text": "Freeze, Pip?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "parade_lane",
+  "cast": [
+   {
+    "id": "pip_freeze",
+    "mouth": 2,
+    "x": 0.56
+   },
+   {
+    "id": "lulu_parade_jingle",
+    "x": 0.84,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "March, march, march along! Jingle, jingle, sing our song!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "Twirl around, and... freeze!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "Jingle!",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "Jingle! Who is at the front of the parade? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Lulu Lamb and Pip's Winter Wiggle Parade",
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 0.62,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "It's me, Lulu Lamb! I'm the parade leader!"
+    },
+    {
+     "who": "pip_parade",
+     "text": "And I'm Pip, the drummer!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_parade",
+     "text": "Bong! Bong!",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_parade",
+     "text": "Welcome to the Winter Wiggle Parade!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "But wait. A parade needs lots of friends."
+    },
+    {
+     "who": "pip_parade",
+     "text": "Right now it's just us. How many friends are in our parade?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Two! We need more friends!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pot_drum",
+     "x": 0.18,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.42
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "First, a twirl! Watch me! Round, and round, and round, and round!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pot_drum",
+     "x": 0.18,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_dizzy",
+     "x": 0.42,
+     "glow": true
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "Hee hee! Pip, are you okay?"
+    },
+    {
+     "who": "pip_dizzy",
+     "text": "Whoa! The trees are spinning! Wobble, wobble!"
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Twirl slowly, Pip! Can you do one slow twirl with us? Round, and stop!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade",
+     "text": "Bong... bong... bong...",
+     "pause": 0.3,
+     "sfx": "drum_slow",
+     "dur": 2.8
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Is it fast, or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_parade",
+     "text": "Slow! Big, slow steps."
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade_fast",
+     "text": "Bong, bong, bong, bong, bong!",
+     "pause": 0.3,
+     "sfx": "drum_fast",
+     "dur": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Is it fast, or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Fast! Tiny, quick steps! Tip, tip, tip, tip!"
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Chk, chk, chk!",
+     "pause": 0.2,
+     "sfx": "shake",
+     "dur": 1.5
+    },
+    {
+     "who": "pip_parade",
+     "text": "What is that sound? Who is shaking? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.2
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.45
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.78,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_shaker",
+     "text": "Quack! It's me, Dotty, with my shaker! Can I join the parade?"
+    },
+    {
+     "who": "pip_parade",
+     "text": "How many friends now? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "One, two, three! Three friends!"
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.2
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.45
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "Shh. Let's play soft, like falling snow.",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_parade",
+     "text": "bong, bong, bong",
+     "pause": 0.3,
+     "sfx": "drum_soft",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Was that loud, or soft?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Soft, like falling snow! Now, loud!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.2
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.45
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade_fast",
+     "text": "Bong! Bong! Bong!",
+     "pause": 0.3,
+     "sfx": "drum",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Boing! Boing!",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Who is hopping over here? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.3
+    },
+    {
+     "id": "pflag_red",
+     "x": 0.45,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_yellow",
+     "x": 0.505,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_blue",
+     "x": 0.56,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_green",
+     "x": 0.615,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_pink",
+     "x": 0.67,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.75,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.91,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "It's me, Honey! I heard the big bong! I brought parade flags!"
+    },
+    {
+     "who": "pip_parade",
+     "text": "Can I have the blue one? Which flag is blue? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.3
+    },
+    {
+     "id": "pflag_red",
+     "x": 0.45,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_yellow",
+     "x": 0.505,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_blue",
+     "x": 0.56,
+     "y": 0.64,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "pflag_green",
+     "x": 0.615,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_pink",
+     "x": 0.67,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.75,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.91,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "This one! A blue flag for Pip."
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Meow! Did you hear that? Who says meow? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.3
+    },
+    {
+     "id": "pflag_red",
+     "x": 0.45,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_yellow",
+     "x": 0.505,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_green",
+     "x": 0.615,
+     "y": 0.64,
+     "scale": 1.1
+    },
+    {
+     "id": "pflag_pink",
+     "x": 0.67,
+     "y": 0.64,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.75,
+     "scale": 0.9
+    },
+    {
+     "id": "mimi",
+     "x": 0.91,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "It's me, Mimi! May I join, please? Pink is my favourite!"
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Here is the pink flag!"
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.08,
+     "scale": 0.9,
+     "move": {
+      "to": 0.2,
+      "t": 5
+     }
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.24,
+     "scale": 0.9,
+     "move": {
+      "to": 0.36,
+      "t": 5
+     }
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.4,
+     "scale": 0.85,
+     "move": {
+      "to": 0.52,
+      "t": 5
+     }
+    },
+    {
+     "id": "pip_parade",
+     "x": 0.56,
+     "scale": 0.9,
+     "move": {
+      "to": 0.68,
+      "t": 5
+     }
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 0.73,
+     "scale": 0.9,
+     "move": {
+      "to": 0.85,
+      "t": 5
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "Line up behind me! March, march, march!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 2.6
+    },
+    {
+     "who": "pip_parade",
+     "text": "Count our parade! How many friends now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "One, two, three, four, five! Five friends!"
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "Now, the freeze game! When the drum stops, freeze like a snowman!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.12,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.5,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_parade_fast",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.88,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade_fast",
+     "text": "Bong, bong, bong, bong!",
+     "pause": 0.2,
+     "sfx": "drum_fast",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Freeze!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.12,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.5,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_freeze",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.88,
+     "scale": 0.85,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.62,
+     "y": 0.2,
+     "scale": 1.0,
+     "move": {
+      "to": 0.3,
+      "to_y": 0.475,
+      "t": 2.2
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Tweet, tweet!",
+     "pause": 0.6,
+     "sfx": "tweet",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Shh! Look! Somebody landed on Pip's hat! Who is it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.12,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.5,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_freeze",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.7,
+     "scale": 0.95
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.88,
+     "scale": 0.85,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.3,
+     "y": 0.475,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "It's me, Robin! Tweet! I thought Pip was a snowman!"
+    },
+    {
+     "who": "pip_freeze",
+     "text": "Hee hee! I'm not a snowman. I'm Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.62
+    },
+    {
+     "id": "robin",
+     "x": 0.45,
+     "y": 0.33,
+     "scale": 1.2,
+     "move": {
+      "to": 0.75,
+      "to_y": 0.3,
+      "t": 3
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "Robin, you can fly at the front! We can take turns!"
+    },
+    {
+     "who": "pip_parade",
+     "text": "So now, who is at the front of the parade?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Robin! Taking turns makes everyone happy."
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.08,
+     "scale": 0.88
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.24,
+     "scale": 0.88
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.4,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_parade_fast",
+     "x": 0.58,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 0.78,
+     "scale": 0.9
+    },
+    {
+     "id": "robin",
+     "x": 0.92,
+     "y": 0.36,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "Let's sing the Winter Wiggle Parade song! Do the moves with us!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "March, march, march along! Lift your knees up high!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "Jingle, jingle, sing our song! Shake your paws up in the sky!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "bell_fast",
+     "dur": 1.4
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.08,
+     "scale": 0.88
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.24,
+     "scale": 0.88
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.4,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_parade",
+     "x": 0.58,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.78,
+     "scale": 0.9
+    },
+    {
+     "id": "robin",
+     "x": 0.92,
+     "y": 0.36,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Twirl around, slowly, slowly. Round, and round you go!",
+     "pause": 0.4
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "Wiggle, wiggle, wiggle your tail! Wiggle fast, then slow!",
+     "pause": 0.2
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "shake",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu_parade",
+     "text": "And, freeze!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Unfreeze! Hooray!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_parade",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "clap",
+     "dur": 1.0
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.08,
+     "scale": 0.88
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.24,
+     "scale": 0.88
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.4,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_parade_fast",
+     "x": 0.58,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 0.78,
+     "scale": 0.9
+    },
+    {
+     "id": "robin",
+     "x": 0.92,
+     "y": 0.36,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "One more time! March, march, march along! Jingle, jingle, sing our song!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "Twirl around, and... freeze!",
+     "pause": 1.4
+    },
+    {
+     "who": "honey_cosy",
+     "text": "",
+     "pause": 0.6,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy's bed turns into a sleigh! Whoosh! Where is Pip's bed going?",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0,
+   "snow": true
+  }
+ ]
+}

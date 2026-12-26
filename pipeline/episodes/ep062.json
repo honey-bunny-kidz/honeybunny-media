@@ -1,0 +1,2364 @@
+{
+ "id": "ep062",
+ "title": "Pip Puppy and Honey's Birdie Tree",
+ "thumbnail": {
+  "text": "Birdie Tree?!",
+  "badge": "Kids Story",
+  "bg": "birdie_garden",
+  "cast": [
+   {
+    "id": "pip_garland",
+    "mouth": 2,
+    "x": 0.72
+   },
+   {
+    "id": "robin",
+    "x": 0.88,
+    "y": 0.55,
+    "scale": 1.4
+   },
+   {
+    "id": "honey_cosy",
+    "x": 0.18,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.69,
+     "y": 0.66,
+     "scale": 1.0
+    },
+    {
+     "id": "bpine_a0",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "sfx": "flap",
+     "text": "Flap, flap, flap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_flap",
+     "text": "Can you flap like Robin? Flap, flap!",
+     "pause": 1.6
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Hee hee! Look! Who's peeking behind the tree? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Honey's Birdie Tree",
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a0",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "sfx": "tweet",
+     "text": "Tweet, tweet!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "robin",
+     "text": "It's me, Robin Redbreast! Hello, Honey! Hello, Pip!"
+    },
+    {
+     "who": "pip_flap",
+     "text": "Robin! I'm flapping just like you!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a0",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Brrr. The snow covers all the seeds and berries."
+    },
+    {
+     "who": "robin",
+     "text": "My tummy is rumbly, and my bird friends are hungry too."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Oh, Robin! Birds need a little help in winter."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_a0",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I know! Let's make a birdie tree! A little tree full of bird snacks!"
+    },
+    {
+     "who": "mama",
+     "text": "What a kind idea, Pip. I will help you."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Will you help us make the birdie tree too?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Yay! Thank you, friend!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_a0",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.74
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Hooray! Boing, boing, boing! Hello, birdie tree!"
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "robin",
+     "sfx": "flap",
+     "text": "Flap, flap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "robin",
+     "text": "Eek! Too bouncy!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_a0",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_snowhead",
+     "x": 0.74
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_snowhead",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_snowhead",
+     "text": "Oops! Snow fell on my head!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Hee hee! Silly Pip! You bounced the snow off the tree!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_a0",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_snowhead",
+     "x": 0.74
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Birds are shy, little ones. They like friends who are gentle and quiet."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Should we be loud, or quiet, near the birds?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_snowhead",
+     "text": "Quiet! Shh. Like a tiny mouse."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "apple_whole",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, our birdie snack is an apple. Crunchy and sweet!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What colour is the apple?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Red! A shiny red apple!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "apple_whole",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Knives are for grown-ups. I will cut the apple into round slices."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "We wash our paws and watch."
+    },
+    {
+     "who": "mama",
+     "sfx": "crunch",
+     "text": "Crunch!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "aplate1",
+     "x": 0.5,
+     "y": 0.76,
+     "scale": 2.4
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One apple ring!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "aplate2",
+     "x": 0.5,
+     "y": 0.76,
+     "scale": 2.4
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Two apple rings!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "aplate3",
+     "x": 0.5,
+     "y": 0.76,
+     "scale": 2.4
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Three apple rings!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "How many apple rings are on the plate? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "One, two, three! Three apple rings!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "apple_ring",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 3.0,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look at an apple ring. What shape is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "A circle! With a little hole for the string."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And there's a star in the middle! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a1",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Let's hang them on the birdie tree! One, up in the middle."
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a2",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Two, on this side, near the bottom."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Where should the last one go? Up high, or down low?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Down low! So little birds can reach it."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a3",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Three red apple rings on our birdie tree!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you point to the apple rings? Point!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three! Yay!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "seed_bowl",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Next, seed stars! We mix bird seeds with sticky sunflower butter."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Stir, stir, stir!"
+    },
+    {
+     "who": "mama",
+     "text": "Then we press it into a star shape, and it dries hard."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "seed_star",
+     "x": 0.5,
+     "y": 0.73,
+     "scale": 3.0,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Look! A golden seed star!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "How many points does a star have? Let's count them together!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "One, two, three, four, five! Five points!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "seed_star",
+     "x": 0.5,
+     "y": 0.73,
+     "scale": 3.0
+    },
+    {
+     "id": "mama",
+     "x": 0.71
+    },
+    {
+     "id": "pip_seedy",
+     "x": 0.89
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_seedy",
+     "text": "Sniff, sniff. It smells yummy!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Pip! The seeds are stuck on your nose!"
+    },
+    {
+     "who": "pip_seedy",
+     "sfx": "pop",
+     "text": "Ah... ah... achoo!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_seedy",
+     "text": "Hee hee! Seed stars are for birds, not for puppies!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s1",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "One seed star, up high near the top!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s2",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Two seed stars! One more to go."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Which is up higher? The star, or the apple ring? Point!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The star is up high!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s3",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Three seed stars!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "How many treats now? Three apple rings, and three stars. Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, four, five, six! Six treats!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s3",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "garland0",
+     "x": 0.82,
+     "y": 0.62,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.07
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Last of all, berry garlands! Long strings of red and blue berries."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "I'll carry them! I'm a big strong puppy!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s3",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_garland",
+     "x": 0.82
+    },
+    {
+     "id": "mama",
+     "x": 0.07
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_garland",
+     "text": "Whoa! Wiggle, wiggle... I'm all tangled up!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Hee hee! Pip, you look like a birdie tree too!"
+    },
+    {
+     "who": "pip_garland",
+     "text": "Can you wiggle like a tangled puppy? Wiggle, wiggle!",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Hold still, Pip. Round and round, and out you come!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s3",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "garland_q4",
+     "x": 0.4,
+     "y": 0.5,
+     "scale": 2.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Look at the berries. Red, blue, red, blue."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "What colour comes next?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Red! Red, blue, red, blue, red!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s3",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "garland_q5",
+     "x": 0.4,
+     "y": 0.5,
+     "scale": 2.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Red, blue, red, blue, red..."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And what colour comes next now?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Blue! It's a pattern! It goes again and again."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_g1",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "sfx": "twinkle",
+     "text": "Swoosh!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Swoop! One garland, round the middle."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And a long one, round the bottom!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_g2",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Two berry garlands!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Which garland is longer? The top one, or the bottom one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The bottom one is longer! The top one is shorter."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_g2",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Oh! The very top is empty. It's too high for me!"
+    },
+    {
+     "who": "mama",
+     "text": "I'm tall. I can reach it. Here is our biggest seed star."
+    },
+    {
+     "who": "mama",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "The top star! Our birdie tree is ready!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Let's count all the snacks! Three apple rings, three stars, and one big top star. Ready?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, four, five, six, seven! Seven snacks!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now we sit very still and very quiet, and wait for the birds."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Be still like a snowman. Shh!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you whisper the countdown with us? Five, four, three, two, one.",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "sfx": "flap",
+     "text": "Flap, flap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "robin",
+     "text": "Tweet! A birdie tree, just for us! Thank you!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "It's Robin! Shh. One bird."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "birdie",
+     "sfx": "tweet",
+     "text": "Tweet, tweet!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Look! A new birdie! What colour is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Blue! A little blue bird. Now there are two birds."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "birdie_pink",
+     "sfx": "flap",
+     "text": "Flap, flap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "A pink birdie, up high, by the seed star."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Peck, peck, peck! Can you peck like a birdie? Peck, peck!",
+     "pause": 1.8
+    },
+    {
+     "who": "honey_cosy",
+     "text": "How many birds now?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "One, two, three! Three birds!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "birdie_yellow",
+     "sfx": "tweet",
+     "text": "Tweet!",
+     "dur": 0.9,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And a yellow birdie, down low, by the apple ring!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Which bird is up high? And which bird is down low?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Pink is up high. Yellow is down low!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Let's count all the birds. Whisper with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "One, two, three, four. Four happy birds!"
+    },
+    {
+     "who": "robin",
+     "text": "Hop, hop, hop! Crunchy apple! Yum!"
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "sfx": "dig",
+     "text": "Scritch, scratch!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Did you hear that? Something is behind the stump!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Who is it? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "sammy",
+     "x": 0.88,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "It's me, Sammy Squirrel! Ooh, snacks! Is there one for me?"
+    },
+    {
+     "who": "robin",
+     "text": "Hmm. This is a birdie tree, Sammy."
+    },
+    {
+     "who": "sammy",
+     "text": "Oh. But my tummy is rumbly too."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.77
+    },
+    {
+     "id": "sammy",
+     "x": 0.92,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "We can share! Sharing makes everyone happy."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "We have one more apple ring. And an acorn!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Where can we put Sammy's snack? On the tree, or on the stump?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "On the stump! Then Sammy has his very own spot."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.76
+    },
+    {
+     "id": "apple_ring",
+     "x": 0.885,
+     "y": 0.815,
+     "scale": 1.0
+    },
+    {
+     "id": "acorn",
+     "x": 0.925,
+     "y": 0.815,
+     "scale": 1.0
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.965,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy_nut",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "sammy_nut",
+     "text": "An apple ring and an acorn! Thank you, Pip! Thank you, Honey!"
+    },
+    {
+     "who": "robin",
+     "text": "Now everybody has a snack. Tweet, tweet!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Do you like to share with your friends? Give a big thumbs up!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_glow",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "You were so kind, and so gentle, and so quiet."
+    },
+    {
+     "who": "mama",
+     "text": "The birds and Sammy have yummy snacks all winter."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Our birdie tree makes everyone happy! Let's sing a birdie song!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_flap",
+     "text": "We made play wings! Sing each line after us, and do the actions."
+    },
+    {
+     "who": "robin",
+     "text": "Tweet! I'll sing too!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_flap",
+     "sfx": "flap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.1
+    },
+    {
+     "who": "honey_flap",
+     "text": "Flap, flap, flap, little birdie, fly!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Flap your arms like wings!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_flap",
+     "text": "Can you flap your wings? Flap, flap!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "text": "Peck, peck, peck, a snack up high!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_flap",
+     "text": "Peck with your nose, like a beak!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Can you peck like a birdie?",
+     "pause": 2.0
+    }
+   ],
+   "snow": false
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_flap",
+     "sfx": "stomp",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.1
+    },
+    {
+     "who": "honey_flap",
+     "text": "Hop, hop, hop, on the snowy ground!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Hop, hop, hop with your feet!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_flap",
+     "text": "Can you hop three times? One, two, three!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "text": "Shh, shh, shh, don't make a sound!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_flap",
+     "text": "Finger on your lips. Shh!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Can you be very quiet? Shh.",
+     "pause": 2.0
+    }
+   ],
+   "snow": false
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_flap",
+     "text": "Tweet, tweet, tweet! Thank you, birdie tree!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "And wave to the birdies!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_flap",
+     "text": "Can you wave and say tweet, tweet?",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_glow",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "text": "Now let's sing it all together! Ready?",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "sfx": "flap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.1
+    },
+    {
+     "who": "honey_flap",
+     "text": "Flap, flap, flap, little birdie, fly! Peck, peck, peck, a snack up high!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Hop, hop, hop, on the snowy ground! Shh, shh, shh, don't make a sound!",
+     "pause": 0.3
+    },
+    {
+     "who": "robin",
+     "text": "Tweet, tweet, tweet! Thank you, birdie tree!",
+     "pause": 0.3
+    },
+    {
+     "who": "robin",
+     "sfx": "tweet",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_glow",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_flap",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    },
+    {
+     "id": "sammy_nut",
+     "x": 0.95,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_flap",
+     "text": "One more time, a little bit faster!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_flap",
+     "text": "Flap, flap, flap, little birdie, fly! Peck, peck, peck, a snack up high!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_flap",
+     "text": "Hop, hop, hop, on the snowy ground! Shh, shh, shh, don't make a sound!",
+     "pause": 0.3
+    },
+    {
+     "who": "sammy_nut",
+     "text": "Tweet, tweet, tweet! Thank you, birdie tree!",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07
+    },
+    {
+     "id": "bpine_glow",
+     "x": 0.6,
+     "scale": 1.15
+    },
+    {
+     "id": "robin",
+     "x": 0.665,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie",
+     "x": 0.535,
+     "y": 0.624,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.565,
+     "y": 0.47,
+     "scale": 1.0
+    },
+    {
+     "id": "birdie_yellow",
+     "x": 0.7,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "pip_flap",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flap",
+     "text": "Flap like Robin, one more time! Flap, flap, flap!",
+     "pause": 1.4
+    },
+    {
+     "who": "robin",
+     "text": "Tweet, tweet! Thank you, birdie tree!",
+     "pause": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy is too excited to sleep! Wag, wag! Whose tail won't go to sleep?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_flap",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0,
+   "snow": true
+  }
+ ]
+}

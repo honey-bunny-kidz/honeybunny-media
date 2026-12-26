@@ -1,0 +1,253 @@
+{
+ "id": "ep052_short3",
+ "title": "Shake, Tap, Clap! Pip Puppy's Jingle Bell Band Song",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Shake, Tap, CLAP!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "band_room",
+  "cast": [
+   {
+    "id": "pip_drumfast",
+    "mouth": 2
+   },
+   {
+    "id": "honey",
+    "mouth": 2,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "band_room",
+   "lead": 0.1,
+   "rainbow": true,
+   "cast": [
+    {
+     "id": "lulu_jingle",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_jingle",
+     "text": "Shake the bells, jingle, jingle!",
+     "pause": 0.1
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_drum",
+     "text": "Tap the drum, bang, bang, bang!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.72,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Clap your paws, clap, clap, clap!",
+     "pause": 0.1
+    },
+    {
+     "who": "honey",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "We're the Jingle Bell Band!",
+     "pause": 0.2
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "shake",
+     "dur": 1.0
+    },
+    {
+     "who": "honey",
+     "text": "Can you clap with us? Clap, clap, clap!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "robin",
+     "x": 0.62,
+     "y": 0.43,
+     "scale": 1.0,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Tap, tap, tap!",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.1
+    },
+    {
+     "who": "robin",
+     "text": "Cheep! Every band needs a singer. Can I sing?"
+    },
+    {
+     "who": "pip_drum",
+     "text": "Yes, Robin! Sing with us!",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "robin",
+     "x": 0.62,
+     "y": 0.43,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "Soft, soft, like falling snow.",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum_soft",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "Loud, loud, here we go!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "robin",
+     "text": "Tap your knees softly, then loud! Can you do it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "tail": 0.8,
+   "rainbow": true,
+   "cast": [
+    {
+     "id": "lulu_jingle",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drumfast",
+     "x": 0.7,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "robin",
+     "x": 0.62,
+     "y": 0.43,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drumfast",
+     "text": "Shake, tap, clap! We're the Jingle Bell Band!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drumfast",
+     "text": "",
+     "pause": 0.4,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

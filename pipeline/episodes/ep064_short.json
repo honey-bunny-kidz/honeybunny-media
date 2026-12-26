@@ -1,0 +1,225 @@
+{
+ "id": "ep064_short",
+ "title": "Splash! Whose Paws Are So Bubbly?",
+ "thumbnail": {
+  "text": "Whose Paws?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "bathroom",
+  "cast": [
+   {
+    "id": "pip_soapy",
+    "mouth": 2,
+    "x": 0.62,
+    "scale": 1.0
+   },
+   {
+    "id": "lulu",
+    "x": 0.2,
+    "scale": 0.72
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "bigbubble",
+     "x": 0.35,
+     "y": 0.42,
+     "scale": 1.6
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.55,
+     "y": 0.33,
+     "scale": 1.2
+    },
+    {
+     "id": "lulu",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "lead": 0.1,
+   "bubbles": true,
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Splash! Whose paws are so bubbly? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "pip_soapy",
+     "x": 0.3,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "bubbles": true,
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "It's me, Pip Puppy! Bubbly paws! All done!"
+    },
+    {
+     "who": "lulu",
+     "text": "Done? Pip, you forgot to rinse!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "pip_drip",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drip",
+     "text": "Then I'll shake them off! Shake, shake, shake!"
+    },
+    {
+     "who": "pip_drip",
+     "sfx": "splash",
+     "text": "Splishy splashy!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "pip_soapy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_foam",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_foam",
+     "text": "Pip! Now I have a big bubble beard!"
+    },
+    {
+     "who": "lulu_foam",
+     "text": "Do I look silly? Yes, or no?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Yes! Hee hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "bubbles": true,
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Washing paws is not a race. Wet, soap, scrub, rinse, dry!"
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Scrub a dub, scrub a dub, count to ten!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "rainbow": true,
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Rinse, rinse, rinse! Bye bye, bubbles!"
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Clean paws, happy paws, time to eat!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.6
+    }
+   ]
+  }
+ ]
+}

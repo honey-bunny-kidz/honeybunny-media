@@ -1,0 +1,386 @@
+{
+ "id": "ep063_short2",
+ "title": "Count Down 5 Snowflake Breaths with Pip",
+ "thumbnail": {
+  "text": "Blow 5 Snowflakes!",
+  "badge": "Bedtime Story",
+  "bg": "twinkle_room0",
+  "cast": [
+   {
+    "id": "pip_tailsleep",
+    "mouth": 2,
+    "x": 0.4,
+    "scale": 1.0
+   },
+   {
+    "id": "snowflake",
+    "x": 0.8,
+    "y": 0.66,
+    "scale": 2.2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.28,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.42,
+     "y": 0.29,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.55,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.63,
+     "y": 0.28,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lead": 0.1,
+   "lines": [
+    {
+     "who": "pip_wag",
+     "text": "Wag, wag!",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_wag",
+     "text": "My tail is too excited to sleep! Can you help me?",
+     "pause": 2.0
+    },
+    {
+     "who": "moon",
+     "text": "Blow away five snowflakes with five slow breaths, and see what happens!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.28,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.42,
+     "y": 0.29,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.55,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.63,
+     "y": 0.28,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Five. Smell it, in... blow, whoooo.",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.28,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.42,
+     "y": 0.29,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.55,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Four. Smell it, in... blow, whoooo.",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.28,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.42,
+     "y": 0.29,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Three. Smell it, in... blow, whoooo.",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.28,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Two. Smell it, in... blow, whoooo.",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many snowflakes are left? Count!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "One. Smell it, in... blow, whoooo.",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "pip_tailsleep",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Zero snowflakes! Look at Pip's tail!"
+    },
+    {
+     "who": "pip_tailsleep",
+     "text": "Shh! My tail is asleep!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_tailsleep",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.6
+    }
+   ]
+  }
+ ]
+}

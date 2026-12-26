@@ -1,0 +1,1447 @@
+{
+ "id": "ep055",
+ "title": "Pip Puppy's Hot Cocoa Song",
+ "thumbnail": {
+  "text": "Cocoa Moustache?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "cocoa_cafe",
+  "cast": [
+   {
+    "id": "pip_cafe_tache",
+    "mouth": 2,
+    "x": 0.6
+   },
+   {
+    "id": "cmug_red_3",
+    "scale": 3.0,
+    "x": 0.86
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "cocoa_cafe",
+   "lead": 0.2,
+   "banner": "Pip Puppy's Hot Cocoa Song",
+   "cast": [
+    {
+     "id": "pip_cafe_stir",
+     "x": 0.13
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe_stir",
+     "text": "Stir, stir, stir it round! Blow, blow, cool it down!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Sip, sip, warm and sweet! Cosy cocoa, what a treat!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cafe_stir",
+     "text": "Plop! Plop! Plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_baker",
+     "text": "How many marshmallows fell in? Can you count them?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.13
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "One, two, three! Three marshmallows!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Hee hee! Welcome to our pretend Cocoa Cafe!"
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.13
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "marsh_jar",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Our friends are playing in the snow. Soon they will be cold and shivery!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Let's make warm cocoa for everyone! But the cocoa pot is very hot."
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Hot pots are not for puppies. Who can help us?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "cocoa_pot",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.9
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "I can help! Grown-ups pour the hot cocoa. You two can be my cafe helpers."
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_red_hot",
+     "x": 0.45,
+     "y": 0.74,
+     "scale": 1.8
+    },
+    {
+     "id": "cocoa_pot",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look at all that steam! Is it too hot, or just warm?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Too hot! We wait, and blow."
+    },
+    {
+     "who": "mama",
+     "text": "Blow with us! Blow, blow, blow!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Whoo! Whoo!",
+     "pause": 1.2,
+     "sfx": "wind",
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.13
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Now the steam is small. It's just warm!"
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Time for a tiny taste test. Sip!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cafe",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe_tache",
+     "x": 0.13,
+     "glow": true
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Hee hee! Pip, what is on your face?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cafe_tache",
+     "text": "A cocoa moustache! Do I look like a grown-up?"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "A silly grown-up! Wipe, wipe, with a napkin, please."
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.13
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "All clean! Thank you, Lulu."
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Knock, knock, knock!",
+     "pause": 0.2,
+     "sfx": "knock",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Somebody is at the cafe door! Who is it? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "It's us! Honey, Dotty and Mimi. Brrr! We are so cold!"
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Come in, come in! Welcome to the Cocoa Cafe!"
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Pick a mug! Red, yellow, blue, green and pink."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "I love pink! Which mug is pink? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.3,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "This one! The pink mug for Honey."
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "I want a mug like my feathers. What colour are my feathers?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.3
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Yellow! A yellow mug for Dotty."
+    },
+    {
+     "who": "mimi",
+     "text": "Meow! Blue for me, please. Can you find the blue mug?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_0",
+     "x": 0.39,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.47,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "marsh_jar",
+     "x": 0.625,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "A blue mug for Mimi! Now, marshmallows! How many for you, Honey?"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Two, please!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Count with us! One, two.",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Plop! Plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.39,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.47,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "marsh_jar",
+     "x": 0.625,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Two marshmallows! Thank you!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Four for me, please!"
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.39,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_yellow_0",
+     "x": 0.47,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "marsh_jar",
+     "x": 0.625,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Let's count! One, two, three, four!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Plop! Plop! Plop! Plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.39,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_yellow_4",
+     "x": 0.47,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "marsh_jar",
+     "x": 0.625,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Four! Quack, quack, thank you!"
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Show me four fingers!",
+     "pause": 2.0
+    },
+    {
+     "who": "mimi",
+     "text": "May I have five, please?"
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.39,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_yellow_4",
+     "x": 0.47,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_blue_0",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "marsh_jar",
+     "x": 0.625,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Five! Count with me! One, two, three, four, five!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Plop! Plop! Plop! Plop! Plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 1.9
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.39,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_yellow_4",
+     "x": 0.47,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "marsh_jar_empty",
+     "x": 0.625,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "Five marshmallows! Purr. Thank you, Lulu!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Oh! The marshmallow jar is empty now."
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Look, one more mug! Who is the green mug for? Who makes cocoa for us every day?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_green_0",
+     "x": 0.44,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "cmug_red_2",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe",
+     "text": "Mama! This green cocoa is for you!"
+    },
+    {
+     "who": "mama",
+     "text": "For me? Oh, how kind!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "But there are no more marshmallows."
+    },
+    {
+     "who": "pip_cafe",
+     "text": "I can share mine! One for Mama, and one more!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Plop! Plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_green_2",
+     "x": 0.44,
+     "y": 0.74,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "How many marshmallows do I have now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Two!"
+    },
+    {
+     "who": "mama",
+     "text": "Thank you, Pip. Sharing makes cocoa extra sweet."
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe_stir",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_yellow_4",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_green_2",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe_stir",
+     "text": "Let's sing the Hot Cocoa Song! Do the actions with us!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cafe_stir",
+     "text": "Stir, stir, stir it round! Make circles with your paws!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Blow, blow, cool it down! Puff your cheeks and blow!",
+     "pause": 0.3
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Whoo!",
+     "pause": 0.3,
+     "sfx": "wind",
+     "dur": 1.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Sip, sip, warm and sweet! Cosy cocoa, what a treat!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "rainbow": true,
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_yellow_4",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_green_2",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "Count the marshmallows, one, two, three!",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi",
+     "text": "Plop, plop, plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Share a little, you and me!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Hug yourself and squeeze so tight! Cosy cocoa, warm and bright!",
+     "pause": 0.4
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Hooray!",
+     "pause": 0.4,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Can you hug yourself tight, like Lulu?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_cafe_stir",
+     "x": 0.1,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.25,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_yellow_4",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_green_2",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "cmug_red_0",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.75,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.94,
+     "scale": 0.92,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe_stir",
+     "text": "One more time! Stir, stir, stir it round! Blow, blow, cool it down!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Sip, sip, warm and sweet! Cosy cocoa, what a treat!",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "",
+     "pause": 0.8,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip and Lulu say goodnight to the twinkle lights. Click! Which light goes off next?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cafe_stir",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

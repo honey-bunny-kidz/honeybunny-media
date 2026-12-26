@@ -1,0 +1,338 @@
+{
+ "id": "ep061_short2",
+ "title": "Pop! Count Down Pip's Block Tower",
+ "thumbnail": {
+  "text": "Count Down!",
+  "badge": "Learn Counting",
+  "bg": "toy_room",
+  "cast": [
+   {
+    "id": "tower4",
+    "scale": 1.1
+   },
+   {
+    "id": "pip",
+    "mouth": 2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "kid_table",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.0
+    },
+    {
+     "id": "tower4",
+     "x": 0.5,
+     "y": 0.665,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.68
+    },
+    {
+     "id": "pip",
+     "x": 0.8,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Pop! Let's count down my block tower! Four blocks!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "One block at a time goes to bed in the toy box. Ready?"
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "kid_table",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.0
+    },
+    {
+     "id": "tower3",
+     "x": 0.5,
+     "y": 0.665,
+     "scale": 0.62
+    },
+    {
+     "id": "tblock_green",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.68
+    },
+    {
+     "id": "pip",
+     "x": 0.8,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Green block, goodnight! Pop!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Count with me! How many blocks now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Three!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "kid_table",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.0
+    },
+    {
+     "id": "tower2",
+     "x": 0.5,
+     "y": 0.665,
+     "scale": 0.62
+    },
+    {
+     "id": "tblock_blue",
+     "x": 0.5,
+     "y": 0.575,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.68
+    },
+    {
+     "id": "pip",
+     "x": 0.8,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Blue block, goodnight! Pop!"
+    },
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Three, take away one. How many now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Two!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "kid_table",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.0
+    },
+    {
+     "id": "tower1",
+     "x": 0.5,
+     "y": 0.665,
+     "scale": 0.62
+    },
+    {
+     "id": "tblock_yellow",
+     "x": 0.5,
+     "y": 0.615,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.68
+    },
+    {
+     "id": "pip",
+     "x": 0.8,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Yellow block, goodnight! Pop!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Two, one... how many?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One block left!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "kid_table",
+     "x": 0.5,
+     "y": 0.75,
+     "scale": 1.0
+    },
+    {
+     "id": "tblock_red",
+     "x": 0.5,
+     "y": 0.665,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.68
+    },
+    {
+     "id": "pip",
+     "x": 0.8,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Red block, goodnight! Pop!"
+    },
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "How many blocks are left now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Zero! All the blocks are asleep!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "toybox_shut",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.68
+    },
+    {
+     "id": "pip",
+     "x": 0.5,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Shh. Goodnight, blocks. Tidy, tidy, done!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8,
+   "rainbow": true
+  }
+ ]
+}

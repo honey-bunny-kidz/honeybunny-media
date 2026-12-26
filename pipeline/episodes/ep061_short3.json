@@ -1,0 +1,253 @@
+{
+ "id": "ep061_short3",
+ "title": "Can You Tidy Like Pip Puppy?",
+ "thumbnail": {
+  "text": "Tidy Like Pip!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "toy_room_tidy",
+  "cast": [
+   {
+    "id": "pip_armful",
+    "mouth": 2,
+    "scale": 0.78
+   },
+   {
+    "id": "lulu",
+    "scale": 0.85
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.45,
+     "y": 0.765,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu",
+     "x": 0.24,
+     "scale": 0.72
+    },
+    {
+     "id": "pip",
+     "x": 0.72,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Boing! Can you tidy like Pip Puppy? Bend down low, and pick it up!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Now reach up high!",
+     "pause": 1.6
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip_armful",
+     "x": 0.7,
+     "scale": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_armful",
+     "text": "Look at me! I can carry them all! Wobble, wobble..."
+    },
+    {
+     "who": "pip_armful",
+     "sfx": "boing",
+     "text": "Whoa! Tumble, tumble!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Hee hee! One at a time, Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.45,
+     "y": 0.765,
+     "scale": 1.1
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "toybox",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip",
+     "x": 0.5,
+     "scale": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Sing with us, and do the actions!"
+    },
+    {
+     "who": "lulu",
+     "text": "Pick it up, pick it up! Bend down low!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Put it in, put it in! Drop it in the box!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess2",
+     "x": 0.45,
+     "y": 0.765,
+     "scale": 1.1
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip",
+     "x": 0.5,
+     "scale": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Big toys up, and small toys in! Reach up high!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Tidy, tidy, tidy, done!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "Clap, clap!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "toybox_shut",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip",
+     "x": 0.5,
+     "scale": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One more time! Pick it up, put it in! Big toys up, and small toys in!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Tidy, tidy, tidy, done!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Can you clap like Pip? Clap, clap!",
+     "pause": 2.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8,
+   "rainbow": true
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "ep046_short",
+ "title": "Why Is It Dark So Early? Guess with Pip!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Where's the Sun?",
+  "badge": "Bedtime Story",
+  "bg": "winter_evening",
+  "cast": [
+   {
+    "id": "lulu_winter",
+    "mouth": 2
+   },
+   {
+    "id": "pip_cosy",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "winter_evening",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Why is it dark so early? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The sun is going down, and we just had lunch!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.28,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.76,
+     "scale": 0.66,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look at the garden clock. The little hand is on four."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Only four o'clock? Is the sun sleepy?",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 0.4,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Hello, friends! I know the answer."
+    },
+    {
+     "who": "moon",
+     "text": "In winter, the sun takes a short walk across the sky."
+    },
+    {
+     "who": "moon",
+     "text": "So the days are short, and the nights are long and cosy!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "A long night means a long, cosy sleep!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And lots of time for twinkly stars!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

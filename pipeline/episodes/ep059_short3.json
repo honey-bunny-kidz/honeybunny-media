@@ -1,0 +1,202 @@
+{
+ "id": "ep059_short3",
+ "title": "March, Jingle, Freeze! Lulu Lamb's Parade Song",
+ "thumbnail": {
+  "text": "March & Freeze!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "parade_lane",
+  "cast": [
+   {
+    "id": "lulu_parade_jingle",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "pip_dizzy",
+    "x": 0.76
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "Stomp, stomp! Can you march like Lulu? Stand up and march!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "March, march, march along! Lift your knees up high!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "Jingle, jingle, sing our song! Shake your paws up in the sky!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "bell_fast",
+     "dur": 1.4
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Twirl around! Round, and round, and round, and round!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_dizzy",
+     "x": 0.3,
+     "scale": 0.66,
+     "glow": true
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_dizzy",
+     "text": "Whoa! Wobble, wobble! The trees are spinning!"
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Hee hee! Twirl slowly, Pip. Slowly, slowly, round you go!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "Wiggle, wiggle, wiggle your tail! Wiggle fast, then slow!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_parade",
+     "text": "And, freeze! Hold it, hold it!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Unfreeze! Hooray!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_parade",
+     "text": "",
+     "pause": 0.6,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8,
+   "rainbow": true
+  }
+ ]
+}

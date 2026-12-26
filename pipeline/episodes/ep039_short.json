@@ -1,0 +1,197 @@
+{
+ "id": "ep039_short",
+ "title": "Pip Puppy's Hot and Cold",
+ "thumbnail": {
+  "text": "Brrr or Warm?",
+  "badge": "Learn Opposites",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "cocoa_mug",
+    "scale": 3.4
+   },
+   {
+    "id": "icicle",
+    "scale": 3.4
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Hot or cold? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Warm cocoa! Warm and cosy, like a hug."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "icicle",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "And this icicle? Hot or cold?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Cold! Frozen water. Brrr!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "soup_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.4,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Carrot soup! Hot or cold?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Warm! Yummy warm soup."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "snowball",
+     "x": 0.55,
+     "y": 0.62,
+     "scale": 1.4,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.82,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "And a snowball? Hot or cold?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Cold! Hot and cold are opposites!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "snowbunny",
+     "x": 0.6,
+     "y": 0.7,
+     "scale": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Snow likes cold, and I like warm cocoa!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

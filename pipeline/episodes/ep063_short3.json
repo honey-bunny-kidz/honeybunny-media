@@ -1,0 +1,299 @@
+{
+ "id": "ep063_short3",
+ "title": "Wiggle, Wiggle! Can You Wiggle Like Pip?",
+ "thumbnail": {
+  "text": "Wiggle Like Pip!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "twinkle_floor5",
+  "cast": [
+   {
+    "id": "pip_wiggle",
+    "mouth": 2,
+    "x": 0.63,
+    "scale": 1.0
+   },
+   {
+    "id": "lulu_night",
+    "x": 0.13,
+    "scale": 0.72
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_wiggle",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lead": 0.1,
+   "lines": [
+    {
+     "who": "pip_wiggle",
+     "text": "Wiggle, wiggle! Can you wiggle like Pip?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_wiggle",
+     "text": "Wiggle your paws! Wiggle, wiggle, wiggle!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Now wiggle your ears! Can you touch your ears?",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_pj",
+     "text": "Floppy, floppy!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_wag",
+     "text": "Wag, wag!",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_wag",
+     "text": "Now wiggle your tail! Wag, wag, wag!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Freeze! Like a snowman! Can you freeze?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "And flop!",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights4",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "rcard_pj",
+     "x": 0.2,
+     "y": 0.5,
+     "scale": 1.5
+    },
+    {
+     "id": "rcard_teeth",
+     "x": 0.4,
+     "y": 0.5,
+     "scale": 1.5
+    },
+    {
+     "id": "rcard_story",
+     "x": 0.6,
+     "y": 0.5,
+     "scale": 1.5
+    },
+    {
+     "id": "rcard_sleep",
+     "x": 0.8,
+     "y": 0.5,
+     "scale": 1.5
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Now our bedtime song! Hug yourself. Pajamas on, so soft and snug!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Brush with your finger. Teeth brushed clean, scrub a dub dub!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Open your hands like a book. One little story, one big hug!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Wave like a sleepy tail. Wag goodnight and snuggle up!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Sing it with me! Pajamas, teeth, story, sleep!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "pip_tailsleep",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Pajamas, teeth, story, sleep! Goodnight!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_tailsleep",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.6
+    }
+   ]
+  }
+ ]
+}

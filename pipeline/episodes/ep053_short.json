@@ -1,0 +1,208 @@
+{
+ "id": "ep053_short",
+ "title": "Shake It! Where Do Pip's Snowflakes Go?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Where Does It Go?",
+  "badge": "Bedtime Story",
+  "bg": "thanks_nook",
+  "cast": [
+   {
+    "id": "pip_pj",
+    "mouth": 2,
+    "x": 0.32
+   },
+   {
+    "id": "globe_shake",
+    "scale": 3.6,
+    "x": 0.7,
+    "y": 0.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "thanks_nook",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_shake",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Shake, shake, shake!",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Whoa! Where do the snowflakes go? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_mid",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Watch... they are slowing down."
+    },
+    {
+     "who": "lulu_night",
+     "text": "Are they going up or down?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_calm",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Down, down, to the bottom! Like a soft snow blanket."
+    },
+    {
+     "who": "lulu_night",
+     "text": "And now we can see the little house!"
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.31,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Look! The real snow is settling too."
+    },
+    {
+     "who": "pip_pj",
+     "text": "The whole garden is a sleepy snow globe!"
+    },
+    {
+     "who": "moon",
+     "text": "When you feel fizzy, breathe slowly, like falling snow.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.31,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Goodnight, snowflakes!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

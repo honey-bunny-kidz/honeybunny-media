@@ -1,0 +1,2114 @@
+{
+ "id": "ep061",
+ "title": "Pip Puppy and Lulu's Toy Tidy Song",
+ "thumbnail": {
+  "text": "Toys Everywhere?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "toy_room",
+  "cast": [
+   {
+    "id": "pip_armful",
+    "mouth": 2,
+    "x": 0.55
+   },
+   {
+    "id": "lulu",
+    "x": 0.85,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "pip",
+     "x": 0.66,
+     "y": 0.86,
+     "scale": 0.9
+    },
+    {
+     "id": "toybox",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Pick it up, pick it up! Put it in, put it in! Tidy, tidy, done!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Boing! Who jumped in the toy box? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Toy Tidy Song"
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "pip",
+     "x": 0.66,
+     "y": 0.8,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "toybox",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "It's me, Pip Puppy! Boing, boing!"
+    },
+    {
+     "who": "lulu",
+     "text": "Hee hee! Pip, you are not a toy!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox",
+     "x": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Pip! Lulu! Dinner is ready very soon."
+    },
+    {
+     "who": "mama",
+     "text": "But look at this floor!"
+    },
+    {
+     "who": "lulu",
+     "text": "Toys, toys, everywhere!"
+    },
+    {
+     "who": "pip",
+     "text": "Oh no! I can't even see the rug!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox",
+     "x": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Can you help the toys go to bed in the toy box, before dinner?"
+    },
+    {
+     "who": "pip",
+     "text": "Yes, Mama!"
+    },
+    {
+     "who": "lulu",
+     "text": "Will you help us tidy up too?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yay! Thank you, friend!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.55
+    },
+    {
+     "id": "toybox",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "I know a super fast way! Watch me!"
+    },
+    {
+     "who": "pip",
+     "sfx": "swish",
+     "text": "Swish, swish, swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pip? What are you doing?"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "rug_lumpy",
+     "x": 0.45,
+     "y": 0.93,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Ta-da! All gone!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "Wobble, wobble! Whoa!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pip! Why is the rug so bumpy?"
+    },
+    {
+     "who": "pip",
+     "text": "Um... the toys are under the rug. Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "rug_lumpy",
+     "x": 0.45,
+     "y": 0.93,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Silly Pip! Toys don't sleep under the rug."
+    },
+    {
+     "who": "lulu",
+     "text": "Where do toys sleep? Can you tell me?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "In the toy box! Okay, let's do it the right way."
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.53
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "We put the toys in one by one. First, Teddy!"
+    },
+    {
+     "who": "pip",
+     "text": "Pick it up, pick it up. Put it in, put it in!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess5",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.53
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Teddy is in the box! How many toys are in the box?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "One! Next, the red ball."
+    },
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "Bounce, bounce, in!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess4",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.53
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "How many toys now? One, two...",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Two! Now the little yellow duck."
+    },
+    {
+     "who": "pip",
+     "sfx": "squeak",
+     "text": "Squeak, squeak! In you go!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Teddy, ball, and duck. That's three!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess2",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.53
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Blue block, in! Little boat, in!"
+    },
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "Pop! Pop!",
+     "dur": 0.7,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Three toys, and two more. How many toys is that?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Five toys!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess1",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.53
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One last toy on the floor. It's a block."
+    },
+    {
+     "who": "lulu",
+     "text": "What color is this last block?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Yellow! Pick it up, put it in!"
+    },
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.48
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Six toys in the box! Look, Pip. We can see the rug!"
+    },
+    {
+     "who": "pip",
+     "text": "Tidy, tidy, done!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Good job! But look by the window. More toys!"
+    },
+    {
+     "who": "pip",
+     "text": "Teddies, balls, and blocks! I can carry them all at once!"
+    },
+    {
+     "who": "lulu",
+     "text": "All at once? Hmm."
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip_armful",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_armful",
+     "text": "Look at me! Wobble, wobble..."
+    },
+    {
+     "who": "lulu",
+     "text": "Uh oh! Is Pip wobbly?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! Too many toys!"
+    },
+    {
+     "who": "pip_armful",
+     "sfx": "boing",
+     "text": "Whoa! Tumble, tumble!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "ball",
+     "x": 0.3,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "teddy",
+     "x": 0.38,
+     "y": 0.92,
+     "scale": 1.7
+    },
+    {
+     "id": "teddy",
+     "x": 0.48,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "ball",
+     "x": 0.55,
+     "y": 0.91,
+     "scale": 0.32
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "pip",
+     "x": 0.7
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Oopsie! Everything fell down."
+    },
+    {
+     "who": "mama",
+     "text": "That's okay, Pip. One at a time is slow and careful."
+    },
+    {
+     "who": "lulu",
+     "text": "And look! Some toys are big, and some toys are small."
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "ball",
+     "x": 0.3,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "teddy",
+     "x": 0.38,
+     "y": 0.92,
+     "scale": 1.7
+    },
+    {
+     "id": "teddy",
+     "x": 0.48,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "ball",
+     "x": 0.55,
+     "y": 0.91,
+     "scale": 0.32
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here's a tidy rule. Big toys go UP on the shelf. Small toys go IN the box."
+    },
+    {
+     "who": "lulu",
+     "text": "Big toys up, and small toys in!"
+    },
+    {
+     "who": "lulu",
+     "text": "Two teddies! Which teddy is big? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "ball",
+     "x": 0.3,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "teddy",
+     "x": 0.38,
+     "y": 0.92,
+     "scale": 1.7,
+     "glow": true
+    },
+    {
+     "id": "teddy",
+     "x": 0.48,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "ball",
+     "x": 0.55,
+     "y": 0.91,
+     "scale": 0.32
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "pip",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "This one! The big teddy!"
+    },
+    {
+     "who": "pip",
+     "text": "Big teddy goes up, up, up on the shelf!"
+    },
+    {
+     "who": "pip",
+     "sfx": "twinkle",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "ball",
+     "x": 0.3,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "teddy",
+     "x": 0.48,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "ball",
+     "x": 0.55,
+     "y": 0.91,
+     "scale": 0.32
+    },
+    {
+     "id": "teddy",
+     "x": 0.855,
+     "y": 0.652,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "pip",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now this teddy. Is it big, or small?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Small! Small teddy goes in the box."
+    },
+    {
+     "who": "pip",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "ball",
+     "x": 0.3,
+     "y": 0.92,
+     "scale": 0.75
+    },
+    {
+     "id": "ball",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 0.32
+    },
+    {
+     "id": "teddy",
+     "x": 0.855,
+     "y": 0.652,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "pip",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Two balls! A big ball, and a small ball."
+    },
+    {
+     "who": "pip",
+     "text": "Which ball goes up on the shelf?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "The big ball! Big toys go up!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "ball",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 0.32
+    },
+    {
+     "id": "teddy",
+     "x": 0.855,
+     "y": 0.652,
+     "scale": 1.6
+    },
+    {
+     "id": "ball",
+     "x": 0.935,
+     "y": 0.652,
+     "scale": 0.75
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "pip",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "And the small ball goes... where?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "In the box! Bounce!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Big toys up, and small toys in!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "tower4",
+     "x": 0.3,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    },
+    {
+     "id": "teddy",
+     "x": 0.855,
+     "y": 0.652,
+     "scale": 1.6
+    },
+    {
+     "id": "ball",
+     "x": 0.935,
+     "y": 0.652,
+     "scale": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Pip! Your tall block tower! It must go to bed too."
+    },
+    {
+     "who": "pip",
+     "text": "We take it down one block at a time. From the top!"
+    },
+    {
+     "who": "pip",
+     "text": "What color is the top block?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "tower3",
+     "x": 0.3,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "tblock_green",
+     "x": 0.3,
+     "y": 0.66,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Green! Green block, in the box."
+    },
+    {
+     "who": "lulu",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "What color is on top now?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "tower2",
+     "x": 0.3,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "tblock_blue",
+     "x": 0.3,
+     "y": 0.725,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Blue! Like the sky. Blue block, in!"
+    },
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "And now? What color is this one?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "tower1",
+     "x": 0.3,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "tblock_yellow",
+     "x": 0.3,
+     "y": 0.79,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Yellow! Like the sun. Yellow block, in!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "One block left. What color is it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "tblock_red",
+     "x": 0.3,
+     "y": 0.84,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Red! The very last block. Red block, in!"
+    },
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Red, yellow, blue, and green. The tidiest blocks you've ever seen!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "storybook",
+     "x": 0.32,
+     "y": 0.91,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look, my storybook is on the floor."
+    },
+    {
+     "who": "lulu",
+     "text": "Books sleep on the shelf, in a nice straight row."
+    },
+    {
+     "who": "lulu",
+     "text": "Does the book go up, or down?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Up! Up on the shelf!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "twinkle",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Look at the books standing in a row."
+    },
+    {
+     "who": "lulu",
+     "text": "Let's count the books! How many books?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four! Four books!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.42
+    },
+    {
+     "id": "teddy",
+     "x": 0.49,
+     "y": 0.8,
+     "scale": 0.8
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Oh! Little Teddy wants one more hug."
+    },
+    {
+     "who": "lulu",
+     "text": "Is Teddy in the box, or out of the box?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Out! Hug, hug. Now back in you go."
+    },
+    {
+     "who": "pip",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.48
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Look at the toy box lid."
+    },
+    {
+     "who": "lulu",
+     "text": "Is the lid open, or shut?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Open! We shut it when all the toys are in."
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's play a listening game! The toys are in the box. Close your eyes, and listen."
+    },
+    {
+     "who": "pip",
+     "sfx": "squeak",
+     "text": "Squeak, squeak!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Which toy says squeak, squeak?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The little yellow duck!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "duck_toy",
+     "x": 0.555,
+     "y": 0.78,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Yes! Listen again."
+    },
+    {
+     "who": "pip",
+     "sfx": "boing",
+     "text": "Boing, boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Which toy goes boing?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The small ball! Bounce, bounce!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "ball",
+     "x": 0.555,
+     "y": 0.8,
+     "scale": 0.4,
+     "glow": true
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One more. This toy is soft and cuddly."
+    },
+    {
+     "who": "pip",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Which toy goes flump?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Little Teddy! You are a great listener!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "toy_car",
+     "x": 0.12,
+     "y": 0.925,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.48
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wait! Something is shining under the chair."
+    },
+    {
+     "who": "lulu",
+     "text": "What is it? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Let me look..."
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "toy_car",
+     "x": 0.33,
+     "y": 0.62,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "It's my little red car, Zoom-Zoom!"
+    },
+    {
+     "who": "pip",
+     "text": "I lost him a long, long time ago!"
+    },
+    {
+     "who": "pip",
+     "sfx": "squeak",
+     "text": "Vroom, vroom!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Tidying up helps us find lost things!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "toy_car",
+     "x": 0.33,
+     "y": 0.62,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu",
+     "x": 0.15
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Zoom-Zoom can sleep in the toy box with his friends."
+    },
+    {
+     "who": "pip",
+     "text": "Where does Zoom-Zoom go? In, or out?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "In! Vroom, into the box!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "All the toys are in. Now we shut the lid. Gently..."
+    },
+    {
+     "who": "pip",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_shut",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Shh. The toys are going to sleep."
+    },
+    {
+     "who": "lulu",
+     "text": "Can you whisper, goodnight, toys?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Goodnight, toys. Sleep tight."
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_shut",
+     "x": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Wow! What a tidy room! Thank you, Pip and Lulu."
+    },
+    {
+     "who": "mama",
+     "text": "And thank you too, for helping at home!"
+    },
+    {
+     "who": "pip",
+     "text": "We did it! Tidy, tidy, done!"
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_shut",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's sing our tidy song! I sing a line, then you sing it. Ready?"
+    },
+    {
+     "who": "lulu",
+     "text": "Pick it up, pick it up! Bend down low."
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.4
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_shut",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Put it in, put it in! Drop it in the box."
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.4
+    },
+    {
+     "who": "lulu",
+     "text": "Big toys up, and small toys in! Reach up high, then bend down low."
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_shut",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Tidy, tidy, tidy, done! And clap, clap!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.4
+    },
+    {
+     "who": "pip",
+     "text": "You are a great singer! Now let's sing it all together!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.42,
+     "y": 0.91,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.53
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Teddy, ball, and little duck. Pick them up and put them in!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pick it up, pick it up! Put it in, put it in!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Big toys up, and small toys in! Tidy, tidy, tidy, done!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "tower4",
+     "x": 0.3,
+     "y": 0.9,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu",
+     "x": 0.14
+    },
+    {
+     "id": "pip",
+     "x": 0.5
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.66
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Red, yellow, blue, and green. The tidiest blocks you've ever seen!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pick it up, pick it up! Put it in, put it in!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Big toys up, and small toys in! Tidy, tidy, tidy, done!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_shut",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Books go up, the lid goes down. The tidiest toys in all the town!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pick it up, pick it up! Put it in, put it in!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Big toys up, and small toys in! Tidy, tidy, tidy, done!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "toybox_shut",
+     "x": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One more time, with your hands! Bend down, and pick it up!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Reach up high! Big toys up, and small toys in!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Tidy, tidy, tidy, done!",
+     "pause": 1.2
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Honey make a birdie tree for Robin! Flap, flap! Who's peeking behind the tree?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0
+  }
+ ]
+}

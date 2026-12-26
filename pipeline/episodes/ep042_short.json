@@ -1,0 +1,238 @@
+{
+ "id": "ep042_short",
+ "title": "Whose Blanket Is It? Guess with Pip Puppy!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Whose Blanket?",
+  "badge": "Kids Story",
+  "bg": "sleepover_room",
+  "cast": [
+   {
+    "id": "mimi_socks",
+    "mouth": 2,
+    "x": 0.24,
+    "scale": 0.75
+   },
+   {
+    "id": "blanket_lump",
+    "x": 0.66,
+    "y": 0.97,
+    "scale": 1.25
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "sleepover_room",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.18,
+     "scale": 0.65
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.78,
+     "y": 0.81,
+     "scale": 0.8,
+     "move": {
+      "to": 0.55,
+      "t": 3.0
+     }
+    },
+    {
+     "id": "blanket_lump",
+     "x": 0.78,
+     "y": 0.74,
+     "scale": 1.0,
+     "move": {
+      "to": 0.55,
+      "t": 3.0
+     }
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Whose blanket is it? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Look! It's walking all by itself!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.18,
+     "scale": 0.65
+    },
+    {
+     "id": "patch_orange",
+     "x": 0.6,
+     "y": 0.6,
+     "scale": 1.9,
+     "glow": true
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Clue number one. An orange paw patch!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Who has paws like this?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.18,
+     "scale": 0.65
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.6,
+     "y": 0.77,
+     "scale": 0.8
+    },
+    {
+     "id": "blanket_lump",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Clue number two. Two floppy brown ears!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Do you know who it is? Say it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.18,
+     "scale": 0.65
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.62,
+     "scale": 0.72,
+     "glow": true,
+     "flip": true
+    },
+    {
+     "id": "patch_blanket",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.7
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Surprise! It's me, Pip Puppy!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "You guessed it!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "This is my new snuggle blanket. I'm sharing it with Mimi tonight!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_dark",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.33,
+     "y": 0.72,
+     "scale": 0.72
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.67,
+     "y": 0.72,
+     "scale": 0.72
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 0.82,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.33,
+     "scale": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Thank you for sharing, Pip!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

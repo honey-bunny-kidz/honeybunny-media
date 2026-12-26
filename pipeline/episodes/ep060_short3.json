@@ -1,0 +1,157 @@
+{
+ "id": "ep060_short3",
+ "title": "Yawn! Can You Stretch Like Pip Puppy?",
+ "thumbnail": {
+  "text": "Stretch & Yawn!",
+  "badge": "Bedtime Story",
+  "bg": "twinkle_room3",
+  "cast": [
+   {
+    "id": "pip_stretch",
+    "mouth": 2,
+    "x": 0.34
+   },
+   {
+    "id": "mama",
+    "x": 0.76,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor3",
+   "cast": [
+    {
+     "id": "pip_stretch",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "scale": 0.66,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_stretch",
+     "text": "Yaaawn! Can you stretch like Pip? Paws up high, to the stars!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "twinkle_floor3",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "scale": 0.66,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now breathe in slowly, like smelling warm cocoa.",
+     "pause": 2.5
+    },
+    {
+     "who": "mama",
+     "text": "And blow out slowly, like a soft winter wind.",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Give yourself a cosy goodnight hug! Squeeze!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room3",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "y": 0.74,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now sing the sleigh song with us, softly.",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "Glide, little sleigh, over the snow. Wave to the windows, all in a row.",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Wave goodnight with me!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "sleep": true,
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "y": 0.74,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Moon says goodnight, the stars say hush. Close your eyes, there's no need to rush.",
+     "pause": 0.6
+    },
+    {
+     "who": "mama",
+     "text": "Lay your head on your hands, like a pillow.",
+     "pause": 2.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "ep059_short",
+ "title": "Jingle! Who's at the Front of the Parade?",
+ "thumbnail": {
+  "text": "Who's First?",
+  "badge": "Kids Story",
+  "bg": "parade_lane",
+  "cast": [
+   {
+    "id": "robin",
+    "mouth": 2,
+    "scale": 1.7,
+    "y": 0.63,
+    "x": 0.5
+   },
+   {
+    "id": "pip_parade",
+    "x": 0.27
+   },
+   {
+    "id": "lulu_parade",
+    "x": 0.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.27,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_parade",
+     "text": "Jingle!",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_parade",
+     "text": "Jingle, jingle! Who is at the front of the parade? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade_jingle",
+     "x": 1.15,
+     "scale": 0.72,
+     "move": {
+      "to": 0.72,
+      "t": 2.0
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade_jingle",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_parade_jingle",
+     "text": "It's me, Lulu Lamb! I'm the parade leader!"
+    },
+    {
+     "who": "pip_parade",
+     "text": "And I'm Pip, the drummer! March with us!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_parade",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade_fast",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "Now, the freeze game! When the drum stops, freeze like a snowman!"
+    },
+    {
+     "who": "pip_parade_fast",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum_fast",
+     "dur": 1.4
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Freeze!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    },
+    {
+     "id": "robin",
+     "x": 0.75,
+     "y": 0.2,
+     "scale": 0.9,
+     "move": {
+      "to": 0.3,
+      "to_y": 0.415,
+      "t": 2.2
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Tweet, tweet!",
+     "pause": 0.6,
+     "sfx": "tweet",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Shh! Somebody landed on Pip's hat! Who is it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    },
+    {
+     "id": "robin",
+     "x": 0.3,
+     "y": 0.415,
+     "scale": 0.9,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "It's me, Robin! I thought Pip was a snowman!"
+    },
+    {
+     "who": "pip_freeze",
+     "text": "Hee hee! I'm Pip, not a snowman!"
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_parade",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_parade",
+     "x": 0.73,
+     "scale": 0.72
+    },
+    {
+     "id": "robin",
+     "x": 0.35,
+     "y": 0.4,
+     "scale": 1.0,
+     "move": {
+      "to": 0.6,
+      "to_y": 0.36,
+      "t": 3
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_parade",
+     "text": "Robin, you can fly at the front. Let's take turns!"
+    },
+    {
+     "who": "pip_parade",
+     "text": "So now, who is at the front of the parade?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_parade",
+     "text": "Robin! Taking turns makes everyone happy.",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8,
+   "snow": true
+  }
+ ]
+}

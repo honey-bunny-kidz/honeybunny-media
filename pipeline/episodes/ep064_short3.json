@@ -1,0 +1,226 @@
+{
+ "id": "ep064_short3",
+ "title": "Scrub a Dub! Can You Scrub Like Pip?",
+ "thumbnail": {
+  "text": "Scrub Like Pip!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "pip_towel",
+    "mouth": 2,
+    "x": 0.62,
+    "scale": 1.0
+   },
+   {
+    "id": "lulu_foam",
+    "x": 0.2,
+    "scale": 0.72
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "lead": 0.1,
+   "bubbles": true,
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "Scrub a dub! Can you scrub like Pip?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Rub, rub, rub your hands together!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now sing our Wash Your Paws Song with actions!"
+    },
+    {
+     "who": "lulu",
+     "text": "Wiggle your fingers! Wet, wet, wet your paws! Splash, splash, splash!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "bubbles": true,
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "Rub your hands! Soap, soap, soap your paws! Rub, rub, rub!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Show ten fingers! Scrub a dub, scrub a dub, count to ten!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_soapy",
+     "text": "One, two, three, four, five, six, seven, eight, nine, ten!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wave bye bye! Rinse, rinse, rinse them off! Bye bye, bubbles!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_towel",
+     "x": 0.72,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_towel",
+     "text": "Pat your hands! Dry, dry, dry your paws! Pat, pat, pat!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_towel",
+     "text": "Can you pat, pat, pat like me?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "soup_bowl",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.64
+    }
+   ],
+   "rainbow": true,
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Clap, clap! Clean paws, happy paws, time to eat!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.6
+    }
+   ]
+  }
+ ]
+}

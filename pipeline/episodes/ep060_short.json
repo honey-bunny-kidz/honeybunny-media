@@ -1,0 +1,152 @@
+{
+ "id": "ep060_short",
+ "title": "Whoosh! Where Is Pip Puppy's Bed Going?",
+ "thumbnail": {
+  "text": "Where To, Pip?",
+  "badge": "Bedtime Story",
+  "bg": "sleigh_sky4",
+  "cast": [
+   {
+    "id": "sleighbed_fly",
+    "mouth": 2,
+    "x": 0.5,
+    "scale": 1.0
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_room3",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Jingle, jingle!",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Whoosh! Where is my bed going? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "sleigh_sky4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4
+    },
+    {
+     "id": "sleighbed_fly",
+     "x": 0.2,
+     "y": 0.42,
+     "scale": 0.6,
+     "move": {
+      "to": 0.45,
+      "t": 3.0
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed_fly",
+     "text": "Over the snowy village! It's my pretend sleigh bed!"
+    },
+    {
+     "who": "sleighbed_fly",
+     "text": "Goodnight, windows! Goodnight, friends!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.4,
+     "y": 0.42,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "All the windows are asleep. But wait!",
+     "pause": 0.3
+    },
+    {
+     "who": "sleighbed",
+     "text": "Something is still glowing! Who is still awake? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4
+    },
+    {
+     "id": "ollie",
+     "x": 0.87,
+     "y": 0.5,
+     "scale": 0.3,
+     "glow": true
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.4,
+     "y": 0.42,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo, hoo! It's me, Ollie Owl! Owls are awake at night."
+    },
+    {
+     "who": "sleighbed",
+     "text": "But puppies sleep at night. Goodnight, Ollie! Yaaawn.",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,722 @@
+{
+ "id": "ep060",
+ "title": "Pip Puppy's Sleepy Sleigh Bed",
+ "thumbnail": {
+  "text": "Flying Bed?!",
+  "badge": "Bedtime Story",
+  "bg": "sleigh_sky4",
+  "cast": [
+   {
+    "id": "sleighbed_fly",
+    "mouth": 2,
+    "x": 0.66,
+    "scale": 1.35
+   },
+   {
+    "id": "moon",
+    "x": 0.9,
+    "y": 0.4,
+    "scale": 0.6
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "sleigh_sky4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "sleighbed_fly",
+     "x": 0.18,
+     "y": 0.42,
+     "move": {
+      "to": 0.42,
+      "t": 4.0
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed_fly",
+     "text": "Jingle, jingle!",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "sleighbed_fly",
+     "text": "Whoosh! Where is my bed going? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed_fly",
+     "text": "Over the snowy village! It's my pretend sleigh bed!"
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy's Sleepy Sleigh Bed"
+  },
+  {
+   "bg": "twinkle_room3",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Time for sleep, Pip. Tonight is the longest night of the year."
+    },
+    {
+     "who": "pip_pj",
+     "text": "The longest night? But I'm not sleepy, Mama!"
+    },
+    {
+     "who": "mama",
+     "text": "A long night means lots of cosy sleep. Shall we take a pretend sleigh ride, right here in your bed?"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Yes! But a sleigh driver needs a hat!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room3",
+   "cast": [
+    {
+     "id": "pip_sockear",
+     "x": 0.2,
+     "y": 0.88,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sockear",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "mama",
+     "text": "Hee hee! Pip, what is on your ear?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_sockear",
+     "text": "My sleigh driver hat!"
+    },
+    {
+     "who": "mama",
+     "text": "That's your sock, silly puppy! Socks go on feet."
+    },
+    {
+     "who": "pip_sockear",
+     "text": "Oops! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room3",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now close your eyes and pretend. Your bed is a sleigh. Hold on tight!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Can you hold on tight too? Ready, steady...",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Jingle!",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "sleighbed_fly",
+     "x": 0.15,
+     "y": 0.42,
+     "move": {
+      "to": 0.4,
+      "t": 3.0
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed_fly",
+     "text": "Whoosh!",
+     "pause": 0.2,
+     "sfx": "wind",
+     "dur": 1.2
+    },
+    {
+     "who": "sleighbed_fly",
+     "text": "We're gliding over the village! Look at the windows."
+    },
+    {
+     "who": "sleighbed_fly",
+     "text": "How many windows are glowing? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed_fly",
+     "text": "One, two, three, four! Four glowing windows."
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "dotty",
+     "x": 0.106,
+     "y": 0.815,
+     "scale": 0.714,
+     "glow": true
+    },
+    {
+     "id": "mimi",
+     "x": 0.316,
+     "y": 0.815,
+     "scale": 0.5
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.526,
+     "y": 0.815,
+     "scale": 0.5
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.736,
+     "y": 0.795,
+     "scale": 0.455
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.3,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty",
+     "text": "Quack! Hello, Pip! I'm all tucked in."
+    },
+    {
+     "who": "sleighbed",
+     "text": "Goodnight, Dotty! Can you wave goodnight to Dotty?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty",
+     "text": "Night night!",
+     "pause": 0.2
+    },
+    {
+     "who": "dotty",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky3",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "mimi",
+     "x": 0.316,
+     "y": 0.815,
+     "scale": 0.5,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.526,
+     "y": 0.815,
+     "scale": 0.5
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.736,
+     "y": 0.795,
+     "scale": 0.455
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.3,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "Dotty's window went to sleep! How many windows are glowing now?",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "Three!"
+    },
+    {
+     "who": "mimi",
+     "text": "Meow. I'm so sleepy. Yaaawn!"
+    },
+    {
+     "who": "sleighbed",
+     "text": "Can you do a big yawn, like Mimi?",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "Goodnight, Mimi!",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky2",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.526,
+     "y": 0.815,
+     "scale": 0.5,
+     "glow": true
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.736,
+     "y": 0.795,
+     "scale": 0.455
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.3,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Hello, Pip! Is that your bed? It looks like a sleigh!"
+    },
+    {
+     "who": "sleighbed",
+     "text": "It's a pretend sleigh! Goodnight, Lulu. Let's blow Lulu a goodnight kiss!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Mwah! Goodnight, Pip!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky1",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.736,
+     "y": 0.795,
+     "scale": 0.455,
+     "glow": true
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.45,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "How many windows are glowing now?",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "Just one!"
+    },
+    {
+     "who": "honey_pj",
+     "text": "It's me, Honey! Snuggle down, Pip."
+    },
+    {
+     "who": "sleighbed",
+     "text": "Goodnight, Honey! Can you give yourself a cosy goodnight hug?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_pj",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.45,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "Zero! All the windows are asleep."
+    },
+    {
+     "who": "sleighbed",
+     "text": "Wait! Look over there! Something is still glowing! Who is still awake?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "ollie",
+     "x": 0.9299999999999999,
+     "y": 0.568,
+     "scale": 0.4,
+     "glow": true
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.45,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo, hoo! It's me, Ollie Owl!"
+    },
+    {
+     "who": "sleighbed",
+     "text": "Ollie, why are you still awake?"
+    },
+    {
+     "who": "ollie",
+     "text": "Owls are awake at night. We wake up when the stars come out. But puppies sleep at night."
+    },
+    {
+     "who": "sleighbed",
+     "text": "Goodnight, Ollie!"
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55,
+     "glow": true
+    },
+    {
+     "id": "ollie",
+     "x": 0.9299999999999999,
+     "y": 0.568,
+     "scale": 0.4
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.45,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Hello, little Pip. Tonight is the longest night of the year."
+    },
+    {
+     "who": "moon",
+     "text": "That means extra time for big, cosy dreams."
+    },
+    {
+     "who": "sleighbed",
+     "text": "Moon, can you help me feel sleepy?"
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.45,
+     "y": 0.42,
+     "scale": 1.0,
+     "sleep": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Let's breathe together. Breathe in slowly, like smelling warm cocoa.",
+     "pause": 2.5
+    },
+    {
+     "who": "moon",
+     "text": "Now blow out slowly, like a soft winter wind.",
+     "pause": 2.5
+    },
+    {
+     "who": "moon",
+     "text": "Stretch your paws up to the stars. And float them down.",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.84,
+     "y": 0.36,
+     "scale": 0.55
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.45,
+     "y": 0.42,
+     "sleep": true,
+     "move": {
+      "to": 0.12,
+      "t": 4.0
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Now glide home, little sleigh.",
+     "pause": 0.2
+    },
+    {
+     "who": "sleighbed",
+     "text": "Jingle.",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "Yaaawn. Home to my cosy bed."
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "mama",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here's my sleepy sleigh driver. Let me sing you our sleigh song.",
+     "pause": 0.4
+    },
+    {
+     "who": "mama",
+     "text": "Glide, little sleigh, over the snow. Wave to the windows, all in a row.",
+     "pause": 0.4
+    },
+    {
+     "who": "mama",
+     "text": "Moon says goodnight, the stars say hush. Close your eyes, there's no need to rush.",
+     "pause": 0.6
+    },
+    {
+     "who": "mama",
+     "text": "Can you lay your head on your hands, like a pillow?",
+     "pause": 2.0
+    }
+   ],
+   "rainbow": false
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "mama",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Sing it softly with me. Glide, little sleigh, over the snow.",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "Moon says goodnight, the stars say hush.",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Lulu sing the Toy Tidy Song! Boing! Who jumped in the toy box?",
+     "pause": 0.6
+    },
+    {
+     "who": "mama",
+     "text": "Goodnight, friends. See you next time on Honey Bunny Kidz.",
+     "pause": 1.2
+    }
+   ],
+   "tail": 1.2
+  }
+ ]
+}
