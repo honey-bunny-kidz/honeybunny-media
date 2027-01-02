@@ -13079,3 +13079,142 @@ CHARS.update({
     "prints_one": dict(fn=prints_one, kw=dict(), h=0.34),
     "prints_one_glow": dict(fn=prints_one, kw=dict(glow=True), h=0.34),
 })
+
+
+# ---- ep072 Days of the Week Song ----
+WEEK_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+WEEK_COLS = [(240, 100, 100, 255), (250, 160, 80, 255), (250, 210, 80, 255), (120, 200, 120, 255),
+             (110, 160, 235, 255), (165, 125, 215, 255), (240, 140, 190, 255)]
+
+
+def _week_icon(d, i, cx, cy, s):
+    """Little picture for each day of Pip's week: Mon red ball (park jump), Tue bath bubbles, Wed star cookie,
+    Thu music note (drum day), Fri heart (friends), Sat snowflake (snow day), Sun moon (cosy story day)."""
+    if i == 0:
+        E(d, cx, cy, 44 * s, 44 * s, (235, 80, 80, 255), w=7)
+        d.arc([cx - 30 * s, cy - 30 * s, cx + 10 * s, cy + 10 * s], 180, 260, fill=(255, 200, 200, 255), width=int(8 * s))
+    elif i == 1:
+        for (dx, dy, r) in ((-18, 10, 26), (20, 14, 20), (2, -22, 22)):
+            E(d, cx + dx * s, cy + dy * s, r * s, r * s, (200, 235, 255, 255), ol=(90, 150, 220, 255), w=5)
+            E(d, cx + (dx - r * 0.35) * s, cy + (dy - r * 0.35) * s, r * 0.22 * s, r * 0.22 * s, (255, 255, 255, 255), w=0)
+    elif i == 2:
+        d.polygon(star_pts(cx, cy, 46 * s, 22 * s), fill=(235, 180, 100, 255), outline=OUT, width=6)
+        for (dx, dy) in ((-10, -6), (12, 4), (0, 14)):
+            E(d, cx + dx * s, cy + dy * s, 4 * s, 4 * s, (240, 110, 150, 255), w=0)
+    elif i == 3:
+        d.line([(cx + 14 * s, cy + 24 * s), (cx + 14 * s, cy - 40 * s)], fill=OUT, width=int(9 * s))
+        d.polygon([(cx + 14 * s, cy - 40 * s), (cx + 44 * s, cy - 26 * s), (cx + 44 * s, cy - 10 * s), (cx + 14 * s, cy - 22 * s)], fill=OUT)
+        E(d, cx - 4 * s, cy + 28 * s, 22 * s, 16 * s, (60, 160, 90, 255), w=6)
+    elif i == 4:
+        hx, hy, r = cx, cy + 8 * s, 34 * s
+        d.ellipse([hx - r * 1.05, hy - r * 1.2, hx + r * 0.05, hy - r * 0.1], fill=(240, 90, 130, 255))
+        d.ellipse([hx - r * 0.05, hy - r * 1.2, hx + r * 1.05, hy - r * 0.1], fill=(240, 90, 130, 255))
+        d.polygon([(hx - r * 1.0, hy - r * 0.55), (hx + r * 1.0, hy - r * 0.55), (hx, hy + r * 0.85)], fill=(240, 90, 130, 255))
+    elif i == 5:
+        _flake(d, cx, cy, 44 * s, w=max(4, int(8 * s)))
+    else:
+        E(d, cx, cy, 40 * s, 40 * s, (255, 225, 120, 255), w=6)
+        E(d, cx + 20 * s, cy - 14 * s, 34 * s, 34 * s, (255, 250, 235, 255), w=0)
+
+
+def week_chart(eyes="open", m=0, h=200, today=-1, ticks=0, glow=False):
+    """ep072: Mama's picture week chart on a cream board: seven tall day cards in rainbow colours (MON..SUN),
+    each with its little picture. today=i puts a golden ring + star on that day; ticks=n puts a green smiley
+    tick on the first n days (count the days up); glow = sparkles all around (payoff)."""
+    from PIL import ImageFont as _IFw
+    W, H = 1500, 640
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if glow:
+        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(gl).rounded_rectangle([10, 60, W - 10, H - 10], 60, fill=(255, 236, 150, 200))
+        im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(30)))
+        d = ImageDraw.Draw(im)
+    d.rounded_rectangle([30, 70, W - 30, H - 30], 46, fill=(255, 251, 240, 255), outline=OUT, width=10)
+    for x in (300, 750, 1200):
+        d.rounded_rectangle([x - 18, 30, x + 18, 110], 16, fill=(200, 200, 215, 255), outline=OUT, width=6)
+    f = _IFw.truetype("/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf", 62)
+    cw, gap = 184, 17
+    x0 = (W - (7 * cw + 6 * gap)) / 2
+    for i in range(7):
+        x = x0 + i * (cw + gap)
+        y0, y1 = 120, H - 70
+        if i == today:
+            d.rounded_rectangle([x - 14, y0 - 14, x + cw + 14, y1 + 14], 34, fill=(255, 215, 90, 255), outline=OUT, width=6)
+        d.rounded_rectangle([x, y0, x + cw, y1], 26, fill=(255, 255, 255, 255), outline=OUT, width=7)
+        d.rounded_rectangle([x, y0, x + cw, y0 + 110], 26, fill=WEEK_COLS[i], outline=OUT, width=7)
+        d.rectangle([x + 7, y0 + 70, x + cw - 7, y0 + 104], fill=WEEK_COLS[i])
+        t = WEEK_DAYS[i][:3].upper()
+        bb = d.textbbox((0, 0), t, font=f)
+        d.text((x + cw / 2 - (bb[0] + bb[2]) / 2, y0 + 55 - (bb[1] + bb[3]) / 2), t, font=f, fill=(255, 255, 255, 255),
+               stroke_width=4, stroke_fill=OUT)
+        cx, cy = x + cw / 2, (y0 + 110 + y1) / 2
+        _week_icon(d, i, cx, cy - 20, 1.25)
+        if i < ticks:
+            d.line([(cx - 42, cy + 95), (cx - 12, cy + 122), (cx + 44, cy + 62)], fill=OUT, width=22)
+            d.line([(cx - 42, cy + 95), (cx - 12, cy + 122), (cx + 44, cy + 62)], fill=(110, 200, 130, 255), width=13)
+        if i == today:
+            d.polygon(star_pts(x + cw - 10, y0 - 4, 40), fill=(255, 215, 90, 255), outline=OUT, width=5)
+    if glow:
+        for (sx, sy, r) in ((60, 60, 34), (W - 60, 70, 30), (W / 2, 30, 26), (50, H - 50, 28), (W - 50, H - 40, 32)):
+            _sparkle(d, sx, sy, r)
+    return finish(im, (int(h * W / H), h))
+
+
+def week_wheel(eyes="open", m=0, h=400, glow=False, face=True):
+    """ep072 twist: the seven days as a round wheel (like a clock) of rainbow slices with their pictures and
+    MON..SUN, a smiley sun in the middle and little arrows going round = 'the week goes round and round, and
+    Saturday comes again'. glow = golden sparkles."""
+    from PIL import ImageFont as _IFw
+    W = H = 1100
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    cx, cy, R = W / 2, H / 2, 470
+    if glow:
+        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(gl).ellipse([cx - R - 40, cy - R - 40, cx + R + 40, cy + R + 40], fill=(255, 236, 150, 200))
+        im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(30)))
+        d = ImageDraw.Draw(im)
+    for i in range(7):
+        a0 = -90 + i * 360 / 7 - 180 / 7
+        d.pieslice([cx - R, cy - R, cx + R, cy + R], a0, a0 + 360 / 7, fill=WEEK_COLS[i], outline=OUT, width=9)
+    d.ellipse([cx - R, cy - R, cx + R, cy + R], outline=OUT, width=10)
+    f = _IFw.truetype("/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf", 60)
+    for i in range(7):
+        a = math.radians(-90 + i * 360 / 7)
+        ix, iy = cx + math.cos(a) * R * 0.72, cy + math.sin(a) * R * 0.72
+        E(d, ix, iy, 74, 74, (255, 255, 255, 235), w=5)
+        _week_icon(d, i, ix, iy, 1.05)
+        tx, ty = cx + math.cos(a) * R * 0.40, cy + math.sin(a) * R * 0.40
+        t = WEEK_DAYS[i][:3].upper()
+        bb = d.textbbox((0, 0), t, font=f)
+        d.text((tx - (bb[0] + bb[2]) / 2, ty - (bb[1] + bb[3]) / 2), t, font=f, fill=(255, 255, 255, 255),
+               stroke_width=4, stroke_fill=OUT)
+    E(d, cx, cy, 105, 105, (255, 220, 90, 255), w=8)
+    if face:
+        E(d, cx - 34, cy - 14, 10, 14, OUT, w=0); E(d, cx + 34, cy - 14, 10, 14, OUT, w=0)
+        d.arc([cx - 40, cy - 10, cx + 40, cy + 50], 20, 160, fill=OUT, width=9)
+    for k in range(7):  # little 'round and round' arrows on the rim
+        a = math.radians(-90 + k * 360 / 7 + 180 / 7)
+        px, py = cx + math.cos(a) * (R + 12), cy + math.sin(a) * (R + 12)
+        t = a + math.pi / 2
+        d.polygon([(px + math.cos(t) * 34, py + math.sin(t) * 34),
+                   (px - math.cos(t) * 10 + math.cos(a) * 24, py - math.sin(t) * 10 + math.sin(a) * 24),
+                   (px - math.cos(t) * 10 - math.cos(a) * 24, py - math.sin(t) * 10 - math.sin(a) * 24)],
+                  fill=(255, 255, 255, 255), outline=OUT, width=5)
+    if glow:
+        for (sx, sy, r) in ((90, 110, 40), (W - 90, 120, 36), (100, H - 110, 34), (W - 100, H - 100, 40)):
+            _sparkle(d, sx, sy, r)
+    return finish(im, (int(h * W / H), h))
+
+
+CHARS.update({
+    "week_chart": dict(fn=week_chart, kw=dict(), h=0.16),
+    "week_chart_glow": dict(fn=week_chart, kw=dict(glow=True, ticks=7), h=0.16),
+    "week_wheel": dict(fn=week_wheel, kw=dict(), h=0.30),
+    "week_wheel_glow": dict(fn=week_wheel, kw=dict(glow=True), h=0.30),
+})
+for _i in range(7):
+    CHARS["week_chart_%s" % WEEK_DAYS[_i][:3].lower()] = dict(fn=week_chart, kw=dict(today=_i), h=0.16)
+for _n in range(8):
+    CHARS["week_chart_t%d" % _n] = dict(fn=week_chart, kw=dict(ticks=_n, today=_n if _n < 7 else -1), h=0.16)

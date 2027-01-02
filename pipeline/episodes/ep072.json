@@ -1,0 +1,1889 @@
+{
+ "id": "ep072",
+ "title": "Pip Puppy and Lulu's Days of the Week Song",
+ "thumbnail": {
+  "text": "Jump On Monday?!",
+  "badge": "Learn Days",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.6
+   },
+   {
+    "id": "week_wheel",
+    "x": 0.86,
+    "y": 0.78,
+    "scale": 1.35
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.4,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62,
+     "hop": 0.05,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Monday, jump, jump! Tuesday, splash, splash!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "sfx": "clap",
+     "text": "Clap, clap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Clap, clap! Can you jump like Pip? Jump, jump!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Days of the Week Song",
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_boots",
+     "x": 0.42
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "sfx": "stomp",
+     "text": "Stomp, stomp!",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "text": "I love snow day! I want every day to be Saturday snow day!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "But tomorrow is Sunday, Pip."
+    },
+    {
+     "who": "pip_boots",
+     "text": "Sunday? Is Sunday fun too?"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_boots",
+     "x": 0.42
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Every day has its own fun!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "What fun thing do you like to do?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Let's ask Mama about the days of the week!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.15
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.55
+    },
+    {
+     "id": "pip_bootswrong",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bootswrong",
+     "text": "Wait for me! Wobble, wobble, wobble!"
+    },
+    {
+     "who": "pip_bootswrong",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Pip! Your boots are on the wrong feet!"
+    },
+    {
+     "who": "pip_bootswrong",
+     "text": "Oops! Silly boots! Wiggle, wiggle, swap!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you wiggle your feet like Pip? Wiggle, wiggle!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "week_chart",
+     "x": 0.55,
+     "y": 0.8,
+     "scale": 2.25
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look, here is our week chart. A week has seven days."
+    },
+    {
+     "who": "mama",
+     "text": "Let's count them together!"
+    },
+    {
+     "who": "mama",
+     "text": "One, two, three, four, five, six, seven!",
+     "pause": 1.5
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Seven days! That's a lot of days!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "week_chart_sat",
+     "x": 0.55,
+     "y": 0.8,
+     "scale": 2.25
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Every day has a colour and a little picture."
+    },
+    {
+     "who": "mama",
+     "text": "Today is Saturday. What colour is Saturday?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Purple! With a snowflake! Snow day!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "week_chart_sun",
+     "x": 0.55,
+     "y": 0.8,
+     "scale": 2.25
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "After Saturday comes Sunday. Sunday is pink, with a sleepy moon."
+    },
+    {
+     "who": "mama",
+     "text": "Then Monday, all the way round, and back to Saturday again!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Then I'll try every day's fun, and count the days back to snow day!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Let's go! Count the days with us!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.22
+    },
+    {
+     "id": "storybook",
+     "x": 0.36,
+     "y": 0.78,
+     "scale": 1.5
+    },
+    {
+     "id": "pip",
+     "x": 0.52
+    },
+    {
+     "id": "lulu",
+     "x": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Sunday!"
+    },
+    {
+     "who": "mama",
+     "text": "Sunday is our cosy story day. A slow and quiet day."
+    },
+    {
+     "who": "pip",
+     "text": "What is the story about?"
+    },
+    {
+     "who": "mama",
+     "text": "A little giraffe who stretches up tall, and a mouse who curls up small."
+    }
+   ],
+   "banner": "Sunday"
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.22
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Stretch up tall like the giraffe! Up, up, up!"
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Can you stretch up tall?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_stretch",
+     "text": "I'm so tall! I can almost touch the moon!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.22
+    },
+    {
+     "id": "pip",
+     "x": 0.5,
+     "y": 0.95
+    },
+    {
+     "id": "lulu",
+     "x": 0.68,
+     "y": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now curl up small like the little mouse."
+    },
+    {
+     "who": "lulu",
+     "text": "Can you curl up small? Small, small, small.",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Now smell the flower. Sniff. And blow the candle. Whoo."
+    },
+    {
+     "who": "mama",
+     "text": "One more time. Smell the flower, and blow the candle.",
+     "pause": 2.5
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.22
+    },
+    {
+     "id": "week_chart_sun",
+     "x": 0.6,
+     "y": 0.6,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Sunday was slow and cosy. I liked it!"
+    },
+    {
+     "who": "mama",
+     "text": "Sunday is done. Sleep, and a new day comes."
+    },
+    {
+     "who": "mama",
+     "text": "What day comes after Sunday?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Monday! The red one with the ball!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.35,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.6
+    },
+    {
+     "id": "ball",
+     "x": 0.75,
+     "y": 0.93,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Monday!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Monday is park day! Jump, jump, jump!"
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you jump like Pip on Monday? Jump, jump!",
+     "pause": 2.0
+    }
+   ],
+   "banner": "Monday",
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.55
+    },
+    {
+     "id": "ball",
+     "x": 0.72,
+     "y": 0.93,
+     "scale": 2.0
+    },
+    {
+     "id": "ball",
+     "x": 0.86,
+     "y": 0.93,
+     "scale": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Look, two red balls! A big ball and a small ball."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Which ball is big?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "That one! The big ball is for big kicks!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And what shape is a ball?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A circle! Round and round!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.38,
+     "hop": 0.06,
+     "hop_t": 0.7,
+     "hop_n": 3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62,
+     "hop": 0.025,
+     "hop_t": 0.5,
+     "hop_n": 3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I'll do big jumps! Big, big, big!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And I'll do little jumps. Little, little, little."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Count my big jumps! One, two, three!",
+     "pause": 1.5
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.38
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62
+    },
+    {
+     "id": "week_chart_mon",
+     "x": 0.5,
+     "y": 0.52,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Monday is done! Jump, jump, goodbye, Monday!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "What day comes after Monday?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Tuesday! The orange one with the bubbles!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "pip_bubbly",
+     "x": 0.43,
+     "y": 0.93
+    },
+    {
+     "id": "tub",
+     "x": 0.43,
+     "y": 0.935,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tuesday!"
+    },
+    {
+     "who": "mama",
+     "text": "Tuesday is bath day. But who is hiding in the bubbles?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_bubbly",
+     "sfx": "squeak",
+     "text": "Squeak!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "I see two floppy brown ears..."
+    }
+   ],
+   "banner": "Tuesday",
+   "bubbles": true
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "pip_bubbly",
+     "x": 0.43,
+     "y": 0.815,
+     "glow": true
+    },
+    {
+     "id": "tub",
+     "x": 0.43,
+     "y": 0.935,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bubbly",
+     "text": "It's me, Pip! Look at my bubble crown!"
+    },
+    {
+     "who": "mama",
+     "text": "Sit down in the bath, Pip. I'm right here with you."
+    },
+    {
+     "who": "pip_bubbly",
+     "text": "Splash, splash! Tuesday is splash day!"
+    },
+    {
+     "who": "pip_bubbly",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_bubbly",
+     "text": "Can you splash like Pip? Splash, splash!",
+     "pause": 2.0
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "pip_bubbly",
+     "x": 0.43,
+     "y": 0.815
+    },
+    {
+     "id": "tub",
+     "x": 0.43,
+     "y": 0.935,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.8
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.2,
+     "y": 0.42,
+     "scale": 2.0
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.3,
+     "y": 0.3,
+     "scale": 2.0
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.62,
+     "y": 0.32,
+     "scale": 2.0
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.72,
+     "y": 0.45,
+     "scale": 2.0
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look at the big bubbles! How many bubbles?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_bubbly",
+     "text": "Let's count! One, two, three, four, five!"
+    },
+    {
+     "who": "pip_bubbly",
+     "text": "Now let's pop them! Pop, pop, pop, pop, pop!"
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "pip_bubbly",
+     "x": 0.43,
+     "y": 0.815
+    },
+    {
+     "id": "tub",
+     "x": 0.43,
+     "y": 0.935,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bubbly",
+     "sfx": "pop",
+     "text": "Pop, pop, pop, pop, pop!",
+     "dur": 1.8,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_bubbly",
+     "text": "All gone! Zero bubbles!"
+    },
+    {
+     "who": "mama",
+     "text": "Tuesday is done. Towel dry, and pajamas on."
+    },
+    {
+     "who": "mama",
+     "text": "What day comes after Tuesday?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_bubbly",
+     "text": "Wednesday! The yellow one with the star!"
+    }
+   ],
+   "bubbles": false
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.16
+    },
+    {
+     "id": "flour_bag",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "icing_pink",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Wednesday!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Wednesday is cookie day! First we stir the dough."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Stir, stir, round and round! Can you stir like Lulu?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_baker",
+     "sfx": "swish",
+     "text": "Swish, swish!",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ],
+   "banner": "Wednesday"
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.16
+    },
+    {
+     "id": "cutter_star",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 1.7
+    },
+    {
+     "id": "cutter_heart",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.7
+    },
+    {
+     "id": "cutter_circle",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.7
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look, cookie cutters! A red star, a pink heart, and a blue circle."
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Which cutter is a star?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The red one! It has five points, like Wednesday's star!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Press, press, press! Star, heart, circle!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.16
+    },
+    {
+     "id": "tray6",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Our tray is full of cookies. How many cookies?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four, five, six! Six cookies!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Now Mama bakes them. The oven is a grown-up job."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.16
+    },
+    {
+     "id": "tray6_baked",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.82
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here they are! Warm and golden. Let them cool first."
+    },
+    {
+     "who": "pip",
+     "text": "Three for me and three for you! Sharing is fun!"
+    },
+    {
+     "who": "lulu_baker",
+     "text": "What day comes after Wednesday?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Thursday! The green one with the music note!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_drum",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.65
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Thursday!"
+    },
+    {
+     "who": "pip_drum",
+     "text": "Thursday is music day! Boom, boom, boom!"
+    },
+    {
+     "who": "pip_drum",
+     "sfx": "drum",
+     "text": "Boom, boom, boom!",
+     "dur": 1.6,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_drum",
+     "text": "Can you bang a drum like Pip? Boom, boom!",
+     "pause": 2.0
+    }
+   ],
+   "banner": "Thursday"
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_drum",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.65
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "Let's play loud, and then soft."
+    },
+    {
+     "who": "pip_drum",
+     "sfx": "drum",
+     "text": "Loud! Boom! Boom!",
+     "dur": 1.1,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_drum",
+     "sfx": "drum_soft",
+     "text": "Soft. boom, boom.",
+     "dur": 1.1,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Was that loud or soft?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_drum",
+     "text": "Soft! Shh, like a tiny mouse."
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_pothat",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.65
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pothat",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pothat",
+     "text": "Oh! Who turned off the lights? Everything is dark!"
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Pip, your drum is on your head! You look like a pot hat!"
+    },
+    {
+     "who": "pip_pothat",
+     "text": "A pot hat? Tap, tap. Bong! Hee hee!"
+    },
+    {
+     "who": "pip_pothat",
+     "sfx": "drum_soft",
+     "text": "Bong!",
+     "dur": 0.8,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_drum",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_jingle",
+     "x": 0.65
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_jingle",
+     "text": "Now fast bells, and slow bells."
+    },
+    {
+     "who": "lulu_jingle",
+     "sfx": "bell_fast",
+     "text": "Jingle, jingle, jingle! Fast!",
+     "dur": 1.6,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_jingle",
+     "sfx": "bell_slow",
+     "text": "Jingle... jingle... Slow.",
+     "dur": 2.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Can you shake your hands fast, then slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_drum",
+     "text": "What day comes after Thursday?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Friday! The blue one with the heart!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45
+    },
+    {
+     "id": "mimi",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.78
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Friday!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Friday is friends day! Hello, Mimi! Hello, Dotty!"
+    },
+    {
+     "who": "mimi",
+     "text": "Hello, Pip! Hello, Lulu!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Wave hello to our friends! Can you wave hello?",
+     "pause": 2.0
+    }
+   ],
+   "banner": "Friday",
+   "snow": true
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45
+    },
+    {
+     "id": "mimi",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.78
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Look at our mailboxes! Mimi's is red, Lulu's is purple, and mine is yellow."
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "What colour is my mailbox?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Yellow, like a duckling!"
+    },
+    {
+     "who": "mimi",
+     "text": "How many friends are playing today?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, four! Four friends!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45
+    },
+    {
+     "id": "mimi",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.78
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "Friends make every day happy."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Friday is done! Goodbye, friends! See you soon!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "What day comes after Friday?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Saturday! Snow day! Woof, woof!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "week_chart_t6",
+     "x": 0.55,
+     "y": 0.8,
+     "scale": 2.25
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Saturday!"
+    },
+    {
+     "who": "mama",
+     "text": "Look at our week chart. Let's count the fun days."
+    },
+    {
+     "who": "pip_boots",
+     "text": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday! Six fun days!",
+     "pause": 1.2
+    },
+    {
+     "who": "pip_boots",
+     "text": "And now it's Saturday again! How did that happen?"
+    }
+   ],
+   "banner": "Saturday"
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "week_wheel",
+     "x": 0.42,
+     "y": 0.86,
+     "scale": 1.9
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.88
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Watch. If I put the seven days in a circle..."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "It's a week wheel! It goes round and round!"
+    },
+    {
+     "who": "mama",
+     "text": "Yes! The days go round and round, like a wheel."
+    },
+    {
+     "who": "mama",
+     "text": "So Saturday always comes back again."
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "week_wheel_glow",
+     "x": 0.42,
+     "y": 0.86,
+     "scale": 1.9
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.88,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "I was so busy having fun, I forgot to wait for Saturday!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Because every day is a fun day!"
+    },
+    {
+     "who": "mama",
+     "text": "Which day did you like best?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_boots",
+     "text": "All of them! And now, snow day!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "prints_boot",
+     "x": 0.5,
+     "y": 0.985,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.6
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Stomp, stomp in the snow! Count my stomps!"
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "stomp",
+     "text": "One, two, three, four, five!",
+     "dur": 2.6,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Five big stomps! Can you stomp like Pip?",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_boots",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.6
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Let's make a song about our week!"
+    },
+    {
+     "who": "pip_boots",
+     "text": "A Days of the Week Song! Every day has its own action!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27,
+     "hop": 0.04,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.73,
+     "hop": 0.04,
+     "hop_t": 0.6
+    },
+    {
+     "id": "week_wheel",
+     "x": 0.5,
+     "y": 0.66,
+     "scale": 1.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Sing with us! Say each line after me."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Jump, then splash your paws!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Monday, jump, jump! Tuesday, splash, splash!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Your turn!",
+     "pause": 3.2
+    }
+   ],
+   "banner": "The Days of the Week Song"
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.73
+    },
+    {
+     "id": "week_wheel",
+     "x": 0.5,
+     "y": 0.66,
+     "scale": 1.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Stir round and round, then bang your drum!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Wednesday, stir, stir! Thursday, boom, boom!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn!",
+     "pause": 3.2
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27,
+     "hop": 0.04,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.73,
+     "hop": 0.04,
+     "hop_t": 0.6
+    },
+    {
+     "id": "week_wheel",
+     "x": 0.5,
+     "y": 0.66,
+     "scale": 1.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Wave, then stomp your feet!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Friday, wave hello! Saturday, stomp in the snow!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Your turn!",
+     "pause": 3.2
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.73
+    },
+    {
+     "id": "week_wheel",
+     "x": 0.5,
+     "y": 0.66,
+     "scale": 1.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Reach up high, then hug yourself.",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Sunday, stretch up tall, and snuggle slow.",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn!",
+     "pause": 3.2
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.73
+    },
+    {
+     "id": "week_wheel",
+     "x": 0.5,
+     "y": 0.66,
+     "scale": 1.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Roll your arms round and round!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Seven days, round and round we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Your turn!",
+     "pause": 3.2
+    }
+   ]
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "hop": 0.04,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45,
+     "hop": 0.04,
+     "hop_t": 0.6
+    },
+    {
+     "id": "mimi",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.78
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now all together, with all our friends!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Monday, jump, jump! Tuesday, splash, splash!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Wednesday, stir, stir! Thursday, boom, boom!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "drum",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45
+    },
+    {
+     "id": "mimi",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.78
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "Friday, wave hello! Saturday, stomp in the snow!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "stomp",
+     "text": "",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Sunday, stretch up tall, and snuggle slow.",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Seven days, round and round we go!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "sfx": "clap",
+     "text": "Clap, clap!",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ],
+   "rainbow": true,
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.73,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "week_wheel_glow",
+     "x": 0.5,
+     "y": 0.66,
+     "scale": 1.15
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Seven days, round and round we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What day is it today? Can you tell a grown-up?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Every day is a fun day! Jump, jump!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.55
+    },
+    {
+     "id": "mama",
+     "x": 0.78
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip tiptoes past a big sleepy bear! Tiptoe, tiptoe! Can you tiptoe like Pip? Shh!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "tail": 1.0
+  }
+ ]
+}

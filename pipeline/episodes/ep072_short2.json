@@ -1,0 +1,341 @@
+{
+ "id": "ep072_short2",
+ "title": "Count the Days to Snow Day with Pip Puppy!",
+ "thumbnail": {
+  "text": "Snow Day When?",
+  "badge": "Learn Days",
+  "bg": "snowy_lane",
+  "cast": [
+   {
+    "id": "pip_boots",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_winter",
+    "scale": 0.85
+   },
+   {
+    "id": "week_chart_sat",
+    "x": 0.6,
+    "y": 0.99,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "week_chart_t0",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Stomp, stomp! How many days until snow day?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Let's tick the days on our week chart and find out!"
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "week_chart_t1",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "One. Monday! Jump, jump!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "boing",
+     "text": "",
+     "dur": 0.9,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "week_chart_t2",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Two. Tuesday! Splash, splash!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "splash",
+     "text": "",
+     "dur": 0.9,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "week_chart_t3",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Three. Wednesday! Stir, stir!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "swish",
+     "text": "",
+     "dur": 0.9,
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "How many days did we tick?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "week_chart_t4",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Four. Thursday! Boom, boom!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "drum",
+     "text": "",
+     "dur": 1.1,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "week_chart_t5",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Five. Friday! Wave hello!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "clap",
+     "text": "",
+     "dur": 0.9,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "week_chart_t5",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Five days ticked. What day comes next?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_boots",
+     "x": 0.32,
+     "scale": 0.66,
+     "hop": 0.04,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7,
+     "scale": 0.66
+    },
+    {
+     "id": "week_chart_sat",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Six! Saturday! Snow day!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "stomp",
+     "text": "Stomp, stomp, stomp!",
+     "dur": 1.6,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you stomp like Pip? Stomp, stomp!",
+     "pause": 1.5
+    }
+   ],
+   "snow": true,
+   "rainbow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_boots",
+     "x": 0.32,
+     "scale": 0.66
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7,
+     "scale": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true,
+   "tail": 0.8
+  }
+ ]
+}

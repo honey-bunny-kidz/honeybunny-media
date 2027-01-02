@@ -1,0 +1,322 @@
+{
+ "id": "ep072_short3",
+ "title": "Jump Like Pip on Monday! Days of the Week Song",
+ "thumbnail": {
+  "text": "Jump, Splash, Stomp!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "parade_lane",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_winter",
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85,
+     "hop": 0.035,
+     "hop_t": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true,
+     "hop": 0.035,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "sfx": "clap",
+     "text": "Clap, clap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Clap, clap! Can you jump like Pip on Monday?",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "lead": 0.2
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true,
+     "hop": 0.035,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Sing the days with us, and do the actions!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Monday, jump, jump!",
+     "pause": 1.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_bubbly",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bubbly",
+     "text": "Tuesday, splash, splash! Splash your paws!",
+     "pause": 1.4
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Wednesday, stir, stir! Round and round!",
+     "pause": 1.4
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "text": "Thursday, boom, boom! Bang your drum!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_drum",
+     "sfx": "drum",
+     "text": "",
+     "dur": 1.1,
+     "pause": 0.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Friday, wave hello! Wave, wave!",
+     "pause": 1.4
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_boots",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_boots",
+     "text": "Saturday, stomp in the snow!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_boots",
+     "sfx": "stomp",
+     "text": "",
+     "dur": 1.1,
+     "pause": 0.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_stretch",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Sunday, stretch up tall, and snuggle slow.",
+     "pause": 1.4
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85,
+     "hop": 0.035,
+     "hop_t": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true,
+     "hop": 0.035,
+     "hop_t": 0.6
+    },
+    {
+     "id": "week_wheel_glow",
+     "x": 0.5,
+     "y": 0.47,
+     "scale": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Seven days, round and round we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Roll your arms round and round!",
+     "pause": 1.4
+    }
+   ],
+   "snow": true,
+   "rainbow": true
+  },
+  {
+   "bg": "parade_lane",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true,
+   "tail": 0.8
+  }
+ ]
+}

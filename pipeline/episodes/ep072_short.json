@@ -1,0 +1,186 @@
+{
+ "id": "ep072_short",
+ "title": "Who Is Under the Pot? Pip Puppy!",
+ "thumbnail": {
+  "text": "Who's Under There?",
+  "badge": "Kids Story",
+  "bg": "band_room",
+  "cast": [
+   {
+    "id": "pip_pothat",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_bells",
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_pothat",
+     "x": 0.35,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pothat",
+     "sfx": "drum_soft",
+     "text": "Bong!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Bong! Who is hiding under the pot?",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_pothat",
+     "x": 0.35,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "I see floppy brown ears... and a waggy tail!"
+    },
+    {
+     "who": "pip_pothat",
+     "text": "Woof, woof! Who turned off the lights?"
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Do you know who it is?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_drum",
+     "x": 0.35,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_drum",
+     "text": "It's me, Pip! My drum was on my head!"
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Silly Pip! Thursday is music day, not hat day!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_drum",
+     "x": 0.35,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "text": "Let's play loud! Boom, boom!"
+    },
+    {
+     "who": "pip_drum",
+     "sfx": "drum",
+     "text": "",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_drum",
+     "text": "Now soft. Shh."
+    },
+    {
+     "who": "pip_drum",
+     "sfx": "drum_soft",
+     "text": "",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Can you play a drum on your knees? Boom, boom!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "pip_drum",
+     "x": 0.35,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}
