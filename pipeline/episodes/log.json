@@ -5774,5 +5774,78 @@
   "sonap_media_id": "709787c6-fd2c-4903-a260-7e85d2e004b9",
   "sonap_scheduled_at": "2027-01-02T23:00:00Z",
   "notes": "Order ep070 -> ep071 (New Year's Eve night -> New Year's Day morning; ep070's teaser changed to 'Up next'). Bridge = new snowy_garden host scene (Mimi + Pip + Lulu in winter clothes, 'what comes after the night?' + 'say yes' ask-and-pauses) replacing the summer 'garden' default. Rendered crf26 = 104 MB -> re-encoded crf31 veryfast AAC-LC 96k = 63.4 MB. Sonap github_path import OK; 6 PM ET per youtube_long.md US-time rule. No Facebook post (per task)."
+ },
+ {
+  "id": "ep072",
+  "date": "2027-01-02",
+  "title": "Pip Puppy and Lulu's Days of the Week Song",
+  "type": "learn-along (days of the week: on snow-day Saturday Pip wants every day to be Saturday; boots-on-the-wrong-feet gag; Mama's picture week chart: count 7 days, each day a colour + picture; Pip tries every day's fun: Sunday cosy story day (stretch tall like a giraffe / curl small like a mouse + flower/candle breaths), Monday park day (jump, big/small ball, circle, big/little jumps, count 3), Tuesday bath day (who is in the bubbles? guess, grown-up stays, splash, count + pop 5 bubbles to 0), Wednesday cookie day (stir, star/heart/circle cutters, count 6 cookies, oven is a grown-up job, share 3+3), Thursday music day (boom, loud/soft drum, funny 2 pot hat, fast/slow bells), Friday friends day (wave to Mimi + Dotty, mailbox colours, count 4 friends); 'what day comes next?' after every day; Saturday again: count 6 ticked days; twist: the week wheel - days go round and round so Saturday always comes back, every day is a fun day; stomp 5 in the snow; original 'Days of the Week Song' taught line by line then sung through; chorus ending + teaser for ep073 bear)",
+  "trend": "LEARN - calendar row 2027-01-02 (Pip Puppy and Lulu's Days of the Week Song, hook 'Clap, clap! Can you jump like Pip on Monday?' - each day gets an action the child copies, 'what day comes next?' after the action); week-9 rules: short2 = week-chart count-up 1-5 ticks -> 'what comes next?' -> Saturday snow-day stomp payoff, short3 = copy-me days-of-the-week song; Pip + Lulu lead, Mama, Mimi, Dotty, Robin (no new friend); NEW art week_chart(_<day>/_tN/_glow) + week_wheel(_glow); day-name banners on each day's first scene",
+  "duration": "11:47",
+  "duration_s": 706.7,
+  "shorts": {
+   "short": {
+    "title": "Who Is Under the Pot? Pip Puppy! #shorts",
+    "hook": "Bong! Who is hiding under the pot? -> floppy ears + woof clue -> Pip (drum on his head); loud/soft drum copy-me",
+    "duration_s": 58.6
+   },
+   "short2": {
+    "title": "Count the Days to Snow Day with Pip Puppy! #shorts",
+    "hook": "Stomp, stomp! How many days until snow day? -> tick Monday..Friday 1-5 on the week chart with an action each -> what comes next? -> Saturday snow-stomp payoff (rainbow)",
+    "duration_s": 68.2
+   },
+   "short3": {
+    "title": "Jump Like Pip on Monday! Days of the Week Song #shorts",
+    "hook": "Clap, clap! Can you jump like Pip on Monday? -> copy-me song: jump, splash, stir, boom, wave, stomp, stretch, round and round",
+    "duration_s": 71.4
+   }
+  },
+  "youtube_title": "Pip Puppy and Lulu's Days of the Week Song 📅 Learn the 7 Days for Kids | Honey Bunny Kidz",
+  "youtube_tags": [
+   "kids songs",
+   "days of the week song",
+   "learn days of the week",
+   "Pip Puppy",
+   "Lulu Lamb",
+   "preschool learning",
+   "toddler songs",
+   "Honey Bunny Kidz"
+  ],
+  "files": [
+   "videos/ep072_full.mp4",
+   "videos/ep072_full.srt",
+   "videos/ep072_short.mp4",
+   "videos/ep072_short.srt",
+   "videos/ep072_short2.mp4",
+   "videos/ep072_short2.srt",
+   "videos/ep072_short3.mp4",
+   "videos/ep072_short3.srt"
+  ],
+  "thumbnail_files": [
+   "thumbnails/ep072_thumb.jpg",
+   "thumbnails/ep072_short_thumb.jpg",
+   "thumbnails/ep072_short2_thumb.jpg",
+   "thumbnails/ep072_short3_thumb.jpg"
+  ],
+  "thumbnail_text": {
+   "full": "Jump On Monday?!",
+   "short": "Who's Under There?",
+   "short2": "Snow Day When?",
+   "short3": "Jump, Splash, Stomp!"
+  },
+  "buffer_post_ids": [],
+  "sonap_fb_post_ids": [
+   "10c9be9e-7cc0-45ff-9457-8682d22958c2",
+   "876184ca-4321-4c4a-8410-8f56d21afbe0"
+  ],
+  "sonap_fb_posts": {
+   "10c9be9e-7cc0-45ff-9457-8682d22958c2": "FB reel short3 2027-01-02 16:30 +05:30",
+   "876184ca-4321-4c4a-8410-8f56d21afbe0": "FB reel short2 2027-01-02 18:30 +05:30"
+  },
+  "fb_note": "LEARN day: no Facebook full-video post; short (guess Reel) not posted on Facebook (kept for compilations)",
+  "youtube_long": "sonap",
+  "sonap_post_id": "9514e344-e1d1-4ed9-88b2-df9a353bbc4d",
+  "sonap_media_id": "f92c08c1-59a8-4f8d-8693-68e6f07b1f9f",
+  "sonap_scheduled_at": "2027-01-03T00:00:00Z"
  }
 ]
