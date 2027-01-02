@@ -271,19 +271,11 @@
    "lines": [
     {
      "who": "mama",
-     "text": "After Saturday comes Sunday. Sunday is pink, with a sleepy moon."
-    },
-    {
-     "who": "mama",
-     "text": "Then Monday, all the way round, and back to Saturday again!"
+     "text": "After Saturday comes Sunday, then Monday, all the way round to Saturday again!"
     },
     {
      "who": "pip_cosy",
      "text": "Then I'll try every day's fun, and count the days back to snow day!"
-    },
-    {
-     "who": "lulu_winter",
-     "text": "Let's go! Count the days with us!"
     }
    ]
   },
@@ -317,14 +309,6 @@
     {
      "who": "mama",
      "text": "Sunday is our cosy story day. A slow and quiet day."
-    },
-    {
-     "who": "pip",
-     "text": "What is the story about?"
-    },
-    {
-     "who": "mama",
-     "text": "A little giraffe who stretches up tall, and a mouse who curls up small."
     }
    ],
    "banner": "Sunday"
@@ -348,7 +332,7 @@
    "lines": [
     {
      "who": "lulu_stretch",
-     "text": "Stretch up tall like the giraffe! Up, up, up!"
+     "text": "Stretch up tall like a giraffe! Up, up, up!"
     },
     {
      "who": "lulu_stretch",
@@ -382,7 +366,7 @@
    "lines": [
     {
      "who": "mama",
-     "text": "Now curl up small like the little mouse."
+     "text": "Now curl up small like a little mouse."
     },
     {
      "who": "lulu",
@@ -906,10 +890,6 @@
     {
      "who": "pip",
      "text": "The red one! It has five points, like Wednesday's star!"
-    },
-    {
-     "who": "lulu_baker",
-     "text": "Press, press, press! Star, heart, circle!"
     }
    ]
   },
@@ -1075,7 +1055,7 @@
     },
     {
      "who": "pip_drum",
-     "text": "Soft! Shh, like a tiny mouse."
+     "text": "Soft! Shh!"
     }
    ]
   },
@@ -1289,12 +1269,8 @@
    ],
    "lines": [
     {
-     "who": "mimi",
-     "text": "Friends make every day happy."
-    },
-    {
      "who": "lulu_winter",
-     "text": "Friday is done! Goodbye, friends! See you soon!"
+     "text": "Friday is done! Goodbye, friends!"
     },
     {
      "who": "lulu_winter",
@@ -1471,36 +1447,6 @@
      "who": "lulu_winter",
      "text": "Five big stomps! Can you stomp like Pip?",
      "pause": 2.0
-    }
-   ],
-   "snow": true
-  },
-  {
-   "bg": "snowy_lane",
-   "cast": [
-    {
-     "id": "pip_boots",
-     "x": 0.35
-    },
-    {
-     "id": "lulu_winter",
-     "x": 0.6
-    },
-    {
-     "id": "dotty_cosy",
-     "x": 0.84,
-     "y": 0.77,
-     "scale": 0.9
-    }
-   ],
-   "lines": [
-    {
-     "who": "lulu_winter",
-     "text": "Let's make a song about our week!"
-    },
-    {
-     "who": "pip_boots",
-     "text": "A Days of the Week Song! Every day has its own action!"
     }
    ],
    "snow": true
