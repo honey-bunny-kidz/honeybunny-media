@@ -1,0 +1,1894 @@
+{
+ "id": "ep071",
+ "title": "Pip Puppy and Lulu's Hello New Year Song",
+ "thumbnail": {
+  "text": "Where's New Year?",
+  "badge": "Sing-Along Rhyme",
+  "bg": "morning_room",
+  "cast": [
+   {
+    "id": "pip_stretch",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_stretch",
+    "scale": 0.9
+   },
+   {
+    "id": "robin",
+    "x": 0.87,
+    "y": 0.58,
+    "scale": 2.2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.4,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62,
+     "hop": 0.05,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Jump, jump, one, two, three! Hello, new day! Hello, new year!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Jump, jump! Can you jump like Pip? One, two, three!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Hello New Year Song",
+   "snow": true
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_morning",
+     "text": "Good morning, Lulu! Is it the new year now?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Yes! It came in the night, while we were sleeping!"
+    },
+    {
+     "who": "pip_morning",
+     "text": "Then where is it? I want to say hello to the new year!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_morning",
+     "text": "Maybe it's hiding. Let's find it!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Where do you think the new year is hiding?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's look everywhere!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "pip_bedhead",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bedhead",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Pip, look at your fur! It's all spiky!"
+    },
+    {
+     "who": "pip_bedhead",
+     "text": "Is the new year hiding in my fur?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "No, silly! That's just sleepy fur!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you pat your fur flat? Pat, pat, pat!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_morning",
+     "text": "It's so dark in here. Is the new year behind the curtains?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's open them with three big pulls. Ready?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many pulls? Hold up three fingers!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "morning_gap1",
+   "cast": [
+    {
+     "id": "pip_stretch",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_stretch",
+     "sfx": "swish",
+     "text": "Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Pull number one! A little bit of light!"
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "How many pulls are left?",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Two more!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_gap2",
+   "cast": [
+    {
+     "id": "pip_stretch",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "sfx": "swish",
+     "text": "Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Pull number two! More light!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "One more pull. Count down with us! Three, two, one!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_stretch",
+     "sfx": "swish",
+     "text": "Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Sunshine! Hello, sunshine!"
+    },
+    {
+     "who": "robin",
+     "sfx": "tweet",
+     "text": "Tweet, tweet!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "robin",
+     "text": "Good morning, Pip! Good morning, Lulu! Happy New Year!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Look at the sky! It's pink and orange!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "And what colour is the sun?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_morning",
+     "text": "Yellow! A big yellow sun!"
+    },
+    {
+     "who": "robin",
+     "text": "It's the very first sunrise of the new year!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "daycal31",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0,
+     "glow": true
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_morning",
+     "text": "Robin, did you see the new year? Where is it?"
+    },
+    {
+     "who": "robin",
+     "text": "Hmm. Look at the calendar. Maybe it's there!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "The calendar still says thirty one. That was yesterday!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Yesterday was the last day of the old year."
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "daycal31",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_morning",
+     "text": "Let's turn the page! Old page off. Ready?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you say it with us? Flip!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "daycal1_glow",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0,
+     "glow": true
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_morning",
+     "sfx": "twinkle",
+     "text": "Flip!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_morning",
+     "text": "A new page! What number is it now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Number one! The first day of the new year!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Can you show me one finger? One!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_morning",
+     "text": "One finger, one sun, one brand new year!"
+    },
+    {
+     "who": "pip_morning",
+     "text": "But I still can't see the new year. Is it a big present?"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "daycal31",
+     "x": 0.6,
+     "y": 0.8,
+     "scale": 1.6
+    },
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Look, here's the old page, and here's the new page."
+    },
+    {
+     "who": "lulu_night",
+     "text": "Which page is old? Thirty one, or one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_morning",
+     "text": "Thirty one is old. One is new!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "daycal1_glow",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Yesterday was thirty one. Today is one."
+    },
+    {
+     "who": "robin",
+     "text": "And tomorrow will be... what number comes after one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_morning",
+     "text": "Two! One, two! Every day a new number!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.62
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Good morning, my sleepy ones! Happy New Year!"
+    },
+    {
+     "who": "pip_morning",
+     "text": "Mama! We're looking for the new year. Where is it?"
+    },
+    {
+     "who": "mama",
+     "text": "Good question! Let's start with a new year hug, and then we'll look together."
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.62
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "How many hugs shall we give? Let's count!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Hug number one, for Mama! Squeeze!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hug number two, for Pip!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "And hug number three is for... who?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_stretch",
+     "text": "For Lulu! Three big hugs!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.62
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Can you give yourself a hug too? Arms around, and squeeze!",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "A gentle hug is soft. A big hug is a big squeeze."
+    },
+    {
+     "who": "mama",
+     "text": "Which hug do you like best?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_morning",
+     "text": "I like big squeeze hugs!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.62
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now stretch up high, like the sun coming up!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Stretch, stretch, up, up, up!"
+    },
+    {
+     "who": "mama",
+     "text": "Can you stretch up high too?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Let's look for the new year outside!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.56
+    },
+    {
+     "id": "pip_bighat",
+     "x": 0.32
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bighat",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_bighat",
+     "text": "Hey! Who turned off the lights? Everything is dark!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Pip! You've got Mama's big purple hat on your head!"
+    },
+    {
+     "who": "pip_bighat",
+     "text": "Is the new year under this hat?"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.56
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "hat_red",
+     "x": 0.44,
+     "y": 0.93,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "sfx": "swish",
+     "text": "Whoosh!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Ha ha! That hat is too big for me!"
+    },
+    {
+     "who": "mama",
+     "text": "What colour is my big hat?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Purple! And Pip's little hat is red."
+    },
+    {
+     "who": "mama",
+     "text": "Big hat for Mama, little hat for Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.66
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Is the new year out here? Hello, new year!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Let's wave hello to all our friends. Wave, wave!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you wave hello? Wave, wave, wave!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.15
+    },
+    {
+     "id": "mama",
+     "x": 0.66
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "Happy New Year, Pip! Happy New Year, Lulu!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Happy New Year, Mimi!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "What colour is Mimi's mailbox?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Red! Like my hat!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.15
+    },
+    {
+     "id": "mama",
+     "x": 0.66
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Quack, quack! Happy New Year, everyone!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Dotty's mailbox is yellow, like the sun."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And my mailbox is... what colour?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Purple!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.15
+    },
+    {
+     "id": "mama",
+     "x": 0.66
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "How many friends came out to say hello? Let's count!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Mimi, Lulu, Dotty, and me. One, two, three, four!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Did anybody see the new year?"
+    },
+    {
+     "who": "mimi",
+     "text": "I didn't see it."
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Me neither! Maybe it's in the snow."
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "mimi",
+     "x": 0.15
+    },
+    {
+     "id": "mama",
+     "x": 0.66
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "What do we say to our friends on the first day of the year?",
+     "pause": 2.0
+    },
+    {
+     "who": "mimi",
+     "text": "Happy New Year!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's all say it together. One, two, three!",
+     "pause": 1.6
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Happy New Year! Let's go and play in the garden!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "mimi",
+     "x": 0.82
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.93,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.42
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Look! Fresh new snow. No footprints at all!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It's all new, just like the new year!"
+    },
+    {
+     "who": "mama",
+     "text": "Why don't we jump hello to the new year?"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "mimi",
+     "x": 0.82
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.93,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.66
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Ready? Big jumps! Count with me!"
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "One!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Two!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Three!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "How many jumps did Pip do?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Three jumps!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "mimi",
+     "x": 0.82
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.93,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.42,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62,
+     "hop": 0.025,
+     "hop_t": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Big jumps, like me! Boing!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And little jumps, like me. Hop, hop!"
+    },
+    {
+     "who": "mama",
+     "text": "Can you do a big jump?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Now a little jump!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mimi",
+     "x": 0.82
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.93,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi",
+     "text": "Pip, look behind you! Look at your footprints!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "My jumps made a shape. What is it?",
+     "pause": 2.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "It's a number one! Just like the calendar!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "prints_one_glow",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mimi",
+     "x": 0.82
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.93,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "sfx": "twinkle",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Your jumps wrote number one in the snow!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The first day! Hello, new year!"
+    },
+    {
+     "who": "mama",
+     "text": "The new year wasn't hiding, Pip. It's right here, in every new morning."
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mimi",
+     "x": 0.82
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.93,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Every new day is a new start. New snow, new songs, and new hugs with friends."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "So I can say hello to the new year every morning?"
+    },
+    {
+     "who": "mama",
+     "text": "Yes! And here's a song to say it."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line one. Pull your arms apart, like curtains. Swish, swish, open the curtains wide!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you pull and sing? Swish, swish, open the curtains wide!",
+     "pause": 2.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "pip_flipper",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line two. Reach your paws up to the sky. Stretch up high, the sun's outside!"
+    },
+    {
+     "who": "pip_flipper",
+     "text": "Stretch and sing! Stretch up high, the sun's outside!",
+     "pause": 2.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line three. Hug yourself tight. Give a hug, a great big squeeze!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hug and sing! Give a hug, a great big squeeze!",
+     "pause": 2.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7,
+     "hop": 0.05,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line four. Jump with Pip! Jump, jump, one, two, three!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you jump and sing? Jump, jump, one, two, three!",
+     "pause": 2.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line five. Wave your paw. Hello, new day! Hello, new year!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Wave and sing! Hello, new day! Hello, new year!",
+     "pause": 2.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "pip_flipper",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And the last line. Wave both paws, high in the air! Wave hello, the new year's here!"
+    },
+    {
+     "who": "pip_flipper",
+     "text": "Can you sing it? Wave hello, the new year's here!",
+     "pause": 2.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "mimi",
+     "x": 0.82
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now all together, from the start!",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "sfx": "twinkle",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Swish, swish, open the curtains wide! Stretch up high, the sun's outside!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Give a hug, a great big squeeze!",
+     "pause": 0.3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "prints_one",
+     "x": 0.5,
+     "y": 0.87,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "mimi",
+     "x": 0.86,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.28,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.72,
+     "hop": 0.05,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Jump, jump, one, two, three!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hello, new day! Hello, new year! Wave hello, the new year's here!",
+     "pause": 0.4
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.62
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.19,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.37,
+     "y": 0.84,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Let's sing it every morning, when we open the curtains!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Stretch up high, the sun's outside!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_stretch",
+     "text": "What new thing will you do this year?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "I'll learn a new song!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "And I'll say hello to a new friend!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.19
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.42,
+     "hop": 0.05,
+     "hop_t": 0.6
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62,
+     "hop": 0.05,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Jump, jump, one, two, three! Hello, new day! Hello, new year!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you jump one more time? One, two, three!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true,
+   "rainbow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.55
+    },
+    {
+     "id": "mama",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip and Lulu sing the Days of the Week Song! Clap, clap! Can you jump like Pip on Monday?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! Happy New Year from Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "tail": 1.0
+  }
+ ]
+}

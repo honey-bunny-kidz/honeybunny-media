@@ -1,0 +1,189 @@
+{
+ "id": "ep045_short3",
+ "title": "Dance Like a Snowman with Pip Puppy!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Wiggle, Then Melt!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_garden",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "snowman_wave"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_garden",
+   "lead": 0.2,
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.7
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Can you dance like a snowman? Stand up and do it with me!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.7
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll the snow! Roll your arms!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Stack it up, and up we go! Stack your fists!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wave your arms and wiggle so! Wave and wiggle!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.25,
+     "scale": 0.7,
+     "glow": true
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_freeze",
+     "text": "Then freeze! Like a snowman in the snow!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_freeze",
+     "text": "Did you freeze? Good job!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.25,
+     "scale": 0.66
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Wiggle fast! Wiggle, wiggle, wiggle!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Now wiggle slow... wiggle... wiggle...",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.7,
+     "move": {
+      "to": 0.3,
+      "to_y": 0.8,
+      "t": 3.0,
+      "delay": 0.8
+     }
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.3,
+     "y": 0.81,
+     "scale": 0.7
+    },
+    {
+     "id": "snowman",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now melt down slowly... low, low, low. Melt with me!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Drip, drop! I'm a snowy puddle! Hee hee!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

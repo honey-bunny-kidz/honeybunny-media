@@ -1,0 +1,938 @@
+{
+ "id": "ep057",
+ "title": "Why Is Robin So Puffy? with Pip Puppy and Lulu",
+ "thumbnail": {
+  "text": "Puffy Bird Secret?",
+  "badge": "Learn Animal Facts",
+  "bg": "frosty_fence",
+  "cast": [
+   {
+    "id": "pip_fluffy",
+    "mouth": 2,
+    "x": 0.56
+   },
+   {
+    "id": "robin_puff",
+    "x": 0.84,
+    "y": 0.4,
+    "scale": 1.6
+   },
+   {
+    "id": "lulu_cosy",
+    "flip": true,
+    "x": 0.86
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Poof! Who got so round? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "It's Robin! He looks like a little red ball!"
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Why Is Robin So Puffy? with Pip Puppy and Lulu"
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Robin, did you eat too many seeds?"
+    },
+    {
+     "who": "robin_puff",
+     "text": "Hee hee! No, Pip. I puffed up on purpose!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "On purpose? Why is Robin so puffy? What do you think?",
+     "pause": 2.0
+    },
+    {
+     "who": "robin_puff",
+     "text": "Watch closely, and you'll find out!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I want to be puffy too! Watch me. Hmmm!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_fluffy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_fluffy",
+     "text": "Poof! Look, I'm puffy!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Hee hee! Pip, you look like a big fluffy dandelion!"
+    },
+    {
+     "who": "robin_puff",
+     "text": "Ha ha! Puffy Pip!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Can you make a silly puffy face like Pip? Puff your cheeks!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Oh. My fur went flat again."
+    },
+    {
+     "who": "robin_puff",
+     "text": "It's okay, Pip. Let me show you my secret. I have two kinds of feathers!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "feather_top",
+     "x": 0.42,
+     "y": 0.8,
+     "scale": 3.0
+    },
+    {
+     "id": "feather_down",
+     "x": 0.62,
+     "y": 0.8,
+     "scale": 3.0
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "On top, I have smooth feathers. Underneath, I have soft, fluffy feathers.",
+     "pause": 0.4,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Which feather is the fluffy one? This one, or that one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The fluffy one is the soft, yellow one! It looks like a tickly tail!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "When it's cold, I fluff up my fluffy feathers. Watch me!",
+     "pause": 0.3
+    },
+    {
+     "who": "robin",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "Poof! The fluffy feathers hold warm air close to me, like a cosy blanket."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Is Robin big or small now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Big and round! Robin is a warm, puffy ball!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "Can you puff up like me? Make your arms big and round, like a circle!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Puff, puff, puff! I'm a round little bird!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.56,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "birdie_puff",
+     "x": 1.15,
+     "y": 0.5,
+     "scale": 1.3,
+     "move": {
+      "to": 0.67,
+      "t": 1.2
+     }
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 1.25,
+     "y": 0.5,
+     "scale": 1.3,
+     "move": {
+      "to": 0.78,
+      "t": 1.4,
+      "delay": 0.4
+     }
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 1.35,
+     "y": 0.5,
+     "scale": 1.3,
+     "move": {
+      "to": 0.89,
+      "t": 1.6,
+      "delay": 0.8
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "birdie_puff",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Look! More puffy birds came to the fence!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "How many puffy birds can you count?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, four! Four puffy birds!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.56,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.67,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 0.78,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 0.89,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "What colour is my little friend at the end?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Yellow! A yellow puffy bird."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And a blue one, a pink one, and Robin with his red tummy!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.42
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.22
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "I'm fluffy too! Look at my thick, woolly wool!"
+    },
+    {
+     "who": "robin_puff",
+     "text": "Lulu's wool holds warm air close, just like my feathers!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And me? My fur is not so thick."
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.47
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Puppy fur grows thicker in winter, Pip. And your hat and scarf help too!"
+    },
+    {
+     "who": "mama",
+     "text": "What do you wear to keep warm on a cold day? Can you show me?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A hat on my head, a scarf round my neck, and mittens on my paws!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Soft, cosy layers, like Robin's feathers!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "birdbath_ice",
+     "x": 0.62,
+     "scale": 2.2
+    },
+    {
+     "id": "robin_puff",
+     "x": 0.75,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.44
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "Oh, my bird bath is frozen. I'm a little bit thirsty."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "knock",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Tap, tap, tap! Is it soft water, or hard ice?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hard ice! The water froze in the cold."
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "birdbath",
+     "x": 0.62,
+     "scale": 2.2
+    },
+    {
+     "id": "robin_puff",
+     "x": 0.66,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.44
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "splash",
+     "dur": 1.0
+    },
+    {
+     "who": "mama",
+     "text": "A grown-up can help. Here is fresh water for the birds."
+    },
+    {
+     "who": "robin_puff",
+     "text": "Sip, sip! Thank you, Mama Bunny!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Birds need a drink in winter too. That was kind!"
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.715,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 0.8049999999999999,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 0.895,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "birdie_puff",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Look! It's snowing, and the birds are snuggling close together!"
+    },
+    {
+     "who": "robin_puff",
+     "text": "When we snuggle, we share our warm air. Friends keep friends warm!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can we snuggle too, Lulu?"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.715,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 0.8049999999999999,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 0.895,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.27
+    }
+   ],
+   "lines": [
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Snuggle! One scarf for two friends. So warm!"
+    },
+    {
+     "who": "robin_puff",
+     "text": "Can you give yourself a big, warm hug? Squeeze!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.56,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.67,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 0.78,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 0.89,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "Birds shake and flap to warm up too. Let's do my warm-up song!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "robin_puff",
+     "text": "Fluff up your feathers, puff, puff, puff!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Shake off the snow, it's cold enough!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Flap, flap, flap, and stamp your feet,",
+     "pause": 0.2
+    },
+    {
+     "who": "robin_puff",
+     "text": "Snuggle with a friend, so warm and sweet!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.62,
+     "y": 0.5,
+     "scale": 1.4,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "So, why is Robin so puffy? Do you remember?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "To keep warm! Fluffy feathers hold warm air, like a blanket!"
+    },
+    {
+     "who": "robin_puff",
+     "text": "You got it! Thank you, friends."
+    }
+   ]
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.56,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "birdie_puff",
+     "x": 0.67,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_pink",
+     "x": 0.78,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "birdie_puff_yellow",
+     "x": 0.89,
+     "y": 0.5,
+     "scale": 1.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.34
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "Sing it once more, and do the moves with us!",
+     "pause": 0.3
+    },
+    {
+     "who": "robin_puff",
+     "text": "Fluff up your feathers, puff, puff, puff!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Shake off the snow, it's cold enough!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Flap, flap, flap, and stamp your feet,",
+     "pause": 0.2
+    },
+    {
+     "who": "robin_puff",
+     "text": "Snuggle with a friend, so warm and sweet!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Lulu get dressed for the snow. Hat, scarf, mittens, boots!",
+     "pause": 0.6
+    },
+    {
+     "who": "robin_puff",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0
+  }
+ ]
+}

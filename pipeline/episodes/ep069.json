@@ -1,0 +1,2309 @@
+{
+ "id": "ep069",
+ "title": "Pip and Lulu's Big Snow Fort",
+ "thumbnail": {
+  "text": "Room for One More?",
+  "badge": "Kids Story",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.6,
+    "y": 0.97,
+    "scale": 1.0
+   },
+   {
+    "id": "snowfort4_front",
+    "x": 0.62,
+    "scale": 1.05
+   },
+   {
+    "id": "penny_waddle",
+    "x": 0.88,
+    "y": 0.97,
+    "scale": 0.8,
+    "mouth": 2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.37,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.69,
+     "scale": 0.8
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.63,
+     "y": 0.7,
+     "scale": 0.85
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Brrr! Look at our big snow fort!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Squeeze in, squeeze in! Who will squeeze into Pip's snow fort?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "clap",
+     "text": "Pat, pat!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Pat, pat! Can you pat the snow like me? Pat, pat, pat!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip and Lulu's Big Snow Fort"
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.78
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "But this morning, there was no fort at all. Just lots and lots of snow!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "I want a big snow fort! Right now! I'll build it all by myself!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "All by yourself, Pip? That's a lot of snow!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "snow_bucket",
+     "x": 0.36,
+     "y": 0.93,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.78
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "A snow fort is a big job. Big jobs are easier with friends."
+    },
+    {
+     "who": "mama",
+     "text": "We can take turns and help each other. And I'll stay right here and watch."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Okay! But first, I need my snow bucket!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_buckethead",
+     "x": 0.22
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.78
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_buckethead",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_buckethead",
+     "text": "Look! A bucket hat! Hmm, where did everybody go?"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Silly Pip! Where are Pip's eyes?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Under the bucket!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "snow_bucket",
+     "x": 0.36,
+     "y": 0.93,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.78
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Pop!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Peek a boo! There you are! Hee hee!"
+    },
+    {
+     "who": "mama",
+     "text": "Buckets are for snow, not for heads! Let's start our fort."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, I draw a line in the snow with my stick. Round and round."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Look at Mama's line! What shape is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A circle! It goes round and round, with no corners!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.15
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Is it a big circle or a little circle?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A big circle! Big enough for lots of friends!"
+    },
+    {
+     "who": "mama",
+     "text": "The circle shows us where the walls go."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_pat",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Now we pat the snow flat on the circle. Ready?"
+    },
+    {
+     "who": "pip_pat",
+     "sfx": "clap",
+     "text": "Pat, pat!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pat",
+     "text": "Pat, pat, pat! Can you pat with me? Pat, pat, pat!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "How many pats was that? Let's count! One, two, three!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    },
+    {
+     "id": "prints_paw",
+     "x": 0.5,
+     "y": 0.86,
+     "scale": 1.1
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I'll walk all the way round the circle! Tiptoe, tiptoe."
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "stomp",
+     "text": "Crunch, crunch!",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Look in the snow. What did Pip leave behind?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Paw prints! One, two, three, four little paw prints!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "snow_bucket",
+     "x": 0.34,
+     "y": 0.93,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now we make snow bricks with the bucket. Scoop, pat, and tip it over!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "There is only one bucket. Who goes first?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "We take turns! You go first, Pip, and then it's my turn."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_pat",
+     "x": 0.2
+    },
+    {
+     "id": "snow_bucket_full",
+     "x": 0.4,
+     "y": 0.93,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pat",
+     "sfx": "dig",
+     "text": "Scoop, scoop!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pat",
+     "text": "Scoop the snow in. Pat it down. Pat, pat, pat!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Is the bucket empty or full now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Full! Full of snow!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "snowblock",
+     "x": 0.42,
+     "y": 0.93,
+     "scale": 1.2
+    },
+    {
+     "id": "snow_bucket",
+     "x": 0.55,
+     "y": 0.93,
+     "scale": 1.2
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Tip it over, and lift it up! One, two, three!"
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A snow brick! What shape is my snow brick?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A square! Four sides, all the same!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "snowblock",
+     "x": 0.32,
+     "y": 0.93,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "snow_bucket_full",
+     "x": 0.62,
+     "y": 0.93,
+     "scale": 1.2
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now it's your turn, Lulu! Here's the bucket."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Thank you, Pip! Scoop, pat, tip!"
+    },
+    {
+     "who": "lulu_winter",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Whose turn is it now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "My turn again! Taking turns is fun!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "sfx": "twinkle",
+     "text": "Ta da!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Our first row of bricks! Let's count them. Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four, five, six, seven, eight! Eight bricks!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wow! We did it together!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "snowblock",
+     "x": 0.3,
+     "y": 0.93,
+     "scale": 1.3
+    },
+    {
+     "id": "snowball",
+     "x": 0.72,
+     "y": 0.93,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's lift them. Is a snow brick heavy or light?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Heavy! Snow bricks are so heavy!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And this little snowball is light. Light as a feather!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_snowhead",
+     "x": 0.2
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_snowhead",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_snowhead",
+     "text": "Whoa! Something fell on my head! What is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Snow from the tree! You have a snowball hat, Pip!"
+    },
+    {
+     "who": "pip_snowhead",
+     "text": "A snowball hat! Hee hee! Can you shake it off like me? Shake, shake, shake!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort2",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now we put new bricks on top. Up, up, up!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The wall is getting taller! Is it tall or short now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Taller! Two rows of bricks!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort3",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Three rows! Now our wall is as tall as Pip's tummy!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "But how do we get in? There's no door!",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Cutting a door is a grown-up job. I'll do it slowly and carefully."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort3",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "dig",
+     "text": "Scritch, scratch!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A door! Look at the top of the door. Is it pointy or round?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Round! A round door, just right for friends!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And I made little windows, so you can peek out."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "How many windows can you see?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two! Two round windows!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And no roof! So it's sunny inside, and nothing can fall on us."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Our fort has squares and circles! Can you find a square?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The bricks are squares! And the windows are circles!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort3",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Quack, quack! Hello, friends! I made flags for your snow fort!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hooray! Dotty Duckling is here!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Can you guess? What colour is my first flag?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort3",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "pflag_red",
+     "x": 0.45,
+     "y": 0.62,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Red! A red flag, like Pip's hat!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Where does the red flag go? Up high on the wall!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort3",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "pflag_yellow",
+     "x": 0.45,
+     "y": 0.62,
+     "scale": 1.3
+    },
+    {
+     "id": "pflag_blue",
+     "x": 0.56,
+     "y": 0.62,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "And two more! What colours are these flags?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Yellow, like Lulu's hat! And blue, like the sky!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "sfx": "twinkle",
+     "text": "Ta da!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Red, yellow, blue! How many flags are on our fort?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Three flags! It's the best fort ever!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Let's make the flags wave! Flap your arms like a flag. Flap, flap, flap!",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "sfx": "wind",
+     "text": "Whoosh!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Time to go in! I'm first! Squeeze in!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "How many friends are in the fort?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One! One friend!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.42,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.56,
+     "y": 0.69,
+     "scale": 0.8
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "My turn! Squeeze in!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Now how many friends are in the fort?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Two! Pip and Lulu!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.37,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.69,
+     "scale": 0.8
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.63,
+     "y": 0.7,
+     "scale": 0.85
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Wait for me! Waddle, waddle, squeeze in!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Let's count! One, two, three! Three friends!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "It's a bit squishy in here! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.37,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.69,
+     "scale": 0.8
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.63,
+     "y": 0.7,
+     "scale": 0.85
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "prints_duck",
+     "x": 0.85,
+     "y": 0.86,
+     "scale": 1.1
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Look! Funny footprints in the snow. Pointy little toes!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Who made these footprints? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.37,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.69,
+     "scale": 0.8
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.63,
+     "y": 0.7,
+     "scale": 0.85
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.84,
+     "tilt": 6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Waddle, waddle! Hello, friends! It's me, Penny Penguin!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Penny is back! Hooray!"
+    },
+    {
+     "who": "penny_waddle",
+     "text": "What a big snow fort! Is there room for one more?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.37,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.69,
+     "scale": 0.8
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.63,
+     "y": 0.7,
+     "scale": 0.85
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "penny",
+     "x": 0.84
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Oh no. It's already squishy. I don't think we have room."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hmm. What can we do, so Penny can come in too?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "I know! Penguins huddle! We squeeze close together, like a big hug!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45,
+     "y": 0.69,
+     "scale": 0.78
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.555,
+     "y": 0.7,
+     "scale": 0.82
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Huddle, huddle! Everybody scoot close. Scoot, scoot!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It worked! There's room for everyone!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Let's count the friends in the fort! Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four! Four friends!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45,
+     "y": 0.69,
+     "scale": 0.78
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.555,
+     "y": 0.7,
+     "scale": 0.82
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "snowfort_glow_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "sfx": "twinkle",
+     "text": "Sparkle!",
+     "dur": 1.1,
+     "pause": 0.2
+    },
+    {
+     "who": "penny",
+     "text": "And a huddle is warm! Can you give yourself a big warm hug?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "So cosy! Our fort is warm and full of friends!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45,
+     "y": 0.69,
+     "scale": 0.78
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.555,
+     "y": 0.7,
+     "scale": 0.82
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "snowfort_glow_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I wanted to build it all by myself. But building with friends is better!"
+    },
+    {
+     "who": "mama",
+     "text": "You took turns, you helped, and you made room for Penny."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "A fort is more fun when everyone fits!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort_glow",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Penny, will you come and play in our fort again?"
+    },
+    {
+     "who": "penny",
+     "text": "Yes, please! Thank you for sharing your fort!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "How do friends feel when we share?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Happy! Happy and warm!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Let's sing our Snow Fort Song! I'll sing a line, then you sing it too!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And do the actions with us!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "snow_bucket",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_pat",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pat",
+     "text": "Pat the snow with your paws!"
+    },
+    {
+     "who": "pip_pat",
+     "text": "Pat, pat, pat the snow!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn! Sing it with us!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "snow_bucket_full",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Scoop, scoop with your hands!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fill the bucket, here we go!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn! Sing it with us!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "snow_bucket",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Turn your hands over!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Tip it over, one, two, three!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn! Sing it with us!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Reach up high!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Build it high for you and me!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn! Sing it with us!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Hide your eyes, then peek!"
+    },
+    {
+     "who": "penny",
+     "text": "Round door, peek a boo!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn! Sing it with us!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.14
+    },
+    {
+     "id": "penny",
+     "x": 0.3
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Give a big hug!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Squeeze in, squeeze in, room for you!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn! Sing it with us!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45,
+     "y": 0.69,
+     "scale": 0.78
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.555,
+     "y": 0.7,
+     "scale": 0.82
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now let's sing it all together!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Pat, pat, pat the snow! Fill the bucket, here we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Tip it over, one, two, three! Build it high for you and me!",
+     "pause": 0.3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.45,
+     "y": 0.69,
+     "scale": 0.78
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.555,
+     "y": 0.7,
+     "scale": 0.82
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "y": 0.7,
+     "scale": 0.78
+    },
+    {
+     "id": "snowfort_glow_front",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Round door, peek a boo! Squeeze in, squeeze in, room for you!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "clap",
+     "text": "Clap, clap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hooray! We did it!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort_glow",
+     "x": 0.5,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_pat",
+     "x": 0.14
+    },
+    {
+     "id": "penny_flap",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.76
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pat",
+     "text": "One more time! Pat, pat, pat the snow! Squeeze in, squeeze in, room for you!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you pat the snow like Pip? Pat, pat, pat!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.55
+    },
+    {
+     "id": "mama",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip wants to stay up late on the last night of the year. Yawn! Who wants to stay up late?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "tail": 1.0
+  }
+ ]
+}

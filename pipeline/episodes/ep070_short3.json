@@ -1,0 +1,291 @@
+{
+ "id": "ep070_short3",
+ "title": "Stretch Like Lulu! Goodbye Year Song",
+ "thumbnail": {
+  "text": "Stretch Up Tall!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "thanks_nook",
+  "cast": [
+   {
+    "id": "lulu_stretch",
+    "mouth": 2,
+    "x": 0.32,
+    "scale": 0.85
+   },
+   {
+    "id": "pip_stretch",
+    "x": 0.72,
+    "scale": 0.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.27,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "sfx": "boing",
+     "text": "Stretch, stretch!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Can you stretch like Lulu? Up, up, up, like a tall tree!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Let's do the Goodbye Year Song moves!"
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Wave your paw! Goodbye, old year, wave, wave, wave!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Wave with us! Wave, wave, wave!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "leaf_orange",
+     "x": 0.42,
+     "y": 0.47,
+     "scale": 1.1
+    },
+    {
+     "id": "snowflake",
+     "x": 0.58,
+     "y": 0.47,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Wiggle your fingers like falling leaves! Leaves and snow and songs we made!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Wiggle, wiggle, wiggle!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_yawn",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Hug yourself! Thank you, friends, a great big hug!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_yawn",
+     "text": "Yaaawn! Can you do a big sleepy yawn?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.27,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Stretch up tall, then curl up snug!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Up tall! Now curl up small, like a snowball!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room1",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights1",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": false,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Close the book and close your eyes. New year comes with the sunrise!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Goodnight, old year!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "ep069_short",
+ "title": "Who's Under the Snow Bucket? Pip Puppy!",
+ "thumbnail": {
+  "text": "Who's Under There?",
+  "badge": "Kids Story",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_buckethead",
+    "mouth": 2,
+    "x": 0.45
+   },
+   {
+    "id": "lulu_winter",
+    "x": 0.8,
+    "scale": 0.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_buckethead",
+     "x": 0.3,
+     "y": 0.74,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.75,
+     "y": 0.74,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Brrr! Who is hiding under the snow bucket? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_buckethead",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_buckethead",
+     "x": 0.3,
+     "y": 0.74,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.75,
+     "y": 0.74,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Here's a clue. Look! Long, floppy brown ears!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And a waggy tail! Who has floppy ears and a waggy tail?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "y": 0.74,
+     "scale": 0.7,
+     "glow": true
+    },
+    {
+     "id": "snow_bucket",
+     "x": 0.5,
+     "y": 0.8,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.75,
+     "y": 0.74,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Pop!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Peek a boo! It's me, Pip Puppy!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Silly Pip! Buckets are for snow, not for heads!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_pat",
+     "x": 0.3,
+     "y": 0.74,
+     "scale": 0.7
+    },
+    {
+     "id": "snow_bucket_full",
+     "x": 0.72,
+     "y": 0.62,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pat",
+     "text": "Let's make a snow brick! Scoop, pat, pat, pat!"
+    },
+    {
+     "who": "pip_pat",
+     "text": "Can you pat the snow with me? Pat, pat!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "y": 0.74,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.75,
+     "y": 0.74,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "My turn with the bucket! We take turns."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Taking turns, we build a big snow fort together!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true,
+   "tail": 0.8
+  }
+ ]
+}

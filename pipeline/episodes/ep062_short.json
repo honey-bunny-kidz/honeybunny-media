@@ -1,0 +1,271 @@
+{
+ "id": "ep062_short",
+ "title": "Who's Peeking Behind Pip Puppy's Birdie Tree?",
+ "thumbnail": {
+  "text": "Who's Peeking?",
+  "badge": "Kids Story",
+  "bg": "birdie_garden",
+  "cast": [
+   {
+    "id": "robin",
+    "mouth": 2,
+    "x": 0.72,
+    "y": 0.68,
+    "scale": 1.5
+   },
+   {
+    "id": "pip_cosy",
+    "x": 0.3,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.8,
+     "y": 0.62,
+     "scale": 0.9
+    },
+    {
+     "id": "bpine_a0",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "sfx": "tweet",
+     "text": "Tweet, tweet!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Who's peeking behind the tree? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "snow": true
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a0",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "robin",
+     "x": 0.771,
+     "y": 0.566,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "It's me, Robin Redbreast!"
+    },
+    {
+     "who": "robin",
+     "text": "Brrr. Snow covers all the seeds. My tummy is rumbly."
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a0",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Let's make a birdie tree! Full of bird snacks!"
+    },
+    {
+     "who": "honey_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_a3",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.2,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Red apple rings!"
+    },
+    {
+     "who": "honey_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_s3",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Golden seed stars!"
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "twinkle",
+     "text": "Ting!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.62,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Red and blue berry garlands, and a big top star!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Now we wait, very still and very quiet. Shh!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Who will come to the birdie tree? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "birdie_garden",
+   "cast": [
+    {
+     "id": "bpine_top",
+     "x": 0.62,
+     "scale": 1.0
+    },
+    {
+     "id": "robin",
+     "x": 0.771,
+     "y": 0.566,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "birdie",
+     "x": 0.469,
+     "y": 0.566,
+     "scale": 0.9
+    },
+    {
+     "id": "birdie_pink",
+     "x": 0.537,
+     "y": 0.451,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "scale": 0.68
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "sfx": "flap",
+     "text": "Flap, flap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "robin",
+     "text": "Robin and my bird friends! Tweet! Thank you, birdie tree!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Being quiet and kind helps the birds!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

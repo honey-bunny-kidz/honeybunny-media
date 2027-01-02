@@ -1,0 +1,213 @@
+{
+ "id": "ep066_short",
+ "title": "Who's Hiding Behind the Snow? Penny Penguin!",
+ "thumbnail": {
+  "text": "Who's Hiding?",
+  "badge": "Kids Story",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "penny",
+    "x": 0.72,
+    "y": 1.02
+   },
+   {
+    "id": "snowdrift",
+    "x": 0.72,
+    "y": 1.0,
+    "scale": 0.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "prints_duck",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.25
+    },
+    {
+     "id": "penny",
+     "x": 0.62,
+     "y": 0.8,
+     "scale": 0.72
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.62,
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "sfx": "crunch",
+     "text": "Waddle, waddle!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Waddle, waddle! Who's hiding behind the snow? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "prints_duck",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.25
+    },
+    {
+     "id": "penny",
+     "x": 0.62,
+     "y": 0.8,
+     "scale": 0.72
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.62,
+     "y": 0.79,
+     "scale": 0.7
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Clue one! Pointy footprints with three long toes."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Clue two! A little pink bow. Peek, peek!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Who is it? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "penny_waddle",
+     "x": 0.66,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "penny_waddle",
+     "text": "It's me, Penny Penguin! Hello, Pip!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hello, Penny! Your feet made the pointy prints!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.27,
+     "scale": 0.66,
+     "tilt": 7
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.72,
+     "scale": 0.72,
+     "tilt": -7
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Penguins have short legs. We take tiny steps and sway side to side."
+    },
+    {
+     "who": "penny_waddle",
+     "text": "Can you waddle like me? Arms out, sway, sway!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_waddle",
+     "text": "Waddle, waddle! I'm a puppy penguin!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "penny",
+     "x": 0.72,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Thank you for waddling with me!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

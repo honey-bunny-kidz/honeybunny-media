@@ -1,0 +1,291 @@
+{
+ "id": "ep061_short",
+ "title": "Boing! Who Jumped in the Toy Box?",
+ "thumbnail": {
+  "text": "Who's In There?",
+  "badge": "Kids Story",
+  "bg": "toy_room",
+  "cast": [
+   {
+    "id": "pip",
+    "mouth": 2
+   },
+   {
+    "id": "toybox_toys",
+    "scale": 1.3
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.45,
+     "y": 0.765,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "pip",
+     "x": 0.75,
+     "y": 0.765,
+     "scale": 0.55
+    },
+    {
+     "id": "toybox",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Boing! Who jumped in the toy box? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.45,
+     "y": 0.765,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "pip",
+     "x": 0.75,
+     "y": 0.7,
+     "scale": 0.55,
+     "glow": true
+    },
+    {
+     "id": "toybox",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "It's me, Pip Puppy! Boing, boing!"
+    },
+    {
+     "who": "lulu",
+     "text": "Hee hee! Pip, you are not a toy!"
+    },
+    {
+     "who": "lulu",
+     "text": "Look! Toys everywhere. Dinner is soon. Let's tidy up!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess6",
+     "x": 0.45,
+     "y": 0.765,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip",
+     "x": 0.72,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "I know a super fast way!"
+    },
+    {
+     "who": "pip",
+     "sfx": "swish",
+     "text": "Swish, swish, swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "rug_lumpy",
+     "x": 0.5,
+     "y": 0.8,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip",
+     "x": 0.76,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Ta-da! All gone!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "Wobble, wobble! Whoa!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pip! The toys are under the rug! Hee hee!"
+    },
+    {
+     "who": "lulu",
+     "text": "Silly Pip! Where do toys sleep?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "toy_room",
+   "cast": [
+    {
+     "id": "toymess3",
+     "x": 0.45,
+     "y": 0.765,
+     "scale": 1.1
+    },
+    {
+     "id": "toybox_lid",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "toybox_toys",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip",
+     "x": 0.5,
+     "scale": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "In the toy box! Pick it up, put it in!"
+    },
+    {
+     "who": "pip",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "One at a time. Tidy, tidy, done!"
+    }
+   ]
+  },
+  {
+   "bg": "toy_room_tidy",
+   "cast": [
+    {
+     "id": "toybox_shut",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 0.85
+    },
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.7
+    },
+    {
+     "id": "pip",
+     "x": 0.5,
+     "scale": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Goodnight, toys!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

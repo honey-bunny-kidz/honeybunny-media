@@ -1,0 +1,927 @@
+{
+ "id": "ep040",
+ "title": "Pip Puppy's Winter Window Lights",
+ "thumbnail": {
+  "text": "Light Up the Night!",
+  "badge": "Kids Story",
+  "bg": "lantern_lane",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.5
+   },
+   {
+    "id": "wlight_blue_nohang",
+    "scale": 3.4,
+    "x": 0.74,
+    "y": 0.6
+   },
+   {
+    "id": "lulu_cosy",
+    "flip": true,
+    "x": 0.9,
+    "scale": 1.05
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "light_window",
+   "lead": 0.2,
+   "banner": "Pip Puppy's Winter Window Lights",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.32
+    },
+    {
+     "id": "honey",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look, Honey! The sky is getting dark. Is it day, or night?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "It's still afternoon! But in winter, the dark comes early."
+    },
+    {
+     "who": "pip",
+     "text": "Our window looks so dark and sleepy."
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.3
+    },
+    {
+     "id": "honey",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.76,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Then let's wake it up! We can make window lights."
+    },
+    {
+     "who": "pip",
+     "text": "Window lights? What are those?"
+    },
+    {
+     "who": "mama",
+     "text": "Paper stars, with a tiny light inside. They glow like real stars!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3
+    },
+    {
+     "id": "mama",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "honey",
+     "x": 0.89,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, fold the paper. Fold, fold, fold!"
+    },
+    {
+     "who": "honey",
+     "text": "Then pinch the points. Can you pinch your fingers, like this? Pinch, pinch!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip",
+     "text": "I want to go fast! Fold, fold, and a big, big dab of glue!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Boing!",
+     "pause": 0.4,
+     "sfx": "pop",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_starhead",
+     "x": 0.17,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "honey",
+     "x": 0.89,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Pip! Where did your red star go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "It's on your head! Hee hee!"
+    },
+    {
+     "who": "pip_starhead",
+     "text": "I'm a star puppy! Twinkle, twinkle!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "How many points does a star have? Count with me!",
+     "pause": 0.6
+    },
+    {
+     "who": "honey",
+     "text": "One, two, three, four, five!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Five points! Can you show me five fingers?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_yellow",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_yellow",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_blue",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "We made lots of stars! How many? Let's count!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four, five! Five paper stars!"
+    },
+    {
+     "who": "honey",
+     "text": "Two red, two yellow, and one blue."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_yellow",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_yellow",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "paperstar_blue",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "mama",
+     "x": 0.76,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now a tiny battery light goes inside. Not a candle, so it is safe."
+    },
+    {
+     "who": "mama",
+     "text": "Ready, Pip? Click!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "wlight_red_nohang",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "wlight_yellow_nohang",
+     "x": 0.435,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "wlight_red_nohang",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "wlight_yellow_nohang",
+     "x": 0.565,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "wlight_blue_nohang",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Ooh! They glow!"
+    },
+    {
+     "who": "honey",
+     "text": "Which star is blue? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "That one, at the end!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.296,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.432,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.568,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.3
+    },
+    {
+     "id": "honey",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.76,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's hang them in the window. Red, then yellow, then red."
+    },
+    {
+     "who": "honey",
+     "text": "Red, yellow, red. What colour comes next? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Yellow! Red, yellow, red, yellow!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.296,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.432,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.568,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.704,
+     "y": 0.348,
+     "scale": 2.0,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.3
+    },
+    {
+     "id": "honey",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.76,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "mama",
+     "text": "That's a pattern. The colours take turns."
+    },
+    {
+     "who": "pip",
+     "text": "Say it with me! Red, yellow, red, yellow!",
+     "pause": 1.6
+    },
+    {
+     "who": "honey",
+     "text": "How many lights in our window? Count them!",
+     "pause": 0.6
+    },
+    {
+     "who": "honey",
+     "text": "One, two, three, four! Four window lights!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.296,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.432,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.568,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.704,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.3
+    },
+    {
+     "id": "wlight_blue_nohang",
+     "x": 0.42,
+     "y": 0.64,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Our window isn't sleepy any more. It's twinkly!"
+    },
+    {
+     "who": "pip",
+     "text": "Oh! But one blue star is left, and there are no more hooks."
+    },
+    {
+     "who": "honey",
+     "text": "Where can the blue star go? What do you think?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.296,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.432,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.568,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.704,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.3
+    },
+    {
+     "id": "wlight_blue_nohang",
+     "x": 0.42,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look! Lulu's window, next door. It's dark and sleepy."
+    },
+    {
+     "who": "honey",
+     "text": "Lulu has no window lights."
+    },
+    {
+     "who": "pip",
+     "text": "I know! Let's share our last star with Lulu!"
+    },
+    {
+     "who": "mama",
+     "text": "What a kind idea, Pip. Coats on! We'll walk over together."
+    }
+   ]
+  },
+  {
+   "bg": "lantern_lane",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.44
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.6
+    },
+    {
+     "id": "wlight_blue_nohang",
+     "x": 0.52,
+     "y": 0.64,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Crunch, crunch!",
+     "pause": 0.3,
+     "sfx": "crunch",
+     "dur": 1.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Look back at our house! Can you see our star lights?",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Red, yellow, red, yellow! They glow all the way out here!"
+    },
+    {
+     "who": "mama",
+     "text": "Ding dong!",
+     "pause": 0.4,
+     "sfx": "bell",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "lantern_lane",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.41
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.53
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.67,
+     "flip": true
+    },
+    {
+     "id": "wlight_blue_nohang",
+     "x": 0.47,
+     "y": 0.62,
+     "scale": 1.3,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Pip! Honey! Hello!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "We made you a star light, for your window!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "For me? A blue star! Thank you, Pip!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Can you say thank you, like Lulu? Thank you!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "lantern_lane",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.41
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.53
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.66,
+     "flip": true
+    },
+    {
+     "id": "wlight_blue_nohang",
+     "x": 0.838,
+     "y": 0.777,
+     "scale": 1.4,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Look! My window glows too!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Two glowing windows! Our windows are saying hello."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Can you wave hello to the windows? Hello, windows!",
+     "pause": 1.6
+    },
+    {
+     "who": "mama",
+     "text": "A little light and a kind friend make winter cosy."
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.296,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.432,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.568,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.704,
+     "y": 0.348,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.34
+    },
+    {
+     "id": "honey",
+     "x": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Sharing my star made me feel warm inside."
+    },
+    {
+     "who": "honey",
+     "text": "Let's sing the Window Lights Song! Do the actions with us!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Fold the paper, pinch the points! Pinch, pinch, pinch!",
+     "pause": 0.4
+    },
+    {
+     "who": "honey",
+     "text": "Click the light and watch it glow! Open your hands wide!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Red and yellow, in a row! Clap, clap, clap!",
+     "pause": 0.4
+    },
+    {
+     "who": "honey",
+     "text": "Share a star with a friend you know! Give a great big hug!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Window lights, glow, glow, glow!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "lantern_lane",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.53
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.66,
+     "flip": true
+    },
+    {
+     "id": "wlight_blue_nohang",
+     "x": 0.838,
+     "y": 0.777,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "One more time! Pinch and glow!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fold the paper, pinch the points! Click the light and watch it glow!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Window lights, glow, glow, glow!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Lulu Lamb shakes her jingle bells! Fast or slow?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

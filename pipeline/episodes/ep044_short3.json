@@ -1,0 +1,219 @@
+{
+ "id": "ep044_short3",
+ "title": "Poof! Sing the Cookie Song with Lulu Lamb!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Poof! Flour Face!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "lulu_floury",
+    "mouth": 2,
+    "x": 0.3,
+    "scale": 0.85
+   },
+   {
+    "id": "flour_poof",
+    "x": 0.7,
+    "y": 0.72,
+    "scale": 1.6
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "flour_bag",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Who will be the snowy lamb? Watch!",
+     "pause": 1.2
+    },
+    {
+     "who": "lulu_baker",
+     "text": "A little flour. Pat, pat, pat..."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_floury",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "flour_poof",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Poof!",
+     "pause": 0.4,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "pip",
+     "text": "Who is this snowy lamb? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_floury",
+     "text": "It's me, Lulu! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "dough",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Let's sing the cookie song! Roll your arms!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Roll, roll, roll the dough,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Press the cutter, down we go! Press your hands down!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "tray10",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.4,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Show ten fingers! One, two, three, four, five,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Six, seven, eight, nine, ten!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_baker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "pip",
+     "x": 0.83,
+     "scale": 0.64,
+     "flip": true
+    },
+    {
+     "id": "cookie_plate",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Wiggle your fingers! Sprinkle, sprinkle, colours bright,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Share a cookie, take a bite! Yum!",
+     "pause": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

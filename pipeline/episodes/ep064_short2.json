@@ -1,0 +1,371 @@
+{
+ "id": "ep064_short2",
+ "title": "Pop 5 Bubbles and Wash the Sparkles Away!",
+ "thumbnail": {
+  "text": "Pop 5 Bubbles!",
+  "badge": "Learn Counting",
+  "bg": "bathroom",
+  "cast": [
+   {
+    "id": "pip_sparkle",
+    "mouth": 2,
+    "x": 0.6,
+    "scale": 1.0
+   },
+   {
+    "id": "lulu",
+    "x": 0.2,
+    "scale": 0.72
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.68,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "lead": 0.1,
+   "lines": [
+    {
+     "who": "pip_sparkle",
+     "text": "Twinkle! My paws are sparkly! Can you help me wash the sparkles away?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Let's play the bubble game! Pop one bubble each time we count down!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.22,
+     "y": 0.4,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.38,
+     "y": 0.31,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.54,
+     "y": 0.4,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.7,
+     "y": 0.31,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.86,
+     "y": 0.4,
+     "scale": 1.5
+    }
+   ],
+   "bubbles": true,
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "Scrub, scrub, scrub! How many bubbles?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Five bubbles! Ready? Pop!"
+    },
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.22,
+     "y": 0.4,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.38,
+     "y": 0.31,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.54,
+     "y": 0.4,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.7,
+     "y": 0.31,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "Four! Scrub the backs! Pop!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.22,
+     "y": 0.4,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.38,
+     "y": 0.31,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.54,
+     "y": 0.4,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Three! Scrub between your fingers! Pop!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.22,
+     "y": 0.4,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.38,
+     "y": 0.31,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "How many bubbles now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Two! Wiggle your thumbs! Pop!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.22,
+     "y": 0.4,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One bubble left! Can you pop it with your finger?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Zero bubbles! Now rinse, rinse, rinse!"
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pip, look at your paws! Are the sparkles still there?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip",
+     "x": 0.74,
+     "y": 0.695,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "rainbow": true,
+   "lines": [
+    {
+     "who": "pip",
+     "text": "No! The sparkles are all gone! Clean paws!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "id": "ep052",
+ "title": "Pip Puppy's Jingle Bell Band",
+ "thumbnail": {
+  "text": "Bang! Let's Make Music!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "band_room",
+  "cast": [
+   {
+    "id": "pip_drum",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_jingle"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "band_room",
+   "lead": 0.2,
+   "banner": "Pip Puppy's Jingle Bell Band",
+   "cast": [
+    {
+     "id": "lulu_jingle",
+     "x": 0.24
+    },
+    {
+     "id": "pip",
+     "x": 0.6,
+     "y": 1.05,
+     "scale": 0.9
+    },
+    {
+     "id": "box_plain",
+     "x": 0.6,
+     "y": 1.04,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_jingle",
+     "text": "Shake the bells, jingle, jingle! Tap the drum, bang, bang, bang!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Bang! Bang! Bang!",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Who is playing the pot drum in the box? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.24
+    },
+    {
+     "id": "pip",
+     "x": 0.6,
+     "y": 0.95,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "box_plain",
+     "x": 0.6,
+     "y": 1.04,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip",
+     "text": "It's me, Pip! I want to make a band for the snow party tonight!"
+    },
+    {
+     "who": "pip",
+     "text": "But a band needs lots of music. I only have one pot drum!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pothat",
+     "x": 0.62,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pothat",
+     "text": "Maybe I can be a drum hat! Look at me!"
+    },
+    {
+     "who": "pip_pothat",
+     "text": "Bong! Bong!",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Hee hee! Pip, does a drum go on your head? Yes or no?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pothat",
+     "text": "No! A drum goes on the floor! Silly me!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.2
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.5
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "What a happy noise! A band can use things from home."
+    },
+    {
+     "who": "mama",
+     "text": "A pot can be a drum, and a wooden spoon is the drumstick. Gentle taps, with a grown-up's OK."
+    },
+    {
+     "who": "pip_drum",
+     "text": "Yay! I'm the drummer!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.2
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.5,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "text": "Bang, bang, bang!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.6
+    },
+    {
+     "who": "mama",
+     "text": "That is loud! Now tap softly, like snow falling.",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_drum",
+     "text": "tap... tap... tap...",
+     "pause": 0.2,
+     "sfx": "drum_soft",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Was that loud or soft? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_drum",
+     "text": "Soft! Soft like snow."
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.2
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.5
+    },
+    {
+     "id": "mama",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "text": "Now you play too! Tap your knees softly. Tap, tap, tap.",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Now loud! Pat your knees. Pat, pat, pat!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_jingle",
+     "x": 0.3,
+     "glow": true
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_jingle",
+     "text": "Can I join your band, Pip? I have my jingle bells!",
+     "pause": 0.1
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Jingle, jingle!",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.4
+    },
+    {
+     "who": "pip_drum",
+     "text": "Yes! Welcome to the band, Lulu! Now we are two friends!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.3
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "Listen. I can jingle slow...",
+     "pause": 0.1
+    },
+    {
+     "who": "lulu_bells",
+     "text": "jingle... jingle...",
+     "pause": 0.2,
+     "sfx": "bell_slow",
+     "dur": 2.5
+    },
+    {
+     "who": "lulu_bells",
+     "text": "And I can jingle fast!",
+     "pause": 0.1
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Jingle-jingle-jingle!",
+     "pause": 0.2,
+     "sfx": "bell_fast",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_drum",
+     "text": "Was that one fast or slow? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Fast! Super fast!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.22
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.48
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.78,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_shaker",
+     "text": "Chk-chk! Chk-chk!",
+     "pause": 0.2,
+     "sfx": "shake",
+     "dur": 1.5
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "Quack! I heard music! I made a shaker with beans in a jar."
+    },
+    {
+     "who": "lulu_bells",
+     "text": "What colour is Dotty's shaker lid? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "Green! A green shaker! Shake, shake, shake!",
+     "pause": 0.1
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "shake",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.33
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.56
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Can I play too? But I don't have a music toy."
+    },
+    {
+     "who": "pip_drum",
+     "text": "You have two paws, Honey! You can clap!"
+    },
+    {
+     "who": "honey",
+     "text": "Clap, clap!",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "honey",
+     "text": "Clap, clap! I'm in the band!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.12,
+     "glow": true
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.33,
+     "glow": true
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.56,
+     "glow": true
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.8,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "How many friends are in our band now? Let's count!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_bells",
+     "text": "One, two, three, four!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_drum",
+     "text": "How many friends? Can you show me with your fingers?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Four friends! A real band!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.33
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.56
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.8,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Tap, tap, tap!",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "Listen! Somebody is at the window. Who is it? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "robin",
+     "text": "Cheep! It's me, Robin! I heard your band from the garden."
+    },
+    {
+     "who": "robin",
+     "text": "Your band has drums and bells and claps. But who is singing?"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.33
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.56
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.8,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "Oh! A band needs a singer! Who can sing for us?",
+     "pause": 0.4
+    },
+    {
+     "who": "robin",
+     "text": "Me! Birds love to sing. La, la, tweet!",
+     "pause": 0.1
+    },
+    {
+     "who": "robin",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_drum",
+     "text": "Robin is our singer! Now our band is ready for the snow party!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.08
+    },
+    {
+     "id": "honey",
+     "x": 0.24
+    },
+    {
+     "id": "lulu_jingle",
+     "x": 0.42
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "rainbow": true,
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is our snow party audience! Play your song, little band!",
+     "pause": 0.3
+    },
+    {
+     "who": "robin",
+     "text": "Shake the bells, jingle, jingle!",
+     "pause": 0.1
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_drum",
+     "text": "Tap the drum, bang, bang, bang!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "honey",
+     "text": "Clap your paws, clap, clap, clap!",
+     "pause": 0.1
+    },
+    {
+     "who": "honey",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "We're the Jingle Bell Band!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.08
+    },
+    {
+     "id": "honey",
+     "x": 0.24
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.42
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "Soft, soft, like falling snow.",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum_soft",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "Loud, loud, here we go!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drum",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "Slow, slow, then fast, fast, fast!",
+     "pause": 0.1
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "shake",
+     "dur": 1.2
+    },
+    {
+     "who": "robin",
+     "text": "Jingle Bell Band, la, la, la!",
+     "pause": 0.4
+    },
+    {
+     "who": "mama",
+     "text": "Hooray!",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.08
+    },
+    {
+     "id": "honey",
+     "x": 0.24
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.42
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.62,
+     "glow": true
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drum",
+     "text": "You don't need a big drum to make music. Just friends, and things from home!"
+    },
+    {
+     "who": "lulu_bells",
+     "text": "What will you use for your band? A pot? A spoon? Your paws?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.08
+    },
+    {
+     "id": "honey",
+     "x": 0.24
+    },
+    {
+     "id": "lulu_jingle",
+     "x": 0.42
+    },
+    {
+     "id": "pip_drumfast",
+     "x": 0.62
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.85,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.6,
+     "y": 0.525,
+     "scale": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drumfast",
+     "text": "One more time, with your hands! Shake, tap, clap!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Shake the bells, jingle, jingle! Tap the drum, bang, bang, bang!",
+     "pause": 0.1
+    },
+    {
+     "who": "pip_drumfast",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "drum",
+     "dur": 1.1
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "Clap your paws, clap, clap, clap! We're the Jingle Bell Band!",
+     "pause": 0.2
+    },
+    {
+     "who": "honey",
+     "text": "",
+     "pause": 0.8,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip and Lulu shake a sleepy snow globe. Where do the snowflakes go?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_drumfast",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

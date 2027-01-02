@@ -1,0 +1,240 @@
+{
+ "id": "ep065_short",
+ "title": "Who's Wearing a Banana Hat?",
+ "thumbnail": {
+  "text": "Who's That?!",
+  "badge": "Kids Story",
+  "bg": "snack_nook",
+  "cast": [
+   {
+    "id": "pip_bananahat",
+    "mouth": 2
+   },
+   {
+    "id": "lulu"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_munch",
+     "sfx": "crunch",
+     "text": "Crunch, crunch!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_munch",
+     "text": "Can you munch like Pip Puppy? Munch, munch!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Fruit! I want it all, right now! Grab, grab!"
+    },
+    {
+     "who": "lulu",
+     "text": "Pip, slow down!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_bananahat",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bananahat",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Uh-oh! Who is wearing a banana hat? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_bananahat",
+     "x": 0.17,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bananahat",
+     "text": "It's me, Pip Puppy! Oops. I grabbed too fast."
+    },
+    {
+     "who": "lulu",
+     "text": "Snack time has manners! Can you say the magic word?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Please!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_piece",
+     "x": 0.5,
+     "y": 0.54,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "May I have an apple, please?"
+    },
+    {
+     "who": "lulu",
+     "text": "Here you go, Pip!"
+    },
+    {
+     "who": "pip",
+     "text": "Thank you, Lulu!"
+    },
+    {
+     "who": "pip",
+     "sfx": "crunch",
+     "text": "Crunch, crunch, yum!",
+     "dur": 1.2,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "fruit_bowl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wash, sit, please, thank you, yum!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

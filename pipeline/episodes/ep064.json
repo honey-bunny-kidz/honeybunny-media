@@ -1,0 +1,2079 @@
+{
+ "id": "ep064",
+ "title": "Pip Puppy and Lulu's Wash Your Paws Song",
+ "thumbnail": {
+  "text": "Sparkly Paws?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "bathroom",
+  "cast": [
+   {
+    "id": "pip_sparkle",
+    "mouth": 2,
+    "x": 0.55
+   },
+   {
+    "id": "lulu_foam",
+    "x": 0.84,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "bigbubble",
+     "x": 0.45,
+     "y": 0.42,
+     "scale": 1.3
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.58,
+     "y": 0.3,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wet your paws, soap your paws, scrub a dub dub! Rinse and dry, clean paws, yum!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Splash! Whose paws are so bubbly? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Wash Your Paws Song",
+   "bubbles": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "It's me, Pip Puppy! Look! Bubbly paws!"
+    },
+    {
+     "who": "pip_soapy",
+     "text": "All done! Let's go and eat!"
+    },
+    {
+     "who": "lulu",
+     "text": "Done? But Pip, your paws are still full of bubbles!"
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Pip! Lulu! The big family lunch is almost ready."
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Yummy! I want to eat right now! I'm super fast!"
+    },
+    {
+     "who": "lulu",
+     "text": "But washing paws is not a race, Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_drip",
+     "x": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_drip",
+     "text": "I know! I'll shake the bubbles off. Shake, shake, shake!"
+    },
+    {
+     "who": "pip_drip",
+     "sfx": "splash",
+     "text": "Splishy splashy!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu_foam",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_foam",
+     "text": "Pip! Now I have a big bubble beard!"
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Hee hee! You look like a fluffy cloud!"
+    },
+    {
+     "who": "lulu_foam",
+     "text": "Do I look silly? Yes, or no?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_foam",
+     "text": "Yes! Hee hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Pip, why do we wash our paws?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_soapy",
+     "text": "To make lots of bubbles!"
+    },
+    {
+     "who": "mama",
+     "text": "Hee hee. We wash away tiny dirt that we can't see. I'll show you with a game!"
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.28
+    },
+    {
+     "id": "sparkle_jar",
+     "x": 0.2,
+     "y": 0.62,
+     "scale": 1.3
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "These pretend sparkles are like tiny dirt. Hold out your paws, Pip."
+    },
+    {
+     "who": "mama",
+     "sfx": "twinkle",
+     "text": "Twinkle, twinkle!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.28
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.45,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sparkle",
+     "text": "Ooh! Sparkly paws!"
+    },
+    {
+     "who": "mama",
+     "text": "How many paws are sparkly? Let's count!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_sparkle",
+     "text": "One, two! Two sparkly paws!"
+    },
+    {
+     "who": "mama",
+     "text": "Now play like you always do. Let's see where the sparkles go!"
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.28
+    },
+    {
+     "id": "ball",
+     "x": 0.64,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "sparkles",
+     "x": 0.64,
+     "y": 0.86,
+     "scale": 1.0
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.47
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sparkle",
+     "text": "I'll play with my red ball! Bounce!"
+    },
+    {
+     "who": "pip_sparkle",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Look! Now the ball is sparkly too!"
+    },
+    {
+     "who": "lulu",
+     "text": "What is sparkly now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "The ball!"
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.28
+    },
+    {
+     "id": "ball",
+     "x": 0.64,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "sparkles",
+     "x": 0.64,
+     "y": 0.86,
+     "scale": 1.0
+    },
+    {
+     "id": "teddy",
+     "x": 0.8,
+     "y": 0.92,
+     "scale": 2.0
+    },
+    {
+     "id": "sparkles",
+     "x": 0.8,
+     "y": 0.86,
+     "scale": 1.0
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.47
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sparkle",
+     "text": "Teddy needs a big hug! Squeeze!"
+    },
+    {
+     "who": "lulu",
+     "text": "Uh oh. Teddy is sparkly now!"
+    },
+    {
+     "who": "lulu",
+     "text": "How many sparkly toys? Let's count!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "One, two! Two sparkly toys!"
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.33
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sparkle",
+     "text": "High five, Lulu!"
+    },
+    {
+     "who": "pip_sparkle",
+     "sfx": "clap",
+     "text": "Clap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Can you give me a high five too?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_sparkle",
+     "x": 0.33,
+     "glow": true
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_sparkle",
+     "text": "Oh! Now my hoof is sparkly too!"
+    },
+    {
+     "who": "pip_sparkle",
+     "text": "Hee hee! The sparkles jump everywhere!"
+    }
+   ]
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_sparkle",
+     "x": 0.28
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.45
+    },
+    {
+     "id": "ball",
+     "x": 0.64,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "sparkles",
+     "x": 0.64,
+     "y": 0.86
+    },
+    {
+     "id": "teddy",
+     "x": 0.78,
+     "y": 0.92,
+     "scale": 2.0
+    },
+    {
+     "id": "sparkles",
+     "x": 0.78,
+     "y": 0.86
+    },
+    {
+     "id": "block",
+     "x": 0.91,
+     "y": 0.92,
+     "scale": 1.3
+    },
+    {
+     "id": "sparkles",
+     "x": 0.91,
+     "y": 0.86
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sparkle",
+     "text": "And my blue block! Tap, tap!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's count everything that is sparkly. The ball, Teddy, Lulu's hoof, the block. How many?",
+     "pause": 2.4
+    },
+    {
+     "who": "mama",
+     "text": "Four sparkly things! And Pip's paws too!"
+    }
+   ],
+   "rainbow": false
+  },
+  {
+   "bg": "playroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_sparkle",
+     "x": 0.28
+    },
+    {
+     "id": "pip_sparkle",
+     "x": 0.45
+    },
+    {
+     "id": "ball",
+     "x": 0.64,
+     "y": 0.9,
+     "scale": 1.6
+    },
+    {
+     "id": "sparkles",
+     "x": 0.64,
+     "y": 0.86
+    },
+    {
+     "id": "teddy",
+     "x": 0.78,
+     "y": 0.92,
+     "scale": 2.0
+    },
+    {
+     "id": "sparkles",
+     "x": 0.78,
+     "y": 0.86
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Our paws touch lots of things. Tiny dirt goes everywhere, just like the sparkles."
+    },
+    {
+     "who": "mama",
+     "text": "So we wash it away with soap and water."
+    },
+    {
+     "who": "pip_sparkle",
+     "text": "Then I want super clean paws! Let's go, Lulu!"
+    },
+    {
+     "who": "mama",
+     "text": "And I will wipe the toys clean. Thank you, sparkles!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu",
+     "x": 0.18,
+     "scale": 0.88
+    },
+    {
+     "id": "pip",
+     "x": 0.29,
+     "scale": 0.88
+    },
+    {
+     "id": "wcard_wet",
+     "x": 0.42,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_soap",
+     "x": 0.53,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_scrub",
+     "x": 0.64,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_rinse",
+     "x": 0.75,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_dry",
+     "x": 0.86,
+     "y": 0.62,
+     "scale": 2.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Washing paws has five little steps. Look at these picture cards."
+    },
+    {
+     "who": "mama",
+     "text": "How many cards? Let's count them!",
+     "pause": 2.4
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four, five! Five cards!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu",
+     "x": 0.18,
+     "scale": 0.88
+    },
+    {
+     "id": "pip",
+     "x": 0.29,
+     "scale": 0.88
+    },
+    {
+     "id": "wcard_wet",
+     "x": 0.42,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_soap",
+     "x": 0.53,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_scrub",
+     "x": 0.64,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_rinse",
+     "x": 0.75,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_dry",
+     "x": 0.86,
+     "y": 0.62,
+     "scale": 2.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Wet. Soap. Scrub. Rinse. Dry."
+    },
+    {
+     "who": "lulu",
+     "text": "Can you say them with me? Wet, soap, scrub, rinse, dry!",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.07,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu",
+     "x": 0.18,
+     "scale": 0.88
+    },
+    {
+     "id": "pip",
+     "x": 0.29,
+     "scale": 0.88
+    },
+    {
+     "id": "wcard_wet_glow",
+     "x": 0.42,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_soap",
+     "x": 0.53,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_scrub",
+     "x": 0.64,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_rinse",
+     "x": 0.75,
+     "y": 0.62,
+     "scale": 2.1
+    },
+    {
+     "id": "wcard_dry",
+     "x": 0.86,
+     "y": 0.62,
+     "scale": 2.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "What comes first? Wet, or dry?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Wet! We wet our paws first!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "I'll turn on the tap for you. The water is just warm. Not too hot!"
+    },
+    {
+     "who": "mama",
+     "text": "And we stand still on the step stool. No jumping."
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Step one! Wet, wet, wet my paws!"
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash, splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Can you wiggle your fingers in the water?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Wiggle, wiggle! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "soap_bar",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 2.0,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Step two! Soap! Hello, little soap!"
+    },
+    {
+     "who": "lulu",
+     "text": "What colour is the soap?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Pink! A happy pink soap."
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "soap_bar",
+     "x": 0.8,
+     "y": 0.42,
+     "scale": 1.6,
+     "move": {
+      "to": 0.42,
+      "to_y": 0.47,
+      "t": 1.2,
+      "delay": 1.2
+     }
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Whoops! The soap is so slippery!"
+    },
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Hey! The soap jumped on my head!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "soap_bar",
+     "x": 0.42,
+     "y": 0.47,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Hee hee! Silly soap! It wants a bath in your wool!"
+    },
+    {
+     "who": "lulu",
+     "text": "Where is the soap? On my head, or on my toes?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "On my head! Here you go, Pip. Hold it gently."
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "Rub, rub, rub! Lots of bubbles!"
+    },
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "Pop, pop!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Step three! Scrub! We scrub while we count to ten."
+    },
+    {
+     "who": "lulu",
+     "text": "Can you rub your hands together like Pip?",
+     "pause": 2.0
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "text": "Count with me! One, two, three, four, five!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Six, seven, eight, nine, ten!",
+     "pause": 0.6
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Scrub the fronts. Scrub the backs. Scrub between your fingers."
+    },
+    {
+     "who": "mama",
+     "text": "Don't forget your thumbs! Where are your thumbs?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_soapy",
+     "text": "Here they are! Wiggle, wiggle, thumbs!"
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.25,
+     "y": 0.3,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.37,
+     "y": 0.22,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.63,
+     "y": 0.22,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.38,
+     "y": 0.4,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Look at the big bubbles floating up! How many bubbles?",
+     "pause": 2.4
+    },
+    {
+     "who": "lulu",
+     "text": "Five! Let's pop them, one by one!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.25,
+     "y": 0.3,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.37,
+     "y": 0.22,
+     "scale": 1.5
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "Pop! Pop!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_soapy",
+     "text": "How many bubbles now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Three bubbles left!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "bigbubble",
+     "x": 0.25,
+     "y": 0.3,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "sfx": "pop",
+     "text": "Pop! Pop!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Just one bubble left! Can you pop it with your finger? Ready?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "Pop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_soapy",
+     "text": "No bubbles! Zero!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Step four! Rinse, rinse, rinse! Bye bye, bubbles!"
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Are the sparkles gone?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Yes! All gone! Clean paws!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.42
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now turn off the tap, to save water."
+    },
+    {
+     "who": "mama",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Step five! Dry! I know a fast way. Shake, shake, shake..."
+    },
+    {
+     "who": "lulu",
+     "text": "No, Pip! No shaking! Use the towel, please!"
+    },
+    {
+     "who": "pip",
+     "text": "Hee hee! Okay, Lulu."
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip",
+     "x": 0.78
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Pip's towel is blue. My towel is pink."
+    },
+    {
+     "who": "lulu",
+     "text": "Which towel is Pip's? The blue one, or the pink one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The blue one! That's my towel!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip_towel",
+     "x": 0.78,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_towel",
+     "text": "Pat, pat, pat! Dry paws, dry tummy, dry nose!"
+    },
+    {
+     "who": "pip_towel",
+     "text": "Can you pat your hands dry like me?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Lovely, soft, clean paws!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "pip_towel",
+     "x": 0.45
+    },
+    {
+     "id": "lulu_sparkle",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_sparkle",
+     "text": "My turn! My hoof is still sparkly."
+    },
+    {
+     "who": "lulu_sparkle",
+     "text": "Wet, soap, scrub, rinse, dry!"
+    },
+    {
+     "who": "lulu_sparkle",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "My hoof is all clean now! No more sparkles!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's play a game! When do we wash our paws? Say yes, or no!"
+    },
+    {
+     "who": "pip",
+     "text": "Yes or no! I'm ready!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "sandwich",
+     "x": 0.68,
+     "y": 0.6,
+     "scale": 2.0,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Before we eat. Do we wash our paws?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Yes! Before we eat, we wash!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    },
+    {
+     "id": "snowball",
+     "x": 0.68,
+     "y": 0.62,
+     "scale": 2.0,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "After we play outside in the snow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! After playing, we wash!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_elbow",
+     "x": 0.6,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_elbow",
+     "sfx": "splash",
+     "text": "Achoo!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "After a big sneeze into your elbow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_elbow",
+     "text": "Yes! After a sneeze, we wash!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip",
+     "x": 0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "After we use the potty?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! Always after the potty!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "soup_bowl",
+     "x": 0.44,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "sandwich",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.73
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Lunch time! Warm carrot soup and jam sandwiches!"
+    },
+    {
+     "who": "pip",
+     "text": "Yay! Wait, Mama! Stop!"
+    },
+    {
+     "who": "mama",
+     "text": "Oh! What is it, Pip?"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "soup_bowl",
+     "x": 0.44,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "sandwich",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.73
+    },
+    {
+     "id": "mama",
+     "x": 0.88,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Did YOU wash your paws, Mama?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Oh my! I was so busy cooking, I forgot!"
+    },
+    {
+     "who": "lulu",
+     "text": "Don't worry, Mama. We can teach you our song!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Here is our Wash Your Paws Song. I sing a line, then you sing it. Ready?",
+     "pause": 1.6
+    },
+    {
+     "who": "pip",
+     "text": "Mama, you sing too!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wiggle your fingers! Wet, wet, wet your paws! Splash, splash, splash!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    },
+    {
+     "who": "lulu",
+     "text": "Rub your hands together! Soap, soap, soap your paws! Rub, rub, rub!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ],
+   "bubbles": false
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Show me ten fingers! Scrub a dub, scrub a dub, count to ten!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    },
+    {
+     "who": "lulu",
+     "text": "Wave bye bye! Rinse, rinse, rinse them off! Bye bye, bubbles!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Pat your hands! Dry, dry, dry your paws! Pat, pat, pat!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    },
+    {
+     "who": "lulu",
+     "text": "Clap, clap! Clean paws, happy paws, time to eat!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ],
+   "bubbles": false
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wet, wet, wet your paws! Splash, splash, splash!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Soap, soap, soap your paws! Rub, rub, rub!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip_soapy",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Scrub a dub, scrub a dub, count to ten!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_soapy",
+     "text": "One, two, three, four, five, six, seven, eight, nine, ten!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_soapy",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "lulu",
+     "x": 0.6
+    },
+    {
+     "id": "pip_towel",
+     "x": 0.82
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Rinse, rinse, rinse them off! Bye bye, bubbles!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_towel",
+     "text": "Dry, dry, dry your paws! Pat, pat, pat!",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "soup_bowl",
+     "x": 0.44,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "sandwich",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.73
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Clean paws, happy paws, time to eat!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "Clean paws, everyone! Now, let's eat our big family lunch."
+    },
+    {
+     "who": "pip",
+     "text": "Mmm! Yummy soup! Thank you, Mama!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "soup_bowl",
+     "x": 0.44,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "sandwich",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.12
+    },
+    {
+     "id": "lulu",
+     "x": 0.73
+    },
+    {
+     "id": "mama",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One more time, with your hands! Wet your paws, soap your paws, scrub a dub dub!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Rinse and dry, clean paws, yum!",
+     "pause": 1.0
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Lulu learn snack time manners! Crunch, crunch! Can you munch like Pip Puppy?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0
+  }
+ ]
+}

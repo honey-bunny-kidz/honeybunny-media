@@ -1,0 +1,7040 @@
+{
+ "id": "compilation",
+ "title": "Honey Bunny Kidz Story Time: Pip Puppy & Lulu Lamb's Winter Day, Morning to Bedtime (45 min)",
+ "episodes": [
+  "ep048",
+  "ep045",
+  "ep051",
+  "ep037",
+  "ep030",
+  "ep038",
+  "ep047",
+  "ep046"
+ ],
+ "thumbnail": {
+  "text": "Rainbow Winter Fun!",
+  "badge": "Kids Stories",
+  "bg": "knit_nook",
+  "cast": [
+   {
+    "id": "pip_tangle",
+    "mouth": 2,
+    "x": 0.5,
+    "scale": 1.05
+   },
+   {
+    "id": "lulu_long",
+    "mouth": 2,
+    "flip": true,
+    "x": 0.83,
+    "scale": 1.25
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "morning_dark",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.19,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.37,
+     "y": 0.93,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "morning_lump",
+     "x": 0.37,
+     "y": 0.83,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Hello morning, hello sun! Stretch up high, the day's begun!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Shh! Who is still asleep under the blanket? Can you guess?",
+     "pause": 2.0
+    }
+   ],
+   "banner": "Lulu Lamb and Pip's Hello Winter Morning Song"
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.19,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.37,
+     "y": 0.88,
+     "scale": 0.9,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Yawn! It's me, Pip! But it's so dark, and my bed is so cosy. Five more minutes!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Good morning, Pip! Let's sing! It makes waking up fun!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.19,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_bedhead",
+     "x": 0.37,
+     "y": 0.88,
+     "scale": 0.9,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bedhead",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_night",
+     "text": "Pip! What is on your head? Look!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_bedhead",
+     "text": "My fur is sticking up! It's a silly bedhead! Hee hee!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Pat, pat, pat. There!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.64
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Hop, hop, out of bed! Now, what do we do first? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Open the curtains!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Open the curtains, swish, swish, swish!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "rainbow": false,
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.64,
+     "glow": true
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Wow! The sun is up! Hello, sun!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Look outside, Pip. Everything is white. What is it? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Snow! Soft, white snow! Hello, winter morning!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_stretch",
+     "x": 0.64
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Stretch up high, like a tall, tall tree. Can you stretch with us? Reach!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Three big stretches! One...",
+     "pause": 0.8
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Two...",
+     "pause": 0.8
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Three! Big stretch!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.64
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Now wiggle your toes. Wiggle, wiggle, wiggle!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Brrr! The floor is chilly on my toes."
+    },
+    {
+     "who": "lulu_night",
+     "text": "Then it's time for warm socks!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "sock_red",
+     "x": 0.18,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "sock_blue",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 1.1
+    },
+    {
+     "id": "sock_yellow",
+     "x": 0.42,
+     "y": 0.62,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "I want the socks with the stars. Which sock has stars? Point!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "The blue sock! Blue with yellow stars."
+    },
+    {
+     "who": "lulu_night",
+     "text": "And what colour is this sock with hearts? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Red! Red with hearts!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.62
+    },
+    {
+     "id": "pip_sockear",
+     "x": 0.84,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sockear",
+     "text": "Look! I put a sock on! Am I ready?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hee hee! Pip, does a sock go on your ear? Yes or no?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_sockear",
+     "text": "No! Socks go on my feet! Silly me!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.62
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Warm socks on, one, two! Count with Pip!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_onesock",
+     "text": "One sock...",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.62
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.84,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "Two socks! Toasty toes!",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "Breakfast is ready, little ones!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_socks",
+     "x": 0.17
+    },
+    {
+     "id": "porridge0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.78,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.92,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Warm porridge! Blow, blow, so it's not too hot."
+    },
+    {
+     "who": "mama",
+     "text": "Now let's add blueberries. Plop, plop!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_socks",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_socks",
+     "x": 0.17
+    },
+    {
+     "id": "porridge5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.78,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.92,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "How many blueberries? Let's count them together!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_night",
+     "text": "One, two, three, four, five!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_socks",
+     "text": "Five blueberries! And what colour are blueberries? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_socks",
+     "text": "Blue! Yummy breakfast, yum, yum, yum!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.24
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.52
+    },
+    {
+     "id": "tb_lulu_paste",
+     "x": 0.59,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9,
+     "flip": true
+    },
+    {
+     "id": "tb_pip",
+     "x": 0.73,
+     "y": 0.67,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now brush your teeth! A tiny bit of toothpaste, with a grown-up's help."
+    },
+    {
+     "who": "pip_socks",
+     "text": "Brush, brush, little circles round. Top teeth and bottom teeth!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_socks",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "brush",
+     "dur": 1.4
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you brush your teeth with us? Brush, brush!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.24
+    },
+    {
+     "id": "lulu_foam",
+     "x": 0.52,
+     "glow": true
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "Lulu! You have a bubble beard! Hee hee!"
+    },
+    {
+     "who": "lulu_foam",
+     "text": "Ho, ho! Now spit, and rinse. All clean!"
+    },
+    {
+     "who": "pip_socks",
+     "text": "Show me your big, bright smile! Can you smile?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.62
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "Tap, tap, tap! Who is at the window? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "robin",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.1
+    },
+    {
+     "who": "robin",
+     "text": "Cheep! Good morning! It's me, Robin!"
+    },
+    {
+     "who": "robin",
+     "text": "Birds sing every morning. It's how we say hello to the day!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.05
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.47
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.64
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_pj",
+     "text": "Good morning! I heard singing! Everybody sing!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hello morning, hello sun! Stretch up high, the day's begun!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_socks",
+     "text": "Wiggle your toes and rub your eyes. Hello, winter morning skies!",
+     "pause": 0.4
+    },
+    {
+     "who": "honey_pj",
+     "text": "Open the curtains, swish, swish, swish!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_socks",
+     "text": "Warm socks on, one, two!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.05
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.47
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.64
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Yummy breakfast, yum, yum, yum!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_pj",
+     "text": "Brush, brush, little circles round!",
+     "pause": 0.3
+    },
+    {
+     "who": "robin",
+     "text": "Cheep, cheep! Hello, sun!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Stretch up high with us! Ready? Reach!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.05
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.47
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.64
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "One more time! Hello morning, hello sun! Stretch up high, the day's begun!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Wiggle your toes and rub your eyes. Hello, winter morning skies!",
+     "pause": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy helps his toys go to sleep. Boing! Who jumped in the toy box?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_socks",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "lead": 0.4,
+   "tail": 0.5,
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.35
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "What can we build with snow, with a carrot nose? Can you guess?",
+     "pause": 2.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A snowman! Are you ready for the next story? Say, yes!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Yay! It's Pip Puppy's Snowman Dance Song. Let's dance!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "lead": 0.2,
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.4
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll the snow! Stack it up, and up we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your arms and wiggle so!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Then freeze! Like a snowman in the snow!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you freeze like a snowman? Ready... freeze!",
+     "pause": 2.0
+    }
+   ],
+   "banner": "Pip Puppy's Snowman Dance Song"
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.4
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Pip, your tail is wiggling!"
+    },
+    {
+     "who": "pip_freeze",
+     "text": "Oh! Freezing is hard! My tail wants to dance!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Snowmen are very good at standing still."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Let's build a snowman and learn from him!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "snowball",
+     "x": 0.42,
+     "y": 0.86,
+     "scale": 1.4,
+     "move": {
+      "to": 0.58,
+      "t": 3.0
+     }
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "crunch",
+     "dur": 1.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll! My snowball is getting bigger!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Careful, Pip! Look at that snowy branch!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_snowhead",
+     "x": 0.42,
+     "glow": true
+    },
+    {
+     "id": "snowball",
+     "x": 0.6,
+     "y": 0.86,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "What is on Pip's head? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_snowhead",
+     "text": "Plop! It's a snowball hat! Hee hee!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Silly Pip! Let's use the snow for our snowman."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman1",
+     "x": 0.5,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "First, a big ball. It goes on the bottom."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Now a middle ball. Roll it, lift it, stack it!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman2",
+     "x": 0.5,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "And a little ball for his head!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman3",
+     "x": 0.5,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Which ball is the biggest? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The bottom ball! Big, middle, and small."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "How many snowballs? Count with us!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three! Three snowballs!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.31
+    },
+    {
+     "id": "snowman4",
+     "x": 0.52,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.79,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here are some pebbles and a carrot for his face."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Two pebble eyes, and an orange carrot nose!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "How many buttons on his tummy? Let's count!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "One, two, three buttons!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.13
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.31
+    },
+    {
+     "id": "snowman",
+     "x": 0.52,
+     "scale": 1.1,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.79,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Twig arms, a cosy hat, and a stripy scarf!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What colour is his hat? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Green!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "And what colour is his scarf?",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Blue! Hello, Mister Snowman!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.5,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now let's learn the snowman dance!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Roll your arms, round and round. Can you roll your arms?",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Stack your fists, up, up, up!",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your twig arms, high in the sky!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.52,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Wiggle fast! Wiggle, wiggle, wiggle!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Now wiggle slow... wiggle... wiggle...",
+     "pause": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fast or slow? Which one do you like?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "I like both!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_flakenose",
+     "x": 0.3,
+     "glow": true
+    },
+    {
+     "id": "snowman",
+     "x": 0.52,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Ready? Freeze!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_flakenose",
+     "text": "Oh! A snowflake landed on my nose!"
+    },
+    {
+     "who": "pip_flakenose",
+     "text": "Hee hee! It tickles! I wiggled again!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "That's okay, Pip. Let's ask Mama."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.22
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.44
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.66
+    },
+    {
+     "id": "snowman",
+     "x": 0.86,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is a snowman secret. Take a big slow breath in...",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "And blow it out, like a little cloud.",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Now stand tall and still, like a snowman. Can you do it too?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "I feel calm and still now!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.24
+    },
+    {
+     "id": "snowman",
+     "x": 0.5,
+     "scale": 1.1
+    },
+    {
+     "id": "robin",
+     "x": 0.92,
+     "y": 0.4,
+     "move": {
+      "to": 0.585,
+      "to_y": 0.595,
+      "t": 2.0
+     }
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.77,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Look! Who is flying to our snowman? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "robin",
+     "text": "Tweet tweet! Hello, it's me, Robin!",
+     "pause": 0.2,
+     "sfx": "tweet",
+     "dur": 1.0
+    },
+    {
+     "who": "robin",
+     "text": "What a nice branch for my feet!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "That's not a branch, Robin! It's a twig arm!"
+    },
+    {
+     "who": "robin",
+     "text": "Oh! Hee hee! Can I play too?"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.3
+    },
+    {
+     "id": "robin",
+     "x": 0.3,
+     "y": 0.475,
+     "glow": true
+    },
+    {
+     "id": "snowman",
+     "x": 0.56,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Everybody... freeze!",
+     "pause": 1.4
+    },
+    {
+     "who": "narrator",
+     "text": "Pip is so still. Robin hops onto his hat!"
+    },
+    {
+     "who": "robin",
+     "text": "Tweet! Is this a new snowman?"
+    },
+    {
+     "who": "pip_freeze",
+     "text": "It's me, Pip! I froze like a real snowman!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Hooray, Pip! You did it!",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.45
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.63,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.82,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.7,
+     "y": 0.555,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Can I dance too? Let's all sing the snowman song!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Roll, roll, roll the snow! Stack it up, and up we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your arms and wiggle so!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Then freeze! Like a snowman in the snow!",
+     "pause": 1.6
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Wiggle fast, then wiggle slow. Wave hello to friends you know!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.45,
+     "move": {
+      "to": 0.45,
+      "to_y": 0.97,
+      "t": 3.5,
+      "delay": 1.0
+     }
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.45,
+     "y": 0.97,
+     "scale": 0.95
+    },
+    {
+     "id": "snowman",
+     "x": 0.66,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Then melt down slowly... low, low, low. Can you melt like Pip?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Drip, drop! I'm a little snowy puddle! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.45
+    },
+    {
+     "id": "snowman_wave",
+     "x": 0.63,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.82,
+     "flip": true
+    },
+    {
+     "id": "robin",
+     "x": 0.7,
+     "y": 0.555,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One more time! Roll, roll, roll the snow! Stack it up, and up we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Wave your arms and wiggle so! Then freeze!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, Mister Snowman, for teaching us to be still!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Lulu stay up on a long winter night. Why is it dark so early?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "lead": 0.4,
+   "tail": 0.5,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.18
+    },
+    {
+     "id": "yarn_basket",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Look at all the soft yarn! Can you say a colour you see?",
+     "pause": 2.2
+    },
+    {
+     "who": "pip",
+     "text": "Red! Blue! Yellow! Are you ready for the next story? Say, yes!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yay! It's Pip Puppy and Lulu's Rainbow Scarf. Let's watch!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip_tangle",
+     "x": 0.72
+    },
+    {
+     "id": "yarn_basket",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_tangle",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu",
+     "text": "Tangle, tangle! Oh my! Who is stuck in the yarn? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_tangle",
+     "text": "It's me, Pip! I'm all tangled up! Hee hee!"
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Rainbow Scarf"
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip_tangle",
+     "x": 0.72
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_basket",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_tangle",
+     "text": "I wanted to help Mama knit. Now I can't move!"
+    },
+    {
+     "who": "mama",
+     "text": "Silly Pip! Stand still. Twirl, twirl, twirl."
+    },
+    {
+     "who": "lulu",
+     "text": "Can you twirl your finger like Mama? Twirl, twirl!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_red",
+     "x": 0.45,
+     "y": 0.74,
+     "scale": 1.5
+    },
+    {
+     "id": "yarn_blue",
+     "x": 0.55,
+     "y": 0.74,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Free! Thank you, Mama!"
+    },
+    {
+     "who": "mama",
+     "text": "When you're stuck, ask for help. That's what friends do."
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip_short",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Brrr! I want to play in the snow, but my neck feels chilly."
+    },
+    {
+     "who": "pip_short",
+     "text": "And look! My old scarf is too short now. It won't go round!"
+    },
+    {
+     "who": "mama",
+     "text": "You grew, Pip! I know! Let's knit a new scarf. A rainbow scarf!"
+    },
+    {
+     "who": "lulu",
+     "text": "A rainbow scarf! Yay!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_red",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_orange",
+     "x": 0.422,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_yellow",
+     "x": 0.474,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_green",
+     "x": 0.526,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_blue",
+     "x": 0.578,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_purple",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, we need yarn. Look at all the colours!"
+    },
+    {
+     "who": "lulu",
+     "text": "Red, orange, yellow, green, blue and purple. Say them with me!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip",
+     "text": "Which ball is green? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "yarn_red",
+     "x": 0.37,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_orange",
+     "x": 0.422,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_yellow",
+     "x": 0.474,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_green",
+     "x": 0.526,
+     "y": 0.74,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "yarn_blue",
+     "x": 0.578,
+     "y": 0.74,
+     "scale": 1.2
+    },
+    {
+     "id": "yarn_purple",
+     "x": 0.63,
+     "y": 0.74,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "This one! Green, like the pine trees!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now I knit. Click, clack, click, clack!",
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "knit",
+     "dur": 1.6
+    },
+    {
+     "who": "pip",
+     "text": "The first stripe is red!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_q3",
+     "x": 0.53,
+     "y": 0.74,
+     "scale": 3.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knit",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu",
+     "text": "Red, orange, yellow...",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "What colour comes next? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k4",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Green! It's a rainbow pattern!"
+    },
+    {
+     "who": "mama",
+     "text": "Then blue, and purple.",
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "knit",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k6",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's count the stripes. Count with us!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, four, five, six!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip",
+     "text": "Six stripes! Show me six fingers!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k9",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Look! Red, orange, yellow again!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "What comes after yellow? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Green! You know the pattern!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_k12",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.3,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knit",
+     "dur": 1.2
+    },
+    {
+     "who": "mama",
+     "text": "Blue, purple, and done! Finished!"
+    },
+    {
+     "who": "lulu",
+     "text": "Wow! Twelve stripes! A long, long rainbow scarf!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_short",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.8
+    },
+    {
+     "id": "scarf_rainbow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is Pip's old scarf, and here is the new rainbow scarf."
+    },
+    {
+     "who": "pip",
+     "text": "Which scarf is long? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "The rainbow scarf is long! Pip's old scarf is short."
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.16
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    },
+    {
+     "id": "scarf_short",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.8
+    },
+    {
+     "id": "scarf_rainbow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Stretch your arms out long, like this. Long!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu",
+     "text": "Now make them short. Short!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_long",
+     "x": 0.2
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_long",
+     "text": "Let me try it on! Ta-da!"
+    },
+    {
+     "who": "pip",
+     "text": "Lulu! It's so long! It goes all the way to the floor!"
+    },
+    {
+     "who": "lulu_long",
+     "text": "Then I will wrap it round and round. Let's sing!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_long",
+     "x": 0.2
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_long",
+     "text": "Wrap, wrap, wrap the scarf, round and round we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_long",
+     "text": "Red and yellow, green and blue, warm from head to toe!",
+     "pause": 0.4
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu_wrap",
+     "x": 0.2
+    },
+    {
+     "id": "pip",
+     "x": 0.74
+    },
+    {
+     "id": "mama",
+     "x": 0.91
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Hee hee! Where did Lulu's nose go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_wrap",
+     "text": "It's in my scarf! Too much wrapping!"
+    },
+    {
+     "who": "pip",
+     "text": "Can you roll your arms round and round? Wrap, wrap!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.16
+    },
+    {
+     "id": "lulu_long",
+     "x": 0.4
+    },
+    {
+     "id": "pip_shiver",
+     "x": 0.64
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_shiver",
+     "text": "Brrr! It's so cold out here, and I don't have a scarf."
+    },
+    {
+     "who": "lulu_long",
+     "text": "Pip! My scarf is long enough for two."
+    },
+    {
+     "who": "lulu_long",
+     "text": "What can we do with one long scarf? Can you guess?",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.52,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_scarf",
+     "text": "We can share it! Round you, and round me!"
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "So warm and cosy! One scarf, two friends!"
+    },
+    {
+     "who": "mama",
+     "text": "Sharing makes everyone warm. I'm so proud of you."
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.48
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Ooh! A rainbow scarf! What colours can you see?",
+     "pause": 2.0
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Red, orange, yellow, green, blue, purple!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Quack! It's like a rainbow in the snow!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.48
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_scarf",
+     "text": "Wrap, wrap, wrap the scarf, round and round we go!",
+     "pause": 0.2
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Red and yellow, green and blue, warm from head to toe!",
+     "pause": 0.3
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Click, clack, knit a stripe, a rainbow long and bright!",
+     "pause": 0.2
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Share it with a friend you love, and hug it snug and tight!",
+     "pause": 0.4
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Give yourself a big, snug hug!",
+     "pause": 1.8
+    }
+   ],
+   "rainbow": true,
+   "snow": true
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.48
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_scarf",
+     "text": "One more time! Wrap, wrap, wrap the scarf, round and round we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Red and yellow, green and blue, warm from head to toe!",
+     "pause": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy plays in a jingle bell band. Bang! Who is playing the pot drum?",
+     "pause": 0.6
+    },
+    {
+     "who": "pipnlulu_scarf",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "tail": 1.0
+  },
+  {
+   "bg": "snowy_lane",
+   "lead": 0.4,
+   "tail": 0.5,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.35
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Dotty is on top of the snowy hill! Do we slide up, or down?",
+     "pause": 2.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Down! Wheee! Are you ready for the next story? Say, yes!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Yay! It's Pip Puppy and Lulu's Snow Slide. Let's watch!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_sled_fast",
+     "x": 0.13,
+     "hill": true,
+     "scale": 0.9,
+     "move": {
+      "to": 0.64,
+      "t": 2.4,
+      "delay": 0.2,
+      "hill": true,
+      "ease": "in"
+     }
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sled_fast",
+     "text": "Wheee!",
+     "pause": 0.3,
+     "sfx": "wind",
+     "dur": 1.4
+    },
+    {
+     "who": "pip_sled_fast",
+     "text": "Wheee! Was that fast or slow? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Super fast, Pip! You zoomed!"
+    }
+   ],
+   "banner": "Pip Puppy and Lulu's Snow Slide"
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_sled",
+     "x": 0.64,
+     "hill": true,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sled",
+     "text": "Can I go again? And again, and again?"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "But Pip, I want a turn too. There is only one sled."
+    },
+    {
+     "who": "pip_sled",
+     "text": "Oh. One sled, and two friends. Hmm."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "What can we do? Any ideas?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "sled",
+     "x": 0.66,
+     "y": 0.87,
+     "scale": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.76,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "We can take turns! First one friend slides, then the other."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Taking turns! Lulu can go first."
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Thank you, Pip!"
+    },
+    {
+     "who": "mama",
+     "text": "And I will stay right here at the bottom, watching."
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.42,
+     "y": 1.06
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.42,
+     "scale": 0.95,
+     "y": 1.0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "flump",
+     "dur": 1.1
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Pip ran to the hill, and flump! Into a soft snow pile!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Where is Pip? Can you see him? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "I see two brown ears! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_snowy",
+     "x": 0.42,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_snowy",
+     "text": "Ta-da! I'm a snow puppy!"
+    },
+    {
+     "who": "mama",
+     "text": "Silly Pip! On the hill, we walk. No running."
+    },
+    {
+     "who": "pip_snowy",
+     "text": "Walk, walk, walk. Got it, Mama!"
+    },
+    {
+     "who": "pip_snowy",
+     "text": "Shake, shake, shake! Can you shake off the snow with me?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.74,
+     "move": {
+      "to": 0.33,
+      "t": 7.5,
+      "delay": 0.4,
+      "hill": true
+     },
+     "tilt": 0,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.62,
+     "move": {
+      "to": 0.16,
+      "t": 7.5,
+      "delay": 0.4,
+      "hill": true
+     },
+     "tilt": 0,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Up, up, up the hill. Let's count our steps!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Count with me! One, two, three, four, five!",
+     "pause": 0.8
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Are we up or down now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Up! We are up at the top!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "lulu_sled",
+     "x": 0.12,
+     "hill": true,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.85,
+     "hill": true,
+     "tilt": 0
+    },
+    {
+     "id": "mama",
+     "x": 0.88,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Lulu's turn! Sit down, hold on, feet in front."
+    },
+    {
+     "who": "lulu_sled",
+     "text": "Is the path clear? Look! Is anyone in the way?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "All clear! Go when you are ready, Lulu."
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "lulu_sled",
+     "x": 0.12,
+     "scale": 0.9,
+     "move": {
+      "to": 0.66,
+      "t": 5.5,
+      "delay": 0.3,
+      "hill": true
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.85,
+     "hill": true,
+     "tilt": 0
+    },
+    {
+     "id": "mama",
+     "x": 0.88,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_sled",
+     "text": "Here I go. Slowly, slowly, wheee!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Was Lulu fast or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Slow and steady! Go, Lulu!"
+    },
+    {
+     "who": "lulu_sled",
+     "text": "I like slow. Slow is fun too!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_sled_fast",
+     "x": 0.12,
+     "scale": 0.9,
+     "move": {
+      "to": 0.62,
+      "t": 2.0,
+      "delay": 5.4,
+      "hill": true,
+      "ease": "in"
+     }
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.78,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.92,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Now it's the next turn. Whose turn is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Pip's turn! Go, Pip!"
+    },
+    {
+     "who": "pip_sled_fast",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "wind",
+     "dur": 1.4
+    },
+    {
+     "who": "pip_sled_fast",
+     "text": "Wheee! Fast, fast, fast!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Let's play Fast and Slow! Wave your arms fast, like Pip!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Now wave them slow, like Lulu. Slow, slow.",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Pat your knees fast! Now slow!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hee hee! Fast is fun, and slow is fun too!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "lulu_sled_stuck",
+     "x": 0.42,
+     "hill": true,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.12,
+     "scale": 0.85,
+     "hill": true,
+     "tilt": 0
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_sled_stuck",
+     "text": "Lulu's turn again! Oh! My sled stopped!"
+    },
+    {
+     "who": "lulu_sled_stuck",
+     "text": "It's stuck on a little snow bump."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What can Lulu do? Any ideas?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wiggle, Lulu! Can you wiggle with her? Wiggle, wiggle!",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_sled_stuck",
+     "text": "Wiggle, wiggle. It's still stuck!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pipnlulu_sled",
+     "x": 0.42,
+     "hill": true,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pipnlulu_sled",
+     "text": "I'll sit behind you, Lulu. Let's wiggle together!"
+    },
+    {
+     "who": "lulunpip_sled",
+     "text": "Ready? Count with us! One, two, three!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "lulunpip_sled_fast",
+     "x": 0.42,
+     "scale": 0.9,
+     "move": {
+      "to": 0.66,
+      "t": 2.4,
+      "delay": 0.3,
+      "hill": true,
+      "ease": "in"
+     }
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulunpip_sled_fast",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "wind",
+     "dur": 1.4
+    },
+    {
+     "who": "lulunpip_sled_fast",
+     "text": "We're sliding together! Wheee!"
+    },
+    {
+     "who": "mama",
+     "text": "Look at that! Taking turns, and helping each other."
+    },
+    {
+     "who": "pipnlulu_sled_fast",
+     "text": "Sharing the sled is the best fun of all!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.16
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "cocoa_mug",
+     "x": 0.56,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Warm cocoa for my two kind sliders! Just warm, not hot."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "How many marshmallows are in my cup? Count them!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three marshmallows!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Blow on it first. Can you blow with us? Whoo!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Mmm. Thank you, Mama!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "sled",
+     "x": 0.3,
+     "hill": true,
+     "tilt": 0,
+     "scale": 1.0
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "scale": 1.0,
+     "hill": true,
+     "tilt": 0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Sing the Snow Slide Song with us, and do the actions!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Up, up, up the hill we go. March your feet in the snow!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Sit down, hold on, feet in front. Hold on tight!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "One, two, three, and wheee! Arms up high!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "My turn, your turn, fun for you and me!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "tail": 1.0,
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "hill": true,
+     "tilt": 0
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One more time! March and wheee!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Up, up, up the hill we go. March your feet in the snow!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, and wheee! Arms up high!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "My turn, your turn, fun for you and me!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Lulu Lamb wraps a surprise gift. What's inside the box?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "lead": 0.4,
+   "tail": 0.5,
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.35
+    },
+    {
+     "id": "pip_flakenose",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Pip, something cold landed on your nose! What is it? Can you guess?",
+     "pause": 2.2
+    },
+    {
+     "who": "pip_flakenose",
+     "text": "A snowflake! Are you ready for the next story? Say, yes!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Yay! It's Five Little Snowflakes with Pip Puppy. Let's sing!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "lead": 0.2,
+   "snow": true,
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.52,
+     "y": 0.31,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Snowflakes falling, soft and slow! Twirling, swirling, down they go!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Snowflakes falling, soft and slow! Twirling, swirling, down they go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Look up! Big snowflakes! How many can you count?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Five! Five little snowflakes!"
+    }
+   ],
+   "banner": "Five Little Snowflakes with Pip Puppy"
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.52,
+     "y": 0.31,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I want to catch one, and keep it for ever and ever!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Ooh! Hold very still, Pip. Shh!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_flakenose",
+     "x": 0.5,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flakenose",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_flakenose",
+     "text": "It landed on my nose! Hee hee, it tickles!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Don't move, Pip! Don't sneeze!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_nosedrip",
+     "x": 0.5,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_nosedrip",
+     "text": "Drip!",
+     "pause": 0.3,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_nosedrip",
+     "text": "Hey! Where did my snowflake go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Hee hee! It's a little drop of water, on the tip of your nose!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_nosedrip",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Quack, quack! Hello, snow friends!"
+    },
+    {
+     "who": "pip_nosedrip",
+     "text": "Dotty! My snowflake turned into water! Why did it melt?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Your nose is warm, Pip! When cold snow gets warm, it melts. Drip!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Let's sing and count! Wiggle your fingers like falling snow!",
+     "pause": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Five little snowflakes, dancing in the sky.",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "One fell on Pip's warm nose. Drip! Bye bye!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "How many snowflakes are left? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Four! Four little snowflakes!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_flake",
+     "x": 0.32,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_flake",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Four little snowflakes, dancing in the sky.",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One fell on Lulu's nose. Drip! Bye bye!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_flake",
+     "text": "Drip!",
+     "pause": 0.3,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_flake",
+     "text": "Oh! How many now? Hold up your fingers!",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Three!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 2.2
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    },
+    {
+     "id": "snowflake",
+     "x": 0.655,
+     "y": 0.73,
+     "scale": 0.7,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Three little snowflakes, dancing in the sky.",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One fell on Dotty's beak. Drip! Bye bye!",
+     "pause": 0.3
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Quack! A cold beak kiss! How many are left?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Two!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Two little snowflakes, dancing in the sky.",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One fell on my warm tummy. Drip! Bye bye!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Only one little snowflake left! Can you point to it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    },
+    {
+     "id": "snowflake",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 2.2,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One little snowflake, dancing in the sky.",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It's flying to YOU! Touch your nose!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Drip! Bye bye!",
+     "pause": 0.3,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "How many snowflakes now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Zero! I didn't keep a single one!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    },
+    {
+     "id": "snowflake",
+     "x": 0.36,
+     "y": 0.4,
+     "scale": 3.0,
+     "glow": true
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.64,
+     "y": 0.36,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Don't worry, Pip! Look up! More snow is coming!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Here are two new snowflakes. Which one is big?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "That one! The big snowflake! And this one is small."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Watch my wings! Flap, flap, flap!"
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "wind",
+     "dur": 1.4
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Whoosh! Are the snowflakes going fast, or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fast! Swirly and fast!"
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Now they float down slowly. Can you float down slowly too?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_mittflake",
+     "x": 0.32,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_mittflake",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_mittflake",
+     "text": "Pip, look! A snowflake on my red mitten. And it's not melting!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Why not? Why didn't it go drip?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Lulu's mitten is cold, like the snow! Cold keeps snowflakes. Warm melts them!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "lulu_mittflake",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.19
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Mama, I wanted to keep a snowflake for ever. But they always melt."
+    },
+    {
+     "who": "mama",
+     "text": "Snowflakes don't stay, Pip. But the whole garden is full of them, to share!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Then let's say hello, and let them fly! Wave hello to the snow!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake",
+     "x": 0.52,
+     "y": 0.31,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Let's sing the Five Little Snowflakes Song! Make snowflake fingers!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Snowflakes falling, soft and slow!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Twirling, swirling, down they go!",
+     "pause": 0.5
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Five little snowflakes, dancing in the sky,",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One fell on a warm, warm nose. Drip! Bye bye!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_cosy",
+     "text": "Four, three, two little snowflakes, dancing in the sky,",
+     "pause": 0.3
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Melting on our noses! Drip, drip, drip! Bye bye!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One little snowflake landed on a mitten,",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Cold and cosy, like a little white kitten!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_garden",
+   "snow": true,
+   "tail": 1.2,
+   "cast": [
+    {
+     "id": "snowflake",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.4,
+     "y": 0.37,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.24,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.71,
+     "y": 0.36,
+     "scale": 1.3
+    },
+    {
+     "id": "snowflake",
+     "x": 0.52,
+     "y": 0.31,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.69,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Twirl around! Snowflakes falling, soft and slow! Twirling, swirling, down they go!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Dotty find shapes in the snow!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Woof! Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "lead": 0.4,
+   "tail": 0.5,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.26
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Ooh, a present with a big bow! What colour is the bow?",
+     "pause": 2.2
+    },
+    {
+     "who": "pip",
+     "text": "Yellow! Are you ready for the next story? Say, yes!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yay! It's Lulu Lamb's Sharing Gift Song. Let's watch!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold the paper! Wrap, wrap, wrap it round!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Tie a big bow on top, and give it with a hug!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "What's inside the box? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "It's a sharing gift, for Pip! Let me show you."
+    }
+   ],
+   "banner": "Lulu Lamb's Sharing Gift Song"
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_open",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Pip shared his sled with me. Now I want to share with him."
+    },
+    {
+     "who": "lulu",
+     "text": "My squeaky toy bone! Listen!"
+    },
+    {
+     "who": "lulu",
+     "text": "Squeak!",
+     "pause": 0.3,
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "honey",
+     "text": "Pip loves to play! But how can we make it a surprise?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "We wrap it up!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_bowhead",
+     "x": 0.17,
+     "glow": true
+    },
+    {
+     "id": "gift_closed",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Oh! Where did the big yellow bow go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "It's on Lulu's head! Hee hee!"
+    },
+    {
+     "who": "lulu_bowhead",
+     "text": "Ta-da! Now I'm the present!"
+    },
+    {
+     "who": "lulu_bowhead",
+     "text": "Can you pat your head, like a bow? Pat, pat!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "paper_pink",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "paper_blue",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Which paper should we use? Let's name the colours!"
+    },
+    {
+     "who": "lulu",
+     "text": "What colour is this paper?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Pink! Pink with white dots."
+    },
+    {
+     "who": "honey",
+     "text": "And this one? What colour?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Blue! Like the sky."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "paper_green",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 2.2,
+     "glow": true
+    },
+    {
+     "id": "paper_pink",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "And this one?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Green! Like a little frog."
+    },
+    {
+     "who": "honey",
+     "text": "Which one does Pip like best?"
+    },
+    {
+     "who": "lulu",
+     "text": "Pip likes pink polka dots. Pink it is!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_closed",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.9
+    },
+    {
+     "id": "paper_pink",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "First, close the box. Then fold the paper all around."
+    },
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold! Count my folds with me!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, four!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_wrapped",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu",
+     "text": "All wrapped! Is the paper pink or blue?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Pink! Now it needs a ribbon and a bow."
+    },
+    {
+     "who": "lulu",
+     "text": "Tie, tie, tie it tight. Count to three and pull!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three, pull!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_bow_glow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "twinkle",
+     "dur": 1.1
+    },
+    {
+     "who": "honey",
+     "text": "A big bow! What colour is the bow? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yellow! Bright yellow, like the sun."
+    },
+    {
+     "who": "honey",
+     "text": "It looks so pretty, Lulu. Pip will love it!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.17
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 3.2
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's learn the song actions! Can you do them with me?",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Fold: press your hands together, like this.",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu",
+     "text": "Wrap: roll your arms round and round.",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu",
+     "text": "Tie: pull your hands apart, like a big bow.",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu",
+     "text": "Hug: wrap your arms around you. Squeeze!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 2.6
+    },
+    {
+     "id": "honey",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu",
+     "text": "Ding dong! Who is at the door? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 2.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.74,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Hello, Lulu! It's me, Pip!"
+    },
+    {
+     "who": "lulu",
+     "text": "Hi, Pip! I have a sharing gift for you!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "For me? Wow! What could be inside? Guess with me!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "gift_bow",
+     "x": 0.52,
+     "y": 0.9,
+     "scale": 2.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "small_gift",
+     "x": 0.65,
+     "y": 0.9,
+     "scale": 1.9,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Wait! I have a surprise for you too, Lulu!"
+    },
+    {
+     "who": "lulu",
+     "text": "A present for me? Now there are two presents!"
+    },
+    {
+     "who": "lulu",
+     "text": "Let's open them together, by the window."
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "gift_opened",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, open!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "squeak",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "A squeaky toy bone! Squeak, squeak! Thank you, Lulu!"
+    },
+    {
+     "who": "lulu",
+     "text": "You shared your sled with me, so I share my toy with you."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you say thank you, like me? Thank you!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "drawing",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now my present. It's a drawing!"
+    },
+    {
+     "who": "lulu",
+     "text": "Who is in the picture? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "It's us, on the snowy sled! I drew it for you."
+    },
+    {
+     "who": "lulu",
+     "text": "I love it! Sharing makes two friends happy."
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "gift_opened",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Sing the Sharing Gift Song with us! Do the actions!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold the paper. Press your hands together!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Wrap, wrap, wrap it round. Roll your arms around!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Tie a big bow on top. Pull your hands apart!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Give it with a hug, and say: this is for you!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.3
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "drawing",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 2.1,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One more time! Fold and wrap!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Fold, fold, fold the paper. Wrap, wrap, wrap it round!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Tie a big bow on top!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu",
+     "text": "Give it with a hug, and say: this is for you!",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy plays Hot or Cold! Is cocoa hot or cold?",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "lead": 0.4,
+   "tail": 0.5,
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.35
+    },
+    {
+     "id": "pip",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "jar3",
+     "x": 0.83,
+     "y": 0.7,
+     "scale": 1.3,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "When a friend helps us, what kind words can we say?",
+     "pause": 2.2
+    },
+    {
+     "who": "pip",
+     "text": "Thank you! Are you ready for the next story? Say, yes!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Yay! It's Pip Puppy's Thank-You Card. Let's watch!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "honey",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Shh! I'm making a secret card!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "It's for a friend who says hoo-hoo. Who is it? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Hoo-hoo? It's Ollie Owl!"
+    }
+   ],
+   "banner": "Pip Puppy's Thank-You Card"
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Yes! Ollie sang me a sleepy song when I could not sleep."
+    },
+    {
+     "who": "pip",
+     "text": "I want to say thank you. But my card is empty!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's fill it up together. Colours, shapes and kind words!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.41,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.59,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Ooh, shiny stickers! I will peel the star. Pull, pull..."
+    },
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_sticker",
+     "x": 0.17
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.41,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.59,
+     "y": 0.55,
+     "scale": 1.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sticker",
+     "text": "Uh oh! Where did my star sticker go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Hee hee! It's on your nose, Pip!"
+    },
+    {
+     "who": "pip_sticker",
+     "text": "Silly sticker! You go on the card, not on my nose!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "crayon_red",
+     "x": 0.38,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_yellow",
+     "x": 0.46,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_blue",
+     "x": 0.54,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_green",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, let's draw a picture. Here are the crayons."
+    },
+    {
+     "who": "honey",
+     "text": "Red, yellow, blue and green!"
+    },
+    {
+     "who": "pip",
+     "text": "I want to draw the moon. Which crayon is yellow? Point to it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "crayon_red",
+     "x": 0.38,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_yellow",
+     "x": 0.46,
+     "y": 0.74,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "crayon_blue",
+     "x": 0.54,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "crayon_green",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "This one! Yellow, like the moon."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "crayon_brown",
+     "x": 0.66,
+     "y": 0.66,
+     "scale": 1.1
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Scribble, scribble! A yellow moon..."
+    },
+    {
+     "who": "pip",
+     "text": "And a brown owl with big round eyes!"
+    },
+    {
+     "who": "honey",
+     "text": "It looks just like Ollie! What does Ollie say? Can you say hoo-hoo?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Hoo-hoo!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "sticker_star",
+     "x": 0.37,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_heart",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.4
+    },
+    {
+     "id": "sticker_circle",
+     "x": 0.63,
+     "y": 0.5,
+     "scale": 1.4
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now the stickers. A star, a heart and a circle."
+    },
+    {
+     "who": "mama",
+     "text": "Which one is the heart? Can you find it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "The pink heart! It goes on the card."
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard_s3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Stick, stick, stick! And two more!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard_s5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "How many stickers now? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four, five! Five stickers!"
+    },
+    {
+     "who": "mama",
+     "text": "Can you show me five fingers? Wiggle them!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard_s5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now the kind words. I will write them for you."
+    },
+    {
+     "who": "mama",
+     "text": "What do we say when someone is kind to us?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Thank you!"
+    },
+    {
+     "who": "mama",
+     "text": "Yes! Thank you. Can you say it too?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17
+    },
+    {
+     "id": "tcard3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.5,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.72,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.87,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "And my paw print, so Ollie knows it's from me. Press!"
+    },
+    {
+     "who": "honey",
+     "text": "It's the best card ever! Let's take it to Ollie!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "tcard3",
+     "x": 0.41,
+     "y": 0.75,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.66,
+     "flip": true
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.84,
+     "y": 0.77,
+     "scale": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Crunch, crunch!",
+     "pause": 0.2,
+     "sfx": "crunch",
+     "dur": 1.4
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Our boots go crunch in the snow! Can you stomp with us?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Hello, friends! Where are you going?"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "To Ollie's tree! I made him a thank-you card."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "tcard3",
+     "x": 0.63,
+     "y": 0.75,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Here is Ollie's big tree! Ollie! I have a..."
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Shh, Pip! Look. Ollie is still sleeping."
+    },
+    {
+     "who": "mama",
+     "text": "Owls sleep in the day and wake up at night."
+    },
+    {
+     "who": "mama",
+     "text": "Is it day or night now? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "The sun is going down. Soon Ollie will wake up."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "card_fly",
+     "x": 0.64,
+     "y": 0.74,
+     "scale": 1.0,
+     "move": {
+      "to": 0.36,
+      "to_y": 0.53,
+      "t": 2.2,
+      "delay": 0.6
+     }
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Whoosh!",
+     "pause": 0.3,
+     "sfx": "wind",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oh! Swoosh! My card flew away! Where did it go? Can you see it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "sleep": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Look! It's up at Ollie's door!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The wind took my card right to Ollie's home!"
+    },
+    {
+     "who": "mama",
+     "text": "Now let's wait very quietly. Shh!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55,
+     "glow": true
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! Good evening! What is this? A card, for me?"
+    },
+    {
+     "who": "ollie",
+     "text": "A yellow moon, five stickers, and a picture of me!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, Ollie, for singing me a sleepy song!"
+    },
+    {
+     "who": "ollie",
+     "text": "Hoo! Your thank-you makes my heart feel warm and happy."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.56
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.71,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "How does a thank-you make you feel? Show me a big smile!",
+     "pause": 2.0
+    },
+    {
+     "who": "ollie",
+     "text": "And now I have a surprise. Thank YOU, Pip, for being my friend!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Let's sing our thank-you song for Ollie!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "rainbow": true,
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, thank you, it's nice to say,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "A little thank-you makes a happy day!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hug yourself and wave hello,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Say thank you everywhere you go!",
+     "pause": 0.6
+    },
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! Hug yourself like this. Can you do it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Who can YOU say thank you to today? A friend, or your family?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One more time! Clap with us!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Thank you, thank you, it's nice to say,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_cosy",
+     "text": "A little thank-you makes a happy day!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_owl_tree",
+   "cast": [
+    {
+     "id": "ollie",
+     "x": 0.32,
+     "y": 0.47,
+     "scale": 0.55
+    },
+    {
+     "id": "hole_rim",
+     "x": 0.32,
+     "y": 0.505
+    },
+    {
+     "id": "tcard_glow",
+     "x": 0.32,
+     "y": 0.53,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.8,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip and Lulu sing the Hello Winter Morning Song!",
+     "pause": 0.6
+    },
+    {
+     "who": "ollie",
+     "text": "Goodnight, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "lead": 0.4,
+   "tail": 0.5,
+   "cast": [
+    {
+     "id": "honey_pj",
+     "x": 0.35
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.6,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_pj",
+     "text": "Shh. The sky is dark and full of stars. Let's take a big, slow breath. Breathe in... and out.",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Are you ready for the last story? Say, yes, very softly.",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_pj",
+     "text": "Yay. It's Pip Puppy and Lulu's Long Winter Night. Let's watch."
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "winter_evening",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.36
+    },
+    {
+     "id": "snowball",
+     "x": 0.5,
+     "y": 0.93,
+     "scale": 1.4
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Look, Lulu! The sun is going down already!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "But we just had lunch! Why is it getting dark so early? Can you guess?",
+     "pause": 2.0
+    }
+   ],
+   "banner": "Pip Puppy and Lulu's Long Winter Night"
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Hello, my little snow friends. Look at the garden clock."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The little hand is on the four!"
+    },
+    {
+     "who": "mama",
+     "text": "Yes. It's only four o'clock, but the sun is saying goodnight."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Oh! But we still want to play in the snow!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.42,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.64,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "I know! I will wake the sun up!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Cock-a-doodle-doo!",
+     "pause": 0.8
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hee hee! Pip, you are a puppy, not a rooster!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oops! The sun did not hear me."
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "The sun is not sleepy, little ones. In winter, it just goes to bed early."
+    },
+    {
+     "who": "mama",
+     "text": "Let's ask a friend who knows all about the night."
+    },
+    {
+     "who": "mama",
+     "text": "Who comes out when the sun goes down? Can you guess?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Good evening, little friends. It's me, Moon!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hello, Moon! Why does the sun go to bed so early?"
+    },
+    {
+     "who": "moon",
+     "text": "In winter, the sun takes a short little walk across the sky."
+    },
+    {
+     "who": "moon",
+     "text": "So the days are short, and the nights are long."
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Long nights? Is that good?"
+    },
+    {
+     "who": "moon",
+     "text": "Oh yes! Long, cosy nights. Lots of time to rest and grow."
+    },
+    {
+     "who": "moon",
+     "text": "And lots of time for stars! Shall we count them as they come out?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.12,
+     "y": 0.36,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Look! Here comes one star. Can you say one?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.12,
+     "y": 0.36,
+     "scale": 1.3
+    },
+    {
+     "id": "star_pink",
+     "x": 0.25,
+     "y": 0.27,
+     "scale": 1.3
+    },
+    {
+     "id": "star_blue",
+     "x": 0.38,
+     "y": 0.38,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Two pink and blue stars! One, two, three!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "How many stars now? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Three stars!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "star_friend",
+     "x": 0.12,
+     "y": 0.36,
+     "scale": 1.3
+    },
+    {
+     "id": "star_pink",
+     "x": 0.25,
+     "y": 0.27,
+     "scale": 1.3
+    },
+    {
+     "id": "star_blue",
+     "x": 0.38,
+     "y": 0.38,
+     "scale": 1.3
+    },
+    {
+     "id": "star_friend",
+     "x": 0.52,
+     "y": 0.42,
+     "scale": 1.3
+    },
+    {
+     "id": "star_pink",
+     "x": 0.6,
+     "y": 0.3,
+     "scale": 1.3,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "More stars! Let's count them all. Ready?",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four, five!",
+     "pause": 1.0
+    },
+    {
+     "who": "moon",
+     "text": "Five twinkly stars! Can you show me five fingers?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wiggle, wiggle, five little stars!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's play the day and night game. Are you ready?"
+    },
+    {
+     "who": "mama",
+     "text": "In the day, the sky is light. At night, the sky is...?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Dark!"
+    },
+    {
+     "who": "mama",
+     "text": "The sun goes down, and the moon comes...?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Up!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.52,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "In the day, we run and play. At night, we...?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Sleep!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Yawn! My eyes feel sleepy now."
+    },
+    {
+     "who": "mama",
+     "text": "A long night means a long, cosy sleep. Let's go inside."
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    },
+    {
+     "id": "ollie",
+     "x": 0.66,
+     "y": 0.585,
+     "scale": 0.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "Hoo-hoo! Good evening, Pip and Lulu!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Ollie! Are you going to sleep too?"
+    },
+    {
+     "who": "ollie",
+     "text": "No! Owls wake up at night. Who else wakes up at night? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "ollie",
+     "text": "Me! Hoo-hoo! A long night is a long, happy time for me!"
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    },
+    {
+     "id": "ollie",
+     "x": 0.66,
+     "y": 0.585,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "So the long night is good for everyone!"
+    },
+    {
+     "who": "ollie",
+     "text": "And look! The moon makes the snow sparkle."
+    },
+    {
+     "who": "pip_pj",
+     "text": "It's like the snow is wearing little stars!"
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's do snowflake breaths. Breathe with us!"
+    },
+    {
+     "who": "mama",
+     "text": "Smell the snowflake. Breathe in slowly...",
+     "pause": 2.2
+    },
+    {
+     "who": "mama",
+     "text": "Now blow it gently away. Whoo...",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Can you stretch up tall like a pine tree? Up, up, up!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Now curl up small like a snowball. Snug!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "winsnow": true,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Long winter night, cosy and slow,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Moon on the snow, soft lights glow.",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Stretch up high, then curl up tight,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Snuggle down, it's a long winter night.",
+     "pause": 0.8
+    },
+    {
+     "who": "moon",
+     "text": "Short little day, long sleepy night,",
+     "pause": 0.2
+    },
+    {
+     "who": "moon",
+     "text": "Close your eyes, and sleep tight.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snow_attic",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.24,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.42,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "moon",
+     "x": 0.74,
+     "y": 0.47,
+     "scale": 0.5
+    },
+    {
+     "id": "ollie",
+     "x": 0.66,
+     "y": 0.585,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "One more time, soft and sleepy. Stretch up high with them!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Long winter night, cosy and slow,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Snuggle down, it's a long winter night.",
+     "pause": 0.8
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy makes a thank-you card for Ollie Owl. Swoosh! Where did it go?",
+     "pause": 0.6
+    },
+    {
+     "who": "ollie",
+     "text": "Goodnight, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "winter_night",
+   "banner": "Thank you for watching!",
+   "lead": 0.4,
+   "tail": 1.5,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.5
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.68,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That's all for now, friends! Sweet dreams. Come back soon for more stories and songs on Honey Bunny Kidz. Bye bye!"
+    }
+   ],
+   "snow": true
+  }
+ ]
+}

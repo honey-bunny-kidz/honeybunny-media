@@ -1,0 +1,227 @@
+{
+ "id": "ep069_short3",
+ "title": "Pat, Pat! Sing the Snow Fort Song with Pip Puppy",
+ "thumbnail": {
+  "text": "Pat, Pat, Pat!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "pip_pat",
+    "mouth": 2,
+    "x": 0.5
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort0",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_pat",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pat",
+     "sfx": "clap",
+     "text": "Pat, pat!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pat",
+     "text": "Pat, pat! Can you pat the snow like me? Pat, pat, pat!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_pat",
+     "x": 0.28,
+     "y": 0.74,
+     "scale": 0.62
+    },
+    {
+     "id": "snow_bucket_full",
+     "x": 0.72,
+     "y": 0.62,
+     "scale": 1.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pat",
+     "text": "Pat, pat, pat the snow! Fill the bucket, here we go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pat",
+     "text": "Scoop, scoop with your hands!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.25,
+     "y": 0.74,
+     "scale": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.75,
+     "y": 0.74,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Tip it over, one, two, three! Build it high for you and me!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Turn your hands over! Now reach up high!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "penny",
+     "x": 0.5,
+     "y": 0.775,
+     "scale": 0.5
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.2,
+     "y": 0.74,
+     "scale": 0.55
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.8,
+     "y": 0.74,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Round door, peek a boo! Hide your eyes, then peek!",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "Peek a boo!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.24,
+     "y": 0.6,
+     "scale": 0.52
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.41,
+     "y": 0.595,
+     "scale": 0.52
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.59,
+     "y": 0.6,
+     "scale": 0.55
+    },
+    {
+     "id": "penny",
+     "x": 0.76,
+     "y": 0.6,
+     "scale": 0.52
+    },
+    {
+     "id": "snowfort_glow_front",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Squeeze in, squeeze in, room for you! Give a big hug!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "clap",
+     "text": "Clap, clap!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true,
+   "tail": 0.8
+  }
+ ]
+}

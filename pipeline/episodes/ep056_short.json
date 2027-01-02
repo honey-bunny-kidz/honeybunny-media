@@ -1,0 +1,184 @@
+{
+ "id": "ep056_short",
+ "title": "Yawn! Not in Pajamas?",
+ "thumbnail": {
+  "text": "Not In PJs?!",
+  "badge": "Kids Story",
+  "bg": "twinkle_floor",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.42
+   },
+   {
+    "id": "lulu_night",
+    "flip": true,
+    "x": 0.78
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Yawn! Who's still not in pajamas? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "I can hear somebody bouncing!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "boing",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor",
+   "cast": [
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_cosy",
+     "x": 1.15,
+     "scale": 0.72,
+     "move": {
+      "to": 0.7,
+      "t": 1.2
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "It's me, Pip! Hee hee!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Pip! You're still wearing your snow hat and your mittens!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "I want to watch the twinkle lights all night long!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor",
+   "cast": [
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj_static",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj_static",
+     "text": "Boing!",
+     "pause": 0.3,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_pj_static",
+     "text": "Okay! Hat off, pajamas on. Ta-da!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hee hee! Pip, your fur is all fluffy and sticking up!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you help Pip? Pat your fur down, pat, pat, pat!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "All smooth again! Pajamas, done!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Now teeth, one story, and then the twinkle lights go to sleep."
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

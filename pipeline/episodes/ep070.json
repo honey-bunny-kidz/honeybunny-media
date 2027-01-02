@@ -1,0 +1,2156 @@
+{
+ "id": "ep070",
+ "title": "Pip Puppy's Goodbye Year Goodnight",
+ "thumbnail": {
+  "text": "Stay Up Late?!",
+  "badge": "Bedtime Story",
+  "bg": "twinkle_room3",
+  "cast": [
+   {
+    "id": "pip_yawn",
+    "mouth": 2,
+    "x": 0.7,
+    "scale": 1.05
+   },
+   {
+    "id": "daycal31",
+    "x": 0.42,
+    "scale": 2.4
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3
+    },
+    {
+     "id": "pip_yawn",
+     "x": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_yawn",
+     "text": "Yaaawn!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Who wants to stay up late? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_yawn",
+     "text": "Me! Pip! I'm not sleepy. Yaaawn!"
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy's Goodbye Year Goodnight"
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Tonight the old year says goodbye. Tomorrow is a brand new year!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "I want to stay up and say hello to it!"
+    },
+    {
+     "who": "mama",
+     "text": "Hmm. Can a little puppy stay up all night? What do you think?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_yawn",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_yawn",
+     "text": "But I'm not sleepy! Yaaawn!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Oh! Yaaawn! Pip, your yawn jumped to me!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you do a big yawn too? Stretch your mouth wide!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.62
+    },
+    {
+     "id": "ybook_shut",
+     "x": 0.86,
+     "y": 0.78,
+     "scale": 2.4,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "twinkle",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "Let's say goodbye to the old year with our Goodbye Year picture book!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "A picture book? Wiggle your paws if you want to see it!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_leaves",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here it is. Every page is a picture from our year."
+    },
+    {
+     "who": "lulu_night",
+     "text": "Look at the ribbons on top! One ribbon for every page."
+    },
+    {
+     "who": "mama",
+     "text": "How many ribbons? Count with Lulu!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "One, two, three, four, five! Five ribbons!",
+     "pause": 0.6
+    },
+    {
+     "who": "mama",
+     "text": "When we finish all five pages, we close the book and go to sleep."
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_leaves",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Page one! Leaves! I remember the big leaf pile!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "The leaves were so many colours. Let's name them!",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "leaf_red",
+     "x": 0.63,
+     "y": 0.66,
+     "scale": 3.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "What colour is this leaf?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Red! A red leaf!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "leaf_yellow",
+     "x": 0.63,
+     "y": 0.66,
+     "scale": 3.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "And the last leaf?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Yellow! Like the sun!"
+    },
+    {
+     "who": "mama",
+     "text": "Red and yellow. And orange leaves in the leaf pile too!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_leaves",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    },
+    {
+     "id": "leafpile",
+     "x": 0.84,
+     "y": 0.97,
+     "scale": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "crunch",
+     "text": "Crunch, crunch!",
+     "dur": 1.4,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "The leaves went crunch, crunch under my paws!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Can you stomp your feet and say crunch, crunch?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Thank you, leaves! Goodbye, page one!"
+    },
+    {
+     "who": "mama",
+     "sfx": "swish",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_snow",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Page two! Four ribbons left."
+    },
+    {
+     "who": "pip_pj",
+     "text": "What did we build in the snow? Look at the picture!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "A snowman! With a green hat!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "snowflake",
+     "x": 0.62,
+     "y": 0.7,
+     "scale": 3.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And look at this snowflake. It has arms, like a little star."
+    },
+    {
+     "who": "mama",
+     "text": "Let's count the snowflake's arms. Ready?",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_night",
+     "text": "One, two, three, four, five, six! Six arms!",
+     "pause": 0.6
+    },
+    {
+     "who": "mama",
+     "text": "Every snowflake has six arms. Clever counting!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_snow",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Is snow hot, or cold?",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Cold! Brrr! Can you shiver like a puppy in the snow?",
+     "pause": 1.6
+    },
+    {
+     "who": "mama",
+     "text": "Thank you, snow! Goodbye, page two!"
+    },
+    {
+     "who": "mama",
+     "sfx": "swish",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_bookhead",
+     "x": 0.39
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bookhead",
+     "sfx": "flump",
+     "text": "Yaaawn! Flump!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hee hee! Where did the book go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "It's on Pip's head!"
+    },
+    {
+     "who": "pip_bookhead",
+     "text": "Huh? Oh! I have a book hat! Or is it a little tent?"
+    },
+    {
+     "who": "mama",
+     "text": "Silly Pip! Books are for reading, not for wearing!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_songs",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Page three! Three ribbons left."
+    },
+    {
+     "who": "pip_pj",
+     "text": "Music! We sang so many songs this year!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's clap three times, like a song. Ready?"
+    },
+    {
+     "who": "lulu_night",
+     "sfx": "clap",
+     "text": "Clap! Clap!",
+     "dur": 1.0,
+     "pause": 0.1
+    },
+    {
+     "who": "lulu_night",
+     "sfx": "clap",
+     "text": "Clap!",
+     "dur": 0.6,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many claps did you hear?",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Three claps!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "jbell_yellow",
+     "x": 0.51,
+     "y": 0.64,
+     "scale": 2.3
+    },
+    {
+     "id": "jbell_red",
+     "x": 0.61,
+     "y": 0.64,
+     "scale": 2.3
+    },
+    {
+     "id": "jbell_blue",
+     "x": 0.71,
+     "y": 0.64,
+     "scale": 2.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "sfx": "bell",
+     "text": "Jingle, jingle!",
+     "dur": 1.2,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Remember our jingle bell band?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Which bell is blue? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "The blue bell is at the end!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_songs",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "In the day we sing LOUD! La la la!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "But at bedtime, we sing soft. La la la.",
+     "pause": 0.6
+    },
+    {
+     "who": "mama",
+     "text": "Can you sing soft, like a sleepy song? La la la.",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Thank you, songs! Goodbye, page three!"
+    },
+    {
+     "who": "mama",
+     "sfx": "swish",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_friends",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Page four! Two ribbons left."
+    },
+    {
+     "who": "mama",
+     "text": "This page is for our friends. Each heart is a friend we played with."
+    },
+    {
+     "who": "mama",
+     "text": "How many little hearts are on this page? Count them!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "One, two, three, four! Four little hearts!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "heart_yellow",
+     "x": 0.55,
+     "y": 0.66,
+     "scale": 2.0
+    },
+    {
+     "id": "heart_blue",
+     "x": 0.68,
+     "y": 0.66,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "The yellow heart is for Dotty Duckling. Quack, quack!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "The blue heart is for Penny Penguin. She waddles like this!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you waddle like a penguin? Side to side!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Thank you, friends! Goodbye, page four!"
+    },
+    {
+     "who": "mama",
+     "sfx": "swish",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_sunny",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "The last page! Only one ribbon left."
+    },
+    {
+     "who": "pip_pj",
+     "text": "A rainbow and a smiley sun! Sunny days with Mama!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many colours are in the rainbow? Count the stripes!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Red, orange, yellow, green, blue. Five colours!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_sunny",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And who gave us the biggest hugs this year?"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Mama! Big hug, Mama!"
+    },
+    {
+     "who": "mama",
+     "text": "Can you give yourself a big hug too? Squeeze!",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Thank you, sunny days. Goodbye, page five!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_shut_glow",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "No ribbons left. The book is closed!"
+    },
+    {
+     "who": "lulu_night",
+     "sfx": "twinkle",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "The sleepy moon on the book says, shh! Time to sleep!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_shut",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "But Mama, if we all go to sleep, who will say hello to the new year?"
+    },
+    {
+     "who": "ollie",
+     "sfx": "owl",
+     "text": "Hoo hoo!",
+     "dur": 1.2,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Who says hoo hoo at night? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "ollie",
+     "x": 0.88,
+     "y": 0.56,
+     "scale": 0.45
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "It's me, Ollie Owl! Owls are awake at night."
+    },
+    {
+     "who": "ollie",
+     "text": "I will say hello to the new year for you!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Really? Thank you, Ollie!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42,
+     "glow": true
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "ollie",
+     "x": 0.88,
+     "y": 0.56,
+     "scale": 0.45
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "And I will watch over everyone. The new year comes very quietly, like snow in the night."
+    },
+    {
+     "who": "moon",
+     "text": "Close your eyes, and when you wake up, it will be here."
+    },
+    {
+     "who": "lulu_night",
+     "text": "So when will Pip see the new year? At night, or in the morning?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "In the morning! When I wake up!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.42
+    },
+    {
+     "id": "daycal31",
+     "x": 0.85,
+     "y": 0.7,
+     "scale": 1.7
+    },
+    {
+     "id": "mama",
+     "x": 0.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.24
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.39
+    },
+    {
+     "id": "ybook_shut",
+     "x": 0.63,
+     "y": 0.82,
+     "scale": 3.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look at our calendar. Thirty one, the last day of the year. Tomorrow it starts again at number one!"
+    },
+    {
+     "who": "mama",
+     "text": "Can you show me one finger? Number one!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "One! Hello, number one, in the morning!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Before bed, let's think of one thing we are thankful for."
+    },
+    {
+     "who": "pip_pj",
+     "text": "I'm thankful for leaves, and snow, and my friends!"
+    },
+    {
+     "who": "mama",
+     "text": "What are you thankful for? Tell us!",
+     "pause": 2.4
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.36
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "text": "Now my sleepy stretch. Stretch up tall, like a tree!"
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Can you stretch like Lulu? Up, up, up!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Into bed. Let's breathe slowly together."
+    },
+    {
+     "who": "mama",
+     "text": "Smell the flower. Sniff in.",
+     "pause": 1.4
+    },
+    {
+     "who": "mama",
+     "text": "Blow out the candle. Whoo.",
+     "pause": 1.4
+    },
+    {
+     "who": "mama",
+     "text": "One more time with me. Smell the flower, and blow the candle.",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's learn the Goodbye Year Song, line by line. Line one. Wave your paw. Goodbye, old year, wave, wave, wave!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you wave and sing? Goodbye, old year, wave, wave, wave!",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "leaf_orange",
+     "x": 0.55,
+     "y": 0.42,
+     "scale": 1.0
+    },
+    {
+     "id": "snowflake",
+     "x": 0.85,
+     "y": 0.42,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line two. Wiggle your fingers like falling leaves. Leaves and snow and songs we made!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Wiggle your fingers and sing! Leaves and snow and songs we made!",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line three. Hug yourself. Thank you, friends, a great big hug!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hug and sing! Thank you, friends, a great big hug!",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line four. Stretch up tall, then curl up snug!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Stretch and sing! Stretch up tall, then curl up snug!",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "ybook_shut",
+     "x": 0.6,
+     "y": 0.8,
+     "scale": 2.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line five. Close your hands like a book. Close the book and close your eyes."
+    },
+    {
+     "who": "mama",
+     "text": "And the last line. New year comes with the sunrise!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you sing it? New year comes with the sunrise!",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now all together, softly.",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "sfx": "twinkle",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pj",
+     "text": "Goodbye, old year, wave, wave, wave! Leaves and snow and songs we made!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Thank you, friends, a great big hug! Stretch up tall, then curl up snug!",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "Close the book and close your eyes. New year comes with the sunrise!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room3",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights3",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "The pink light is going to sleep. Goodnight, light!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many lights are still on? Count them!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Three lights.",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room2",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights2",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Two lights. Shh.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room1",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights1",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "One light. Yaaawn.",
+     "pause": 0.8
+    },
+    {
+     "who": "pip_pj",
+     "text": "Goodnight, Lulu. Goodnight, old year.",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42,
+     "glow": true
+    },
+    {
+     "id": "tlights0",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "ollie",
+     "x": 0.88,
+     "y": 0.56,
+     "scale": 0.45
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "click",
+     "text": "",
+     "dur": 0.6,
+     "pause": 0.4
+    },
+    {
+     "who": "ollie",
+     "text": "Hoo hoo. Sleep tight, little ones. I'll say hello for you.",
+     "pause": 1.0
+    },
+    {
+     "who": "moon",
+     "text": "Goodnight, Pip. Goodnight, Lulu. Sweet dreams.",
+     "pause": 1.4
+    },
+    {
+     "who": "moon",
+     "sfx": "cricket",
+     "text": "",
+     "dur": 2.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.19,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.37,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "daycal1_glow",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "sfx": "tweet",
+     "text": "Tweet, tweet!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Look at the calendar! What number is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Number one! It's the new year! It came while we were sleeping!"
+    },
+    {
+     "who": "robin",
+     "text": "Ollie said hello for you. Happy new year!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.73,
+     "y": 0.582,
+     "scale": 1.5
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.19,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.37,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "daycal1",
+     "x": 0.86,
+     "y": 0.8,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_morning",
+     "text": "Wave with us one more time! Goodbye, old year, wave, wave, wave!",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_night",
+     "text": "And a great big hug! Thank you, friends, a great big hug!",
+     "pause": 1.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Lulu sing the Hello New Year Song. Jump, jump! Can you jump like Pip?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_morning",
+     "text": "Bye bye, friends! Happy new year from Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

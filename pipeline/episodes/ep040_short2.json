@@ -1,0 +1,284 @@
+{
+ "id": "ep040_short2",
+ "title": "Pip Puppy's Winter Window Lights",
+ "thumbnail": {
+  "text": "Count the Points!",
+  "badge": "Learn Counting",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "honey",
+    "mouth": 2
+   },
+   {
+    "id": "paperstar_yellow",
+    "scale": 2.4
+   },
+   {
+    "id": "pip",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.63
+    },
+    {
+     "id": "paperstar_red",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.84,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "How many points does a star have? Count with me!",
+     "pause": 0.8
+    },
+    {
+     "who": "honey",
+     "text": "One, two, three, four, five!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Five points! Can you show me five fingers?",
+     "pause": 1.8
+    },
+    {
+     "who": "pip",
+     "text": "Wiggle, wiggle, five little points!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "We hung our stars in the window!"
+    },
+    {
+     "who": "pip",
+     "text": "How many window lights? Count them!",
+     "pause": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four! Four window lights!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "How many red stars? Count the red ones!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "One, two! Two red stars!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "And how many yellow stars?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Two yellow stars! Two and two make four!"
+    }
+   ]
+  },
+  {
+   "bg": "light_window",
+   "cast": [
+    {
+     "id": "wlight_red",
+     "x": 0.207,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.402,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_red",
+     "x": 0.597,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "wlight_yellow",
+     "x": 0.792,
+     "y": 0.308,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.25,
+     "scale": 0.63
+    },
+    {
+     "id": "honey",
+     "x": 0.75,
+     "scale": 0.63,
+     "flip": true
+    }
+   ],
+   "tail": 0.8,
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

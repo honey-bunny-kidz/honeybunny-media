@@ -1,0 +1,263 @@
+{
+ "id": "ep068_short2",
+ "title": "Count Down Pip Puppy's Porridge Spoonfuls!",
+ "thumbnail": {
+  "text": "5 Spoons Left!",
+  "badge": "Learn Counting",
+  "bg": "breakfast_kitchen",
+  "cast": [
+   {
+    "id": "pip_spoon",
+    "mouth": 2
+   },
+   {
+    "id": "oatbowl5",
+    "scale": 2.2,
+    "y": 0.7,
+    "x": 0.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "sfx": "pop",
+     "text": "Plop!",
+     "dur": 0.4,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Five banana slices on Pip's porridge! Count down every spoonful with us!",
+     "pause": 1.4
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl4",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "One little spoonful. Mmm!"
+    },
+    {
+     "who": "lulu",
+     "text": "Five, four! Say it with me!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl3",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "Chew, chew, swallow."
+    },
+    {
+     "who": "lulu",
+     "text": "Three!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl2",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "What number comes next?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_spoon",
+     "text": "Two!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl1",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One spoonful left! Ready? One!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "twinkle",
+     "text": "Zero! All gone!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Look! What is in my empty bowl?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A smiley sun! Good morning, sunshine!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Thank you for my breakfast! Yum, yum, yum!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

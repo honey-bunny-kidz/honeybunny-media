@@ -1,0 +1,243 @@
+{
+ "id": "ep071_short2",
+ "title": "Count Down with Pip Puppy! 3, 2, 1, Sunshine!",
+ "thumbnail": {
+  "text": "3 Pulls To Go!",
+  "badge": "Learn Counting",
+  "bg": "morning_gap1",
+  "cast": [
+   {
+    "id": "pip_stretch",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_stretch",
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_stretch",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_stretch",
+     "text": "Swish! Can you help me open the curtains?"
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Three big pulls! Count down with us. Ready?",
+     "pause": 1.6
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "morning_gap1",
+   "cast": [
+    {
+     "id": "lulu_stretch",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_stretch",
+     "sfx": "swish",
+     "text": "Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Three! A little bit of light!"
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "How many pulls are left?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Two!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_gap2",
+   "cast": [
+    {
+     "id": "lulu_stretch",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "sfx": "swish",
+     "text": "Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "Two! More light!"
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Just one more. Pull with me!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.5,
+     "y": 0.445,
+     "scale": 0.7,
+     "glow": true
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_stretch",
+     "sfx": "swish",
+     "text": "One! Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Sunshine! Hello, new year!"
+    },
+    {
+     "who": "robin",
+     "sfx": "tweet",
+     "text": "Tweet, tweet!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "robin",
+     "text": "Happy New Year, Pip and Lulu!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.5,
+     "y": 0.445,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "What colour is the sun?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_morning",
+     "text": "Yellow! The first sunrise of the year!"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.5,
+     "y": 0.445,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

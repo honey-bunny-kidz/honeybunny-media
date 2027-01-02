@@ -1,0 +1,207 @@
+{
+ "id": "ep057_short3",
+ "title": "Fluff, Shake, Flap! Warm-Up Song",
+ "thumbnail": {
+  "text": "Fluff! Shake! Flap!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "frosty_fence",
+  "cast": [
+   {
+    "id": "robin_puff",
+    "mouth": 2,
+    "x": 0.3,
+    "y": 0.74,
+    "scale": 1.7
+   },
+   {
+    "id": "pip_cosy",
+    "x": 0.76,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "stomp",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Brrr! Who is cold? Show me your shivers!",
+     "pause": 2.0
+    },
+    {
+     "who": "robin_puff",
+     "text": "Let's warm up with my song! Do the moves with us!",
+     "pause": 0.3
+    }
+   ],
+   "lead": 0.2,
+   "snow": true
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "Fluff up your feathers, puff, puff, puff!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Shake off the snow, it's cold enough!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Flap, flap, flap, and stamp your feet,",
+     "pause": 0.2
+    },
+    {
+     "who": "robin_puff",
+     "text": "Snuggle with a friend, so warm and sweet!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.2
+    },
+    {
+     "id": "pip_fluffy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_cosy",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_fluffy",
+     "text": "Poof! I fluffed up too much!",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Hee hee! Pip is a fluffy dandelion!"
+    },
+    {
+     "who": "robin_puff",
+     "text": "One more time! Big arms, little shakes, flap, flap!",
+     "pause": 0.3
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "frosty_fence",
+   "cast": [
+    {
+     "id": "robin_puff",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.2,
+     "glow": true
+    },
+    {
+     "id": "pipnlulu_scarf",
+     "x": 0.5,
+     "scale": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin_puff",
+     "text": "Fluff up your feathers, puff, puff, puff!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Shake off the snow, it's cold enough!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Flap, flap, flap, and stamp your feet,",
+     "pause": 0.2
+    },
+    {
+     "who": "robin_puff",
+     "text": "Snuggle with a friend, so warm and sweet!",
+     "pause": 0.8
+    },
+    {
+     "who": "robin_puff",
+     "text": "Now give a friend a warm hug!",
+     "pause": 1.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8,
+   "snow": true
+  }
+ ]
+}

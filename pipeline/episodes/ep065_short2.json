@@ -1,0 +1,281 @@
+{
+ "id": "ep065_short2",
+ "title": "Chop! How Many Apple Pieces?",
+ "thumbnail": {
+  "text": "Star Inside?!",
+  "badge": "Learn Halves",
+  "bg": "snack_nook",
+  "cast": [
+   {
+    "id": "lulu",
+    "mouth": 2
+   },
+   {
+    "id": "apple_halves",
+    "scale": 2.0,
+    "y": 0.68,
+    "x": 0.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_board",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "Chop?",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "One big apple! How many pieces will we get? Let's count down!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_board",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Mama cuts it. Cutting is a grown-up job!"
+    },
+    {
+     "who": "lulu",
+     "text": "Count down with us! Three... two... one...",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_halves",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "Chop!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Two halves! And look inside! What shape is that?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A star! A star inside the apple!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_halves",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Again! Three... two... one...",
+     "pause": 1.0
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "Chop!",
+     "dur": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "How many pieces now?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four! Four pieces!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_quarters",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    },
+    {
+     "id": "sammy",
+     "x": 0.5,
+     "scale": 0.55,
+     "glow": true,
+     "y": 0.48
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One for Pip, one for Lulu, one for Mama..."
+    },
+    {
+     "who": "pip",
+     "text": "And one more for... who?",
+     "pause": 2.0
+    },
+    {
+     "who": "sammy",
+     "text": "Me! Sammy Squirrel! Thank you!"
+    }
+   ]
+  },
+  {
+   "bg": "snack_nook",
+   "cast": [
+    {
+     "id": "apple_piece",
+     "x": 0.5,
+     "y": 0.52,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_munch",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Sharing is fair! Crunch, crunch, yum!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

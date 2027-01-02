@@ -1,0 +1,2159 @@
+{
+ "id": "ep067",
+ "title": "Pip Puppy's Pajama Muddle Bedtime",
+ "thumbnail": {
+  "text": "Pajamas on My Head?!",
+  "badge": "Bedtime Story",
+  "bg": "twinkle_room5",
+  "cast": [
+   {
+    "id": "pip_pjhead",
+    "mouth": 2,
+    "x": 0.72,
+    "scale": 1.05
+   },
+   {
+    "id": "teddy_sock",
+    "x": 0.45,
+    "scale": 3.0
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3
+    },
+    {
+     "id": "pip_pjhead",
+     "x": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pjhead",
+     "text": "Flop!",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Whose pajamas are on his head? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pjhead",
+     "text": "It's me, Pip! Hee hee! My pajama top went on my head!"
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy's Pajama Muddle Bedtime"
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3
+    },
+    {
+     "id": "pip_pjhead",
+     "x": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Pip, it's bedtime! Pajamas go on your body, not on your head!"
+    },
+    {
+     "who": "pip_pjhead",
+     "text": "Oh no. My pajamas are all in a muddle!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can we help Pip get ready for bed? Say yes!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.3
+    },
+    {
+     "id": "pip_pjarms",
+     "x": 0.58,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pjarms",
+     "text": "Boing!",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_pjarms",
+     "text": "Ta da! Now I have super long arms!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hee hee! Pip, those are your pajama bottoms! Do they go on arms or on legs?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "On legs! Silly Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pjarms",
+     "x": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Oh my! I see a pajama muddle!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's do it in order, one thing at a time. Top, then bottoms, then socks."
+    },
+    {
+     "who": "mama",
+     "text": "Then teeth, one story, and sleep."
+    },
+    {
+     "who": "pip_pjarms",
+     "text": "Will you help me? Wiggle your fingers if you will!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "pip",
+     "x": 0.34
+    },
+    {
+     "id": "pj_top5",
+     "x": 0.6,
+     "y": 0.68,
+     "scale": 2.3
+    },
+    {
+     "id": "pj_bottoms",
+     "x": 0.8,
+     "y": 0.68,
+     "scale": 2.0
+    },
+    {
+     "id": "sock_blue",
+     "x": 0.93,
+     "y": 0.66,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here are three things to wear. A top, bottoms, and socks."
+    },
+    {
+     "who": "mama",
+     "text": "What goes on first? The top, the bottoms, or the socks?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The top goes first!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.34,
+     "glow": true
+    },
+    {
+     "id": "pj_bottoms",
+     "x": 0.8,
+     "y": 0.68,
+     "scale": 2.0
+    },
+    {
+     "id": "sock_blue",
+     "x": 0.93,
+     "y": 0.66,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Pop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Head through the hole! Pop!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Now my arms go in the sleeves. Wiggle, wiggle!"
+    },
+    {
+     "who": "mama",
+     "text": "Can you wiggle your arms like Pip? Wiggle, wiggle!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.34
+    },
+    {
+     "id": "pj_bottoms",
+     "x": 0.8,
+     "y": 0.68,
+     "scale": 2.0,
+     "glow": true
+    },
+    {
+     "id": "sock_blue",
+     "x": 0.93,
+     "y": 0.66,
+     "scale": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Next come the bottoms."
+    },
+    {
+     "who": "mama",
+     "text": "How many legs go in? Hold up your fingers!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Two legs! One, two! Step, step!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.34
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.56
+    },
+    {
+     "id": "sock_blue",
+     "x": 0.85,
+     "y": 0.66,
+     "scale": 1.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Top first, bottoms next."
+    },
+    {
+     "who": "lulu_night",
+     "text": "So what goes on last?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Socks go last! Socks on my toes!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's say it together. First, next, last! Can you say it too?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32
+    },
+    {
+     "id": "pj_top0",
+     "x": 0.7,
+     "y": 0.74,
+     "scale": 3.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Wait, Pip! Look at your top. It's open!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "My buttons are not done up!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's count the button holes. How many are there?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "One, two, three, four, five! Five buttons!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32
+    },
+    {
+     "id": "pj_top1",
+     "x": 0.7,
+     "y": 0.74,
+     "scale": 3.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Button number one, at the top!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "What colour is button one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Red! A red button!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32
+    },
+    {
+     "id": "pj_top2",
+     "x": 0.7,
+     "y": 0.74,
+     "scale": 3.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Button number two!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "What colour is it? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Yellow, like a little moon!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32
+    },
+    {
+     "id": "pj_top3",
+     "x": 0.7,
+     "y": 0.74,
+     "scale": 3.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Button number three is blue!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many buttons are done now? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "One, two, three! Three buttons done!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32
+    },
+    {
+     "id": "pj_top4",
+     "x": 0.7,
+     "y": 0.74,
+     "scale": 3.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Button number four!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Is it green or pink?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Green! Like a little leaf!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "glow": true
+    },
+    {
+     "id": "pj_top_glow",
+     "x": 0.7,
+     "y": 0.74,
+     "scale": 3.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "And the last button, number five, is pink!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Ta da!",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Five buttons, all done! Can you give Pip a big clap?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Clap, clap!",
+     "pause": 0.2,
+     "sfx": "clap",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.58
+    },
+    {
+     "id": "sock_basket",
+     "x": 0.82,
+     "y": 0.95,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now we need cosy socks. The sock basket is here, by the door."
+    },
+    {
+     "who": "pip_pj",
+     "text": "I'll find my socks! Dig, dig, dig!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_sockear",
+     "x": 0.58,
+     "glow": true
+    },
+    {
+     "id": "sock_basket",
+     "x": 0.82,
+     "y": 0.95,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sockear",
+     "text": "Boing!",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_sockear",
+     "text": "Look! A sock hat! Do I look cosy?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Hee hee! Pip! Do socks go on your ears, or on your feet?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "On your feet!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.34
+    },
+    {
+     "id": "sock_red",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.5
+    },
+    {
+     "id": "sock_blue",
+     "x": 0.61,
+     "y": 0.62,
+     "scale": 1.5
+    },
+    {
+     "id": "sock_yellow",
+     "x": 0.72,
+     "y": 0.62,
+     "scale": 1.5
+    },
+    {
+     "id": "sock_green",
+     "x": 0.83,
+     "y": 0.62,
+     "scale": 1.5
+    },
+    {
+     "id": "sock_basket",
+     "x": 0.9,
+     "y": 0.95,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Pip's socks are blue, with yellow stars."
+    },
+    {
+     "who": "mama",
+     "text": "Can you find the blue sock? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "There it is! The blue sock with stars!"
+    }
+   ]
+  },
+  {
+   "bg": "cosy_hall",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.58
+    },
+    {
+     "id": "sock_basket",
+     "x": 0.82,
+     "y": 0.95,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_onesock",
+     "text": "One sock on! But where is the other one?"
+    },
+    {
+     "who": "mama",
+     "text": "Socks come in a pair. How many socks make a pair?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Two! One for each foot!"
+    },
+    {
+     "who": "pip_onesock",
+     "text": "But I only have one. My other blue sock is lost!"
+    },
+    {
+     "who": "mama",
+     "text": "Don't worry, little Pip. We will look for it later. Now, teeth time!"
+    }
+   ]
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.25
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.48
+    },
+    {
+     "id": "mama",
+     "x": 0.78,
+     "flip": true
+    },
+    {
+     "id": "toothpaste",
+     "x": 0.63,
+     "y": 0.62,
+     "scale": 2.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here's the toothpaste. We only need a tiny bit."
+    },
+    {
+     "who": "mama",
+     "text": "Should it be big like a ball, or tiny like a pea?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_onesock",
+     "text": "Tiny like a pea!"
+    }
+   ]
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.25
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.48
+    },
+    {
+     "id": "tb_pip",
+     "x": 0.55,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "tb_lulu",
+     "x": 0.32,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "mama",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_onesock",
+     "text": "Brush, brush!",
+     "pause": 0.2,
+     "sfx": "brush",
+     "dur": 1.4
+    },
+    {
+     "who": "mama",
+     "text": "Little circles on the top teeth. Let's count five circles."
+    },
+    {
+     "who": "mama",
+     "text": "Brush with Pip! One, two, three, four, five!",
+     "pause": 2.4
+    },
+    {
+     "who": "pip_onesock",
+     "text": "Top teeth are clean!"
+    }
+   ]
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.25
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.48
+    },
+    {
+     "id": "tb_pip",
+     "x": 0.55,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "tb_lulu",
+     "x": 0.32,
+     "y": 0.78,
+     "scale": 1.0
+    },
+    {
+     "id": "mama",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now the bottom teeth. Are the bottom teeth up, or down?"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Down!",
+     "pause": 1.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Brush, brush, brush!",
+     "pause": 0.2,
+     "sfx": "brush",
+     "dur": 1.4
+    },
+    {
+     "who": "mama",
+     "text": "Can you brush your bottom teeth too? Little circles!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "bath_time",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.25
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.48,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now spit it out, and rinse. Good job!"
+    },
+    {
+     "who": "pip_onesock",
+     "text": "Ding!",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_onesock",
+     "text": "Look at my shiny teeth! Smile!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you show me your big shiny smile?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "storybook",
+     "x": 0.6,
+     "y": 0.755,
+     "scale": 1.25
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_onesock",
+     "text": "Flump!",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_onesock",
+     "text": "In bed! Top, bottoms, one sock, teeth! Now it's story time!"
+    },
+    {
+     "who": "mama",
+     "text": "Just one story. How many stories?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Just one!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "storybook",
+     "x": 0.6,
+     "y": 0.755,
+     "scale": 1.25,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Once upon a time, a little star was very sleepy."
+    },
+    {
+     "who": "mama",
+     "text": "She said goodnight to the hills, and goodnight to the snow."
+    },
+    {
+     "who": "mama",
+     "text": "Can you wave goodnight like the little star?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "Then she closed her eyes, and twinkled softly all night. The end."
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Shh! Listen. I hear a tiny sleepy sound."
+    },
+    {
+     "who": "lulu_night",
+     "text": "Snore, snore. Snore, snore.",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Who is sleeping on the rug? Can you see?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_onesock",
+     "text": "It's Teddy! And look where he is!"
+    },
+    {
+     "who": "pip_onesock",
+     "text": "What is Teddy sleeping in?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_onesock",
+     "text": "My lost blue sock! Teddy made a sock sleeping bag!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "mama",
+     "x": 0.5,
+     "flip": true
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_onesock",
+     "text": "Teddy looks so cosy. He can keep my sock tonight."
+    },
+    {
+     "who": "lulu_night",
+     "text": "That's kind, Pip. You are sharing!"
+    },
+    {
+     "who": "pip_onesock",
+     "text": "My other paw can snuggle under the warm quilt."
+    },
+    {
+     "who": "mama",
+     "text": "Is sharing kind? Give a big nod!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42,
+     "glow": true
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Hello, little ones. It's me, Moon. What a cosy room!"
+    },
+    {
+     "who": "moon",
+     "text": "Before we sleep, let's do a slow, sleepy stretch."
+    },
+    {
+     "who": "moon",
+     "text": "Will you stretch with Pip and Lulu? Say yes!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights4",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.36
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.58
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Reach up tall, tall, tall, like a big giraffe."
+    },
+    {
+     "who": "moon",
+     "text": "Can you reach up tall? Stretch, stretch!",
+     "pause": 2.4
+    },
+    {
+     "who": "moon",
+     "text": "Now curl up small, small, small, like a sleepy kitten."
+    },
+    {
+     "who": "moon",
+     "text": "Are you tall now, or small?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Small and cosy! Yawn!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room3",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights3",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Now three slow breaths. Smell the flower, blow the candle."
+    },
+    {
+     "who": "moon",
+     "text": "Breathe in through your nose. Smell the flower.",
+     "pause": 1.6
+    },
+    {
+     "who": "moon",
+     "text": "And blow out slowly. Blow the candle.",
+     "pause": 1.6
+    },
+    {
+     "who": "moon",
+     "text": "Can you do it with me? Smell the flower, blow the candle.",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room2",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights2",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_onesock",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "One more. Breathe in, and slowly out.",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_onesock",
+     "text": "My body feels soft and sleepy."
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.58
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Before you sleep, let's make a pajama song. Then you'll never muddle again!"
+    },
+    {
+     "who": "mama",
+     "text": "Will you sing with us? Clap if you will!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.58,
+     "glow": true
+    },
+    {
+     "id": "pj_top5",
+     "x": 0.84,
+     "y": 0.68,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line one. Pop! Head through the top!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Pop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "mama",
+     "text": "Pop your head up tall like Pip! Pop! Head through the top!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.58,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Line two. Wiggle, wiggle, arms go in!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Wiggle your arms with me! Wiggle, wiggle, arms go in!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.58
+    },
+    {
+     "id": "pj_top_glow",
+     "x": 0.84,
+     "y": 0.68,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Line three. Button, button, one to five!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Tap your tummy and count! One, two, three, four, five!",
+     "pause": 2.4
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.58
+    },
+    {
+     "id": "pj_bottoms",
+     "x": 0.84,
+     "y": 0.68,
+     "scale": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Line four. Step, step, bottoms on!"
+    },
+    {
+     "who": "mama",
+     "text": "Stamp your feet! Step, step, bottoms on!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.58,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Line five. Socks on toes, wiggle, wiggle!"
+    },
+    {
+     "who": "pip_socks",
+     "text": "Look! I found the spare pair. Blue socks on both feet!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Wiggle your toes! Socks on toes, wiggle, wiggle!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.58
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And the last line is the chorus. Top, bottoms, socks, snuggle in!"
+    },
+    {
+     "who": "mama",
+     "text": "Give yourself a big hug and sing it! Top, bottoms, socks, snuggle in!",
+     "pause": 2.4
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.58
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now all together, from the top!",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_socks",
+     "text": "Pop! Head through the top! Wiggle, wiggle, arms go in!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Button, button, one to five! Step, step, bottoms on!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_socks",
+     "text": "Socks on toes, wiggle, wiggle! Top, bottoms, socks, snuggle in!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room1",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights1",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "One more time, in a sleepy whisper.",
+     "pause": 0.3
+    },
+    {
+     "who": "moon",
+     "text": "Top, bottoms, socks, snuggle in. Top, bottoms, socks, snuggle in.",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_socks",
+     "text": "Goodnight, Teddy. Goodnight, Lulu.",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42,
+     "glow": true
+    },
+    {
+     "id": "tlights0",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.12,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "y": 0.88,
+     "scale": 0.9,
+     "sleep": true
+    },
+    {
+     "id": "teddy_sock",
+     "x": 0.7,
+     "y": 0.87,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Goodnight, Pip. Goodnight, Lulu. Sweet dreams.",
+     "pause": 1.4
+    },
+    {
+     "who": "moon",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "cricket",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.715,
+     "y": 0.545,
+     "scale": 0.42
+    },
+    {
+     "id": "tlights5",
+     "x": 0.7,
+     "y": 0.437,
+     "scale": 2.0
+    },
+    {
+     "id": "mama",
+     "x": 0.12
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.36
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.58
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "Sing our chorus with a big hug! Top, bottoms, socks, snuggle in!",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_night",
+     "text": "Can you hug and sing? Top, bottoms, socks, snuggle in!",
+     "pause": 1.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy and Lulu sing a breakfast song. Crunch, crunch! Can you munch like Pip?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_socks",
+     "text": "Bye bye, friends! Sweet dreams from Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "id": "ep068_short3",
+ "title": "Whoo! Sing the Breakfast Song with Pip Puppy",
+ "thumbnail": {
+  "text": "Blow It Cool!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "breakfast_kitchen",
+  "cast": [
+   {
+    "id": "pip_blow",
+    "mouth": 2
+   },
+   {
+    "id": "lulu",
+    "x": 0.78
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_blow",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_blow",
+     "sfx": "wind",
+     "text": "Whoo!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_blow",
+     "text": "Whoo! Can you blow it cool like Pip? Whoo, whoo!",
+     "pause": 1.8
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's sing the Breakfast Song! Do the actions with us!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu",
+     "text": "Rub your paws! Wash, wash, wash your paws! Rub, rub, rub!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "Make circles! Stir, stir, stir it round and round!",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_blow",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_blow",
+     "text": "Blow it cool! Whoo, whoo, whoo!",
+     "pause": 1.2
+    },
+    {
+     "who": "pip_blow",
+     "sfx": "wind",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_quarters",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_toast",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_toast",
+     "text": "Munch, munch! Crunch, crunch, crunchy toast!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_toast",
+     "sfx": "crunch",
+     "text": "",
+     "dur": 1.2,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "napkin_yellow",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_napkin",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wipe, wipe, wipe your mouth!",
+     "pause": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Hug your tummy! Thank you for my breakfast! Yum, yum, yum!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8,
+   "rainbow": true
+  }
+ ]
+}

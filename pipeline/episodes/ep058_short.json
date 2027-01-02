@@ -1,0 +1,181 @@
+{
+ "id": "ep058_short",
+ "title": "Flop! Mittens on Pip Puppy's Ears?",
+ "thumbnail": {
+  "text": "Who's That?",
+  "badge": "Kids Story",
+  "bg": "boot_room",
+  "cast": [
+   {
+    "id": "pip_mitears",
+    "mouth": 2,
+    "x": 0.5,
+    "scale": 1.1
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "boot_room",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_mitears",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_mitears",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu",
+     "text": "Flop! Who's wearing mittens on his ears? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_mitears",
+     "text": "It's me, Pip Puppy! Warm floppy ears! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_mitears",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Silly Pip! Where do mittens really go? Show me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_mitears",
+     "text": "On our paws! But first, my hat."
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hatmitt",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_hat",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hatmitt",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_d_hatmitt",
+     "text": "Hmm. My hat feels bumpy!"
+    },
+    {
+     "who": "lulu_hat",
+     "text": "Something purple is peeking out. What is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_hat",
+     "text": "A purple mitten! It was hiding in your hat!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hat",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "mittpair_purple",
+     "x": 0.5,
+     "y": 0.47,
+     "scale": 2.0,
+     "glow": true
+    },
+    {
+     "id": "lulu_hat",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hat",
+     "text": "Now it has a partner. Two the same make a pair!"
+    },
+    {
+     "who": "lulu_hat",
+     "text": "They're Mama's mittens! Now Mama can play in the snow too!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hsm",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_hsm",
+     "x": 0.73,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hsm",
+     "text": "Mittens go on paws, not ears. Wiggle your fingers with me!",
+     "pause": 1.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "ep071_short",
+ "title": "Who Is Under the Quilt? Pip Puppy!",
+ "thumbnail": {
+  "text": "Who's Under There?",
+  "badge": "Kids Story",
+  "bg": "morning_dark",
+  "cast": [
+   {
+    "id": "pip_bedhead",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_night",
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.68,
+     "y": 0.78,
+     "scale": 0.6
+    },
+    {
+     "id": "morning_lump",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Who is hiding under the quilt? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "It's New Year's morning, and somebody is still snuggled up!"
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.68,
+     "y": 0.78,
+     "scale": 0.6
+    },
+    {
+     "id": "morning_lump",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Here's a clue. Floppy brown ears and a waggy tail!"
+    },
+    {
+     "who": "pip_morning",
+     "text": "Woof, woof!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Who is it? Say it out loud!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "morning_dark",
+   "cast": [
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_bedhead",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_bedhead",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_bedhead",
+     "text": "It's me, Pip Puppy! Happy New Year!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Pip! Your fur is all spiky!"
+    },
+    {
+     "who": "pip_bedhead",
+     "text": "Is the new year hiding in my fur?"
+    }
+   ]
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.5,
+     "y": 0.445,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_stretch",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_stretch",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_stretch",
+     "sfx": "swish",
+     "text": "Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_stretch",
+     "text": "No, silly! It's outside. Look, the first sunrise!"
+    },
+    {
+     "who": "robin",
+     "sfx": "tweet",
+     "text": "Tweet, tweet!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_stretch",
+     "text": "Hello, sunshine! Hello, new year!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "morning_room",
+   "cast": [
+    {
+     "id": "robin",
+     "x": 0.5,
+     "y": 0.445,
+     "scale": 0.7
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.32,
+     "y": 0.7,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_morning",
+     "x": 0.68,
+     "y": 0.7,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

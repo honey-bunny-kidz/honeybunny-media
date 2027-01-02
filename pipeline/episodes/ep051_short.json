@@ -1,0 +1,185 @@
+{
+ "id": "ep051_short",
+ "title": "Tangle! Who's Stuck in the Yarn?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Tangle! Who's That?",
+  "badge": "Kids Story",
+  "bg": "knit_nook",
+  "cast": [
+   {
+    "id": "pip_tangle",
+    "mouth": 2,
+    "x": 0.45
+   },
+   {
+    "id": "yarn_blue",
+    "x": 0.82,
+    "y": 0.6,
+    "scale": 2.2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip_tangle",
+     "x": 0.79,
+     "scale": 0.77
+    },
+    {
+     "id": "yarn_basket",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_tangle",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu",
+     "text": "Tangle, tangle! Who is stuck in the yarn? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_tangle",
+     "text": "It's me, Pip Puppy! Hee hee!"
+    }
+   ],
+   "lead": 0.1
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip_tangle",
+     "x": 0.79,
+     "scale": 0.77
+    },
+    {
+     "id": "yarn_basket",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_tangle",
+     "text": "I wanted to help Mama knit. Now I can't move!"
+    },
+    {
+     "who": "lulu",
+     "text": "What colours are tangled on Pip? Can you say them?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Red and blue!"
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "mama",
+     "x": 0.5,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_tangle",
+     "x": 0.79,
+     "scale": 0.77
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Stand still, Pip. Twirl, twirl, twirl."
+    },
+    {
+     "who": "lulu",
+     "text": "Twirl your finger with Mama! Twirl, twirl!",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "knit_nook",
+   "cast": [
+    {
+     "id": "lulu",
+     "x": 0.2,
+     "scale": 0.77
+    },
+    {
+     "id": "pip",
+     "x": 0.79,
+     "scale": 0.77
+    },
+    {
+     "id": "yarn_red",
+     "x": 0.42,
+     "y": 0.64,
+     "scale": 1.95
+    },
+    {
+     "id": "yarn_blue",
+     "x": 0.58,
+     "y": 0.64,
+     "scale": 1.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Free! Thank you, Mama!"
+    },
+    {
+     "who": "mama",
+     "text": "When you're stuck, just ask for help."
+    },
+    {
+     "who": "pip",
+     "text": "Now let's knit a rainbow scarf!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

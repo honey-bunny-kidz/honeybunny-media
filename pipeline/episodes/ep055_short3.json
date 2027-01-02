@@ -1,0 +1,253 @@
+{
+ "id": "ep055_short3",
+ "title": "Stir, Blow, Sip! Pip Puppy's Hot Cocoa Song",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Stir! Blow! Sip!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "cocoa_cafe",
+  "cast": [
+   {
+    "id": "pip_cafe_stir",
+    "mouth": 2,
+    "x": 0.34
+   },
+   {
+    "id": "lulu_baker",
+    "flip": true,
+    "x": 0.76
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "cocoa_cafe",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip_cafe_stir",
+     "x": 0.17,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.36,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.64,
+     "y": 0.645,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe_stir",
+     "text": "Swirl, swirl! Can you stir like me? Make big circles with your paws!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Let's sing the Hot Cocoa Song! Do the actions!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "cast": [
+    {
+     "id": "pip_cafe_stir",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.36,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.64,
+     "y": 0.645,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe_stir",
+     "text": "Stir, stir, stir it round!",
+     "pause": 0.4
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Blow, blow, cool it down! Puff your cheeks!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Whoo!",
+     "pause": 0.3,
+     "sfx": "wind",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cafe_stir",
+     "text": "Sip, sip, warm and sweet! Cosy cocoa, what a treat!",
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "rainbow": true,
+   "cast": [
+    {
+     "id": "pip_cafe",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.36,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.64,
+     "y": 0.645,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_baker",
+     "text": "Count the marshmallows, one, two, three!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Plop, plop, plop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 1.1
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Share a little, you and me!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_baker",
+     "text": "Hug yourself and squeeze so tight! Cosy cocoa, warm and bright!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Hooray!",
+     "pause": 0.3,
+     "sfx": "clap",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cafe",
+     "text": "Can you hug yourself tight?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "cocoa_cafe",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_cafe_stir",
+     "x": 0.17,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_baker",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "cmug_pink_2",
+     "x": 0.36,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_red_3",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 0.95
+    },
+    {
+     "id": "cmug_blue_5",
+     "x": 0.64,
+     "y": 0.645,
+     "scale": 0.95
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cafe_stir",
+     "text": "One more time! Stir, stir, stir it round! Blow, blow, cool it down!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

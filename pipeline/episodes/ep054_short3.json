@@ -1,0 +1,227 @@
+{
+ "id": "ep054_short3",
+ "title": "Boing! Pip Puppy Knocks on a Snowman!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Hello, Snowman?",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_lane",
+  "cast": [
+   {
+    "id": "pip_post_capdown",
+    "mouth": 2,
+    "x": 0.34
+   },
+   {
+    "id": "snowman",
+    "scale": 1.0,
+    "x": 0.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.24,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post_capdown",
+     "x": 0.6,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post_capdown",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_post_capdown",
+     "text": "Boing! Oops! Who turned off the lights?",
+     "pause": 1.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Hee hee! Pip, your post hat slid over your eyes!"
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Is Pip's hat too big? Yes or no?",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.1
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.22,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post",
+     "x": 0.46,
+     "scale": 0.72
+    },
+    {
+     "id": "snowman",
+     "x": 0.76,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "Fixed it! Now I can deliver my letters."
+    },
+    {
+     "who": "pip_post",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knock",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_post",
+     "text": "Knock, knock! Hello? I have a letter for you!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_lane",
+   "cast": [
+    {
+     "id": "honey_cosy",
+     "x": 0.22,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post",
+     "x": 0.46,
+     "scale": 0.72
+    },
+    {
+     "id": "snowman",
+     "x": 0.76,
+     "scale": 0.62,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_cosy",
+     "text": "Pip! That's a snowman!"
+    },
+    {
+     "who": "pip_post",
+     "text": "Oops! Can a snowman read a letter?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_cosy",
+     "text": "No! Hee hee! Silly post puppy!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.22,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post",
+     "x": 0.5,
+     "scale": 0.72
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.78,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_post",
+     "text": "Let's sing the post song! Knock with your hand like me!",
+     "pause": 1.0
+    },
+    {
+     "who": "pip_post",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "knock",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_post",
+     "text": "Knock, knock, knock! Here's a letter for you!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "A happy winter hello, from me to you!",
+     "pause": 0.6
+    },
+    {
+     "who": "honey_cosy",
+     "text": "Now wave hello! Wave, wave, wave!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_cosy",
+     "text": "Give a big hug, from me to you!",
+     "pause": 1.6
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_village",
+   "cast": [
+    {
+     "id": "lulu_cosy",
+     "x": 0.22,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_post",
+     "x": 0.5,
+     "scale": 0.72
+    },
+    {
+     "id": "honey_cosy",
+     "x": 0.78,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0,
+   "snow": true
+  }
+ ]
+}

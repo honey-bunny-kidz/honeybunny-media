@@ -1,0 +1,187 @@
+{
+ "id": "ep045_short",
+ "title": "Who Thinks Pip Is a Snowman?",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Who Is On Top?",
+  "badge": "Kids Story",
+  "bg": "snowy_garden",
+  "cast": [
+   {
+    "id": "pip_freeze",
+    "mouth": 2
+   },
+   {
+    "id": "robin",
+    "scale": 1.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "lead": 0.2,
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "snowman",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Can you freeze like a snowman? Ready... freeze!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Oops! My tail wiggled! Freezing is hard!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_flakenose",
+     "x": 0.3,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "snowman",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flakenose",
+     "text": "Let's try again. Freeze!",
+     "pause": 0.8
+    },
+    {
+     "who": "pip_flakenose",
+     "text": "Oh! A snowflake on my nose! Hee hee, it tickles!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.22,
+     "scale": 0.66
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.72,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is a snowman secret. Breathe in slowly...",
+     "pause": 1.8
+    },
+    {
+     "who": "mama",
+     "text": "And blow it out, like a little cloud.",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Now I feel calm and still!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.32,
+     "scale": 0.72
+    },
+    {
+     "id": "snowman",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.0,
+     "sfx": "tweet",
+     "dur": 1.0
+    },
+    {
+     "who": "narrator",
+     "text": "Pip is so still. Someone thinks he is a snowman! Who is it? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_freeze",
+     "x": 0.32,
+     "scale": 0.72
+    },
+    {
+     "id": "robin",
+     "x": 0.32,
+     "y": 0.415,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "snowman",
+     "x": 0.72,
+     "scale": 0.62,
+     "y": 0.665
+    }
+   ],
+   "lines": [
+    {
+     "who": "robin",
+     "text": "Tweet tweet! It's me, Robin! What a cosy hat!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_freeze",
+     "text": "Hee hee! I froze like a real snowman!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

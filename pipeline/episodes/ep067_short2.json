@@ -1,0 +1,376 @@
+{
+ "id": "ep067_short2",
+ "title": "Count Down Pip Puppy's Pajama Buttons!",
+ "thumbnail": {
+  "text": "5 Buttons To Go!",
+  "badge": "Learn Counting",
+  "bg": "twinkle_floor5",
+  "cast": [
+   {
+    "id": "pip_pj",
+    "mouth": 2,
+    "x": 0.74,
+    "scale": 0.8
+   },
+   {
+    "id": "pj_top_glow",
+    "x": 0.36,
+    "y": 0.74,
+    "scale": 2.6
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "pj_top0",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Oh no, my pajama top is open!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's count down Pip's buttons! Five to go! Ready?",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "pj_top1",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click! Red!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Four buttons to go!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "pj_top2",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click! Yellow!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many to go now? Shout it!",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Three!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "pj_top3",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click! Blue!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Two to go!",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "pj_top4",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click! Green!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Just one more! Which colour is last?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "pj_top_glow",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 2.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Click! Pink!",
+     "pause": 0.2,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Zero to go! All done!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Ta da!",
+     "pause": 0.2,
+     "sfx": "twinkle",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Flump!",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Into bed! Five buttons, all done!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

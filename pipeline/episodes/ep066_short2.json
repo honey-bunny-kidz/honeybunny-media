@@ -1,0 +1,256 @@
+{
+ "id": "ep066_short2",
+ "title": "Brrr! Huddle Up With Penny Penguin!",
+ "thumbnail": {
+  "text": "Brrr! Huddle Up!",
+  "badge": "Learn Counting",
+  "bg": "pine_clearing",
+  "cast": [
+   {
+    "id": "penny",
+    "mouth": 2
+   },
+   {
+    "id": "pip_cosy"
+   },
+   {
+    "id": "lulu_winter"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.75,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "sfx": "wind",
+     "text": "Whoooo!",
+     "dur": 1.6,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Brrr! The wind is so chilly! How can we get warm?",
+     "pause": 2.0
+    }
+   ],
+   "snow": true,
+   "lead": 0.2
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "penny",
+     "x": 0.5,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Penguins huddle! We snuggle close to share our warmth."
+    },
+    {
+     "who": "penny",
+     "text": "Here's one penguin. Who will snuggle in next?"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.1,
+     "scale": 0.62,
+     "move": {
+      "to": 0.27,
+      "t": 1.4,
+      "delay": 0.2
+     }
+    },
+    {
+     "id": "penny",
+     "x": 0.5,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.9,
+     "scale": 0.62,
+     "flip": true,
+     "move": {
+      "to": 0.73,
+      "t": 1.4,
+      "delay": 1.8
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Me! Snuggle, snuggle!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And me! Snuggle in!"
+    },
+    {
+     "who": "penny",
+     "text": "How many friends in our huddle? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "One, two, three! Three warm friends!",
+     "pause": 0.6
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "penny",
+     "x": 0.25,
+     "scale": 0.72
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.75,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "scale": 0.62,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "The middle is the warmest spot, so penguins take turns. Pip, your turn!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Ooh, so warm in here!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Who gets the next turn in the middle?",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.62
+    },
+    {
+     "id": "penny",
+     "x": 0.75,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "scale": 0.62,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Lulu's turn! Swap, swap!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Thank you, Pip! Taking turns keeps everyone warm."
+    },
+    {
+     "who": "penny",
+     "text": "Can you give yourself a big warm hug? Squeeze!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.62
+    },
+    {
+     "id": "penny",
+     "x": 0.75,
+     "scale": 0.72,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Huddle up, we're warm inside!",
+     "pause": 0.3
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "tail": 0.8
+  }
+ ]
+}

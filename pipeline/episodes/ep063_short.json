@@ -1,0 +1,301 @@
+{
+ "id": "ep063_short",
+ "title": "Wag Wag! Whose Tail Won't Go to Sleep?",
+ "thumbnail": {
+  "text": "Whose Tail?!",
+  "badge": "Bedtime Story",
+  "bg": "twinkle_room5",
+  "cast": [
+   {
+    "id": "pip_wag",
+    "mouth": 2,
+    "x": 0.45,
+    "scale": 1.1
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lead": 0.1,
+   "lines": [
+    {
+     "who": "pip_wag",
+     "text": "Wag, wag, wag!",
+     "pause": 0.2,
+     "sfx": "swish",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Whose tail won't go to sleep? Guess!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_wag",
+     "text": "It's me, Pip Puppy! Tomorrow is our big family day!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pillow_blue",
+     "x": 0.32,
+     "y": 0.55,
+     "scale": 0.9,
+     "move": {
+      "to": 0.52,
+      "to_y": 0.95,
+      "t": 1.2
+     }
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_wag",
+     "text": "Boing!",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_night",
+     "text": "Oh! Where did your pillow go?",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu_night",
+     "text": "Your tail wagged it off the bed! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4,
+     "glow": true
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "Hello, little ones. Let's get sleepy. Wiggle out the busy feelings, then a slow stretch."
+    },
+    {
+     "who": "moon",
+     "text": "Now snowflake breaths. In... and out. Whoooo.",
+     "pause": 2.4
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.28,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.42,
+     "y": 0.29,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.55,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.63,
+     "y": 0.28,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_wag",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Pip, look! Something fell asleep first. What could it be?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "snowflake",
+     "x": 0.15,
+     "y": 0.3,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.28,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.42,
+     "y": 0.29,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake_blue",
+     "x": 0.55,
+     "y": 0.36,
+     "scale": 0.8
+    },
+    {
+     "id": "snowflake",
+     "x": 0.63,
+     "y": 0.28,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_tailsleep",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_tailsleep",
+     "text": "Shh! My tail fell asleep first! Hee hee."
+    },
+    {
+     "who": "moon",
+     "text": "Now it's your turn, Pip. Goodnight!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_tailsleep",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.6
+    }
+   ]
+  }
+ ]
+}

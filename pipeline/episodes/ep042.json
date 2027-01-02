@@ -1,0 +1,949 @@
+{
+ "id": "ep042",
+ "title": "Pip Puppy's Snuggle Blanket Bedtime",
+ "thumbnail": {
+  "text": "Blanket Burrito?!",
+  "badge": "Bedtime Story",
+  "bg": "sleepover_room",
+  "cast": [
+   {
+    "id": "pip_burrito",
+    "mouth": 2,
+    "x": 0.62
+   },
+   {
+    "id": "mimi_socks",
+    "mouth": 2,
+    "x": 0.86,
+    "flip": true,
+    "scale": 0.85
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "sleepover_room",
+   "lead": 0.2,
+   "banner": "Pip Puppy's Snuggle Blanket Bedtime",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.78,
+     "y": 1.0,
+     "move": {
+      "to": 0.4,
+      "t": 3.0
+     }
+    },
+    {
+     "id": "blanket_lump",
+     "x": 0.78,
+     "y": 0.96,
+     "scale": 1.45,
+     "move": {
+      "to": 0.4,
+      "t": 3.0
+     }
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.88,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Look! A blanket is walking all by itself!",
+     "pause": 0.3
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Whose blanket is it? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey_pj",
+     "text": "I see two floppy brown ears!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.4,
+     "glow": true
+    },
+    {
+     "id": "patch_blanket",
+     "x": 0.63,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.88,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Surprise! It's me, Pip!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "And this is my new snuggle blanket!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "It's so soft, and so colourful!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.2
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.48,
+     "flip": true
+    },
+    {
+     "id": "patch_blanket",
+     "x": 0.7,
+     "y": 0.84,
+     "scale": 0.9
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.88,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Oh no. I forgot my blanket at home."
+    },
+    {
+     "who": "pip_pj",
+     "text": "Hmm. How can we help Mimi? Any ideas?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "I know! You can share my blanket, Mimi!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Really? Thank you, Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.45
+    },
+    {
+     "id": "patch_blanket",
+     "x": 0.63,
+     "y": 0.84,
+     "scale": 0.9,
+     "glow": true
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.88,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Let's spread it out. One big shake!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.14
+    },
+    {
+     "id": "pip_burrito",
+     "x": 0.45,
+     "glow": true
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.88,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_pj",
+     "text": "Pip? Where did you go?"
+    },
+    {
+     "who": "pip_burrito",
+     "text": "I'm in here! I'm a blanket burrito!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Hee hee! A puppy burrito!"
+    },
+    {
+     "who": "honey_pj",
+     "text": "Can you giggle like Mimi? Hee hee hee!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "pip_burrito",
+     "x": 0.45
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.7,
+     "flip": true
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.88,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's unroll you, little burrito."
+    },
+    {
+     "who": "mama",
+     "text": "Roll, roll, roll!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_burrito",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "mama",
+     "text": "Can you roll your arms with me? Roll, roll, roll!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "patch_blanket",
+     "x": 0.47,
+     "y": 0.7,
+     "scale": 1.25,
+     "glow": true
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "There! Pip's blanket has lots of patches."
+    },
+    {
+     "who": "honey_pj",
+     "text": "How many patches? Count with us!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "One, two, three, four, five, six!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Six patches! Can you show me six fingers?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.16
+    },
+    {
+     "id": "patch_red",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "What colour is this patch? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Red! With a little red heart."
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_socks",
+     "x": 0.16
+    },
+    {
+     "id": "patch_yellow",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 2.6,
+     "glow": true
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "And this one? What colour is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Yellow! With a twinkly yellow star."
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "honey_pj",
+     "x": 0.14
+    },
+    {
+     "id": "patch_blue",
+     "x": 0.38,
+     "y": 0.62,
+     "scale": 2.2
+    },
+    {
+     "id": "patch_green",
+     "x": 0.62,
+     "y": 0.62,
+     "scale": 2.2
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_pj",
+     "text": "Here are two more patches."
+    },
+    {
+     "who": "honey_pj",
+     "text": "Which patch has a sleepy moon? Point to it!",
+     "pause": 2.0
+    },
+    {
+     "who": "mimi_socks",
+     "text": "The blue one! And the green patch has a leaf."
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "honey_pj",
+     "x": 0.14
+    },
+    {
+     "id": "patch_blanket_glow_orange",
+     "x": 0.47,
+     "y": 0.7,
+     "scale": 1.25
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.74,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey_pj",
+     "text": "Look at the orange patch. What picture is on it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "A paw! Just like my paw!"
+    },
+    {
+     "who": "mama",
+     "text": "I sewed that patch just for you, Pip."
+    },
+    {
+     "who": "pip_pj",
+     "text": "Thank you, Mama Bunny! What do we say when someone is kind?",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_pj",
+     "text": "Thank you!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mimi_stretch",
+     "x": 0.36,
+     "glow": true
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_stretch",
+     "text": "Before bed, I do a kitten stretch. Stretch with me!"
+    },
+    {
+     "who": "mimi_stretch",
+     "text": "Paws up high. Stretch, stretch, stretch!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_pj",
+     "text": "Now a big, slow yawn. Ahhh.",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.2
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.46
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.66
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now some slow breaths, sleepy friends."
+    },
+    {
+     "who": "mama",
+     "text": "Breathe in slowly, like smelling a flower.",
+     "pause": 2.2
+    },
+    {
+     "who": "mama",
+     "text": "And breathe out, like blowing a dandelion.",
+     "pause": 2.2
+    },
+    {
+     "who": "mama",
+     "text": "One more time. In, and out.",
+     "pause": 2.6
+    },
+    {
+     "who": "mimi_socks",
+     "text": "I feel calm and cosy."
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.38,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "blanket_narrow",
+     "x": 0.38,
+     "y": 1.0,
+     "scale": 1.25
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.64
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Time to snuggle in! Come in, Mimi!"
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Brrr. My toes are peeking out!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Oh! The blanket only covers me."
+    },
+    {
+     "who": "pip_pj",
+     "text": "What can we do? Any ideas?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_room",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.14
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.41,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.59,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 1.0,
+     "scale": 1.25,
+     "glow": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "A blanket has a short side and a long side."
+    },
+    {
+     "who": "mama",
+     "text": "Let's turn it the long way!",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "flump",
+     "dur": 1.0
+    },
+    {
+     "who": "mimi_socks",
+     "text": "It fits! It covers both of us!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Is the blanket long or short now? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Long! Long enough to share!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_dark",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.41,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.59,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 1.0,
+     "scale": 1.25
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "moon",
+     "text": "Goodnight, sleepy friends. What a cosy blanket."
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Thank you for sharing, Pip."
+    },
+    {
+     "who": "pip_pj",
+     "text": "Sharing makes it extra warm!"
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_dark",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.41,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.59,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 1.0,
+     "scale": 1.25
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Let's sing our snuggle song!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Snuggle blanket, soft and snug,",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Wrap me up in a cosy hug!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Can you hug yourself? Hug!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Rock to the left, rock to the right,",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Pat, pat, pat, and say goodnight.",
+     "pause": 0.3
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Rock with us, side to side!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_dark",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.41,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.59,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 1.0,
+     "scale": 1.25,
+     "glow": true
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "mimi_socks",
+     "text": "Red heart, yellow star,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pj",
+     "text": "Blue moon shining near and far,",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Green leaf, pink flower bright,",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pj",
+     "text": "Orange paw says, goodnight!",
+     "pause": 0.4
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Can you name the colours with us?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "sleepover_dark",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.41,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "mimi_socks",
+     "x": 0.59,
+     "y": 0.8,
+     "scale": 0.85
+    },
+    {
+     "id": "blanket_wide",
+     "x": 0.5,
+     "y": 1.0,
+     "scale": 1.25
+    },
+    {
+     "id": "moon",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "One more time, soft and sleepy.",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_pj",
+     "text": "Snuggle blanket, soft and snug,",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi_socks",
+     "text": "Wrap me up in a cosy hug.",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy meets a new friend, Sammy Squirrel. Where did Sammy hide the nut?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Goodnight, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

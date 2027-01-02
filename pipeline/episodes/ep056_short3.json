@@ -1,0 +1,255 @@
+{
+ "id": "ep056_short3",
+ "title": "Brush, Hush, Click Song",
+ "thumbnail": {
+  "text": "Brush, Hush, Click!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "twinkle_room",
+  "cast": [
+   {
+    "id": "pip_pj_static",
+    "mouth": 2,
+    "x": 0.36
+   },
+   {
+    "id": "lulu_night",
+    "flip": true,
+    "x": 0.76
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_room",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Brush, brush, brush! Who wants to sing our bedtime song?",
+     "pause": 1.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Do the actions with us! Ready?"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room",
+   "cast": [
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "brush",
+     "dur": 1.2
+    },
+    {
+     "who": "pip_pj",
+     "text": "Pajamas on, and brush, brush, brush,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "A little story, hush, hush, hush.",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Brush your teeth with your finger! Now, finger on your lips. Shh!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room2",
+   "cast": [
+    {
+     "id": "tlights2",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "click",
+     "dur": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Twinkle lights, click, one by one,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Goodnight, goodnight, the day is done.",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Twinkle your fingers like the lights, then close them. Click!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "tlights0",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "moon",
+     "text": "One more time, nice and soft!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Pajamas on, and brush, brush, brush,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "A little story, hush, hush, hush.",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Twinkle lights, click, one by one,",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Goodnight, goodnight, the day is done.",
+     "pause": 0.6
+    },
+    {
+     "who": "moon",
+     "text": "Now a big yawn, and a slow, sleepy breath.",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "tlights0",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    },
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

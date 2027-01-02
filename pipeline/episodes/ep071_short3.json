@@ -1,0 +1,232 @@
+{
+ "id": "ep071_short3",
+ "title": "Jump Like Pip Puppy! Hello New Year Song",
+ "thumbnail": {
+  "text": "Jump, Jump, Jump!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "snowy_garden",
+  "cast": [
+   {
+    "id": "pip_cosy",
+    "mouth": 2
+   },
+   {
+    "id": "lulu_winter",
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85,
+     "hop": 0.035,
+     "hop_t": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true,
+     "hop": 0.035,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Jump, jump! Can you jump like Pip?",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three! Hello, new year!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 1.0
+    }
+   ],
+   "lead": 0.2,
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Sing with us! Pull your arms apart like curtains."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Swish, swish, open the curtains wide!",
+     "pause": 1.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_flipper",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flipper",
+     "text": "Reach up high! Stretch up high, the sun's outside!",
+     "pause": 1.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Hug yourself! Give a hug, a great big squeeze!",
+     "pause": 1.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85,
+     "hop": 0.035,
+     "hop_t": 0.6
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true,
+     "hop": 0.035,
+     "hop_t": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Now jump! Jump, jump, one, two, three!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "sfx": "boing",
+     "text": "",
+     "dur": 0.8,
+     "pause": 1.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_flipper",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Wave your paws! Hello, new day! Hello, new year!"
+    },
+    {
+     "who": "pip_flipper",
+     "text": "Wave hello, the new year's here!",
+     "pause": 1.6
+    }
+   ],
+   "snow": true,
+   "rainbow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.28,
+     "scale": 0.85
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.7,
+     "scale": 0.85,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8,
+   "snow": true
+  }
+ ]
+}

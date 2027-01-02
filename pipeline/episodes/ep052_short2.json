@@ -1,0 +1,250 @@
+{
+ "id": "ep052_short2",
+ "title": "Fast or Slow? Shake the Bells with Lulu Lamb!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Fast or Slow?",
+  "badge": "Learn Fast & Slow",
+  "bg": "band_room",
+  "cast": [
+   {
+    "id": "lulu_jingle",
+    "mouth": 2
+   },
+   {
+    "id": "dotty_shaker",
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "band_room",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "lulu_jingle",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_jingle",
+     "text": "Fast or slow? Listen to my bells!",
+     "pause": 0.1
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "jingle... jingle...",
+     "pause": 0.2,
+     "sfx": "bell_slow",
+     "dur": 2.5
+    },
+    {
+     "who": "pip_drum",
+     "text": "Was that fast or slow? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Slow!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_jingle",
+     "x": 0.3,
+     "scale": 0.72,
+     "glow": true
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_jingle",
+     "text": "Jingle-jingle-jingle!",
+     "pause": 0.2,
+     "sfx": "bell_fast",
+     "dur": 1.6
+    },
+    {
+     "who": "pip_drum",
+     "text": "And that one? Fast or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_jingle",
+     "text": "Fast! Super fast!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_drumfast",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_bells",
+     "text": "Shake your hands with us. Slow... slow...",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_drumfast",
+     "text": "Now fast, fast, fast!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_drumfast",
+     "text": "Bang-bang-bang!",
+     "pause": 0.2,
+     "sfx": "drum_fast",
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "lulu_bells",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.72,
+     "scale": 0.72,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_shaker",
+     "text": "Chk-chk!",
+     "pause": 0.2,
+     "sfx": "shake",
+     "dur": 1.2
+    },
+    {
+     "who": "dotty_shaker",
+     "text": "Quack! I made a shaker! What colour is the lid? Can you say it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_bells",
+     "text": "Green! A green shaker!"
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.13,
+     "scale": 0.5
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.37,
+     "scale": 0.5
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.63,
+     "scale": 0.5
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.87,
+     "scale": 0.55,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "How many friends are in the band? Count with us!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_bells",
+     "text": "One, two, three, four!",
+     "pause": 1.4
+    },
+    {
+     "who": "pip_drum",
+     "text": "Four friends!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "band_room",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "honey",
+     "x": 0.13,
+     "scale": 0.5,
+     "glow": true
+    },
+    {
+     "id": "lulu_bells",
+     "x": 0.37,
+     "scale": 0.5,
+     "glow": true
+    },
+    {
+     "id": "pip_drum",
+     "x": 0.63,
+     "scale": 0.5,
+     "glow": true
+    },
+    {
+     "id": "dotty_shaker",
+     "x": 0.87,
+     "scale": 0.55,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

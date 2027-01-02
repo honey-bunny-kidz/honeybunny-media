@@ -1,0 +1,219 @@
+{
+ "id": "ep068_short",
+ "title": "Crunch! Who's Munching? It's Pip Puppy!",
+ "thumbnail": {
+  "text": "Who's Munching?",
+  "badge": "Kids Story",
+  "bg": "breakfast_kitchen",
+  "cast": [
+   {
+    "id": "pip_crumbs",
+    "mouth": 2
+   },
+   {
+    "id": "toast_quarters",
+    "scale": 1.9,
+    "y": 0.7,
+    "x": 0.72
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_crumbs",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "sfx": "crunch",
+     "text": "Crunch, crunch!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Crunch, crunch! Who is munching all the toast? Guess!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_crumbs",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Here's a clue. He has floppy brown ears and a blue collar!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_crumbs",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_crumbs",
+     "x": 0.2,
+     "scale": 0.62,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_crumbs",
+     "text": "It's me, Pip Puppy! Crunch, crunch, yum!"
+    },
+    {
+     "who": "lulu",
+     "text": "Pip! What's all over your face?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A toast crumb beard! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_quarters",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_toast",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_toast",
+     "text": "Can you munch like me? Munch, munch, crunch!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip_toast",
+     "sfx": "crunch",
+     "text": "",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Little bites, Pip! Chew, chew, then swallow."
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "napkin_yellow",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.4
+    },
+    {
+     "id": "pip_napkin",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now, wipe your mouth! Wipe, wipe, wipe!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip",
+     "text": "Bye bye, crumbs! Thank you for my breakfast!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_crumbs",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.83,
+     "scale": 0.62
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

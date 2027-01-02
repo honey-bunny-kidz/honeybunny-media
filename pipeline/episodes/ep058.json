@@ -1,0 +1,771 @@
+{
+ "id": "ep058",
+ "title": "Pip Puppy and Lulu's Get-Dressed-for-Snow Song",
+ "thumbnail": {
+  "text": "Mittens on Ears?!",
+  "badge": "Learn Pairs",
+  "bg": "boot_room",
+  "cast": [
+   {
+    "id": "pip_mitears",
+    "mouth": 2,
+    "x": 0.58
+   },
+   {
+    "id": "lulu_winter",
+    "flip": true,
+    "x": 0.85,
+    "scale": 0.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "boot_room",
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Get-Dressed-for-Snow Song",
+   "cast": [
+    {
+     "id": "mitt_basket_tipped",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_mitears",
+     "x": 0.2
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_mitears",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu",
+     "text": "Flop! Who's wearing mittens on his ears? Can you guess?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_mitears",
+     "text": "It's me, Pip! Hee hee! Look, warm floppy ears!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "mitt_basket_tipped",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_mitears",
+     "x": 0.2
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Oh, Pip! The mitten basket tipped over, and we want to play in the snow!"
+    },
+    {
+     "who": "lulu",
+     "text": "But all the mittens are mixed up! Can we find the pairs?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "mitt_basket_tipped",
+     "x": 0.5,
+     "y": 0.95,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_mitears",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.62
+    },
+    {
+     "id": "lulu",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Pip, mittens don't go on ears. Where do mittens go? Show me!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_mitears",
+     "text": "On our paws! Silly me!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "mittpair_red",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.7,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "mama",
+     "text": "Let's play a matching game. A pair is two that are the same."
+    },
+    {
+     "who": "lulu",
+     "text": "Look! Two red mittens with pink hearts. Are they the same?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! The same! That's a pair. They're mine!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "mittpair_odd",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.7
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "A blue mitten and a green mitten. Are they the same, or different?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Different! Blue and green don't match. Not a pair!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "mittpair_green",
+     "x": 0.4,
+     "y": 0.62,
+     "scale": 1.3
+    },
+    {
+     "id": "mittpair_pink",
+     "x": 0.6,
+     "y": 0.62,
+     "scale": 1.3
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Two mittens with white dots. What colour are they?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Pink! Pink polka dots. Another pair!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.12
+    },
+    {
+     "id": "mittpair_red",
+     "x": 0.3,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "mittpair_yellow",
+     "x": 0.4,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "mittpair_blue",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "mittpair_green",
+     "x": 0.6,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "mittpair_pink",
+     "x": 0.7,
+     "y": 0.62,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu",
+     "x": 0.88
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look at all the pairs we found! How many pairs? Count with us!",
+     "pause": 2.2
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four, five! Five pairs of mittens!"
+    },
+    {
+     "who": "lulu",
+     "text": "Hooray! Show me five fingers!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "mitt_purple",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.8,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.6
+    },
+    {
+     "who": "lulu",
+     "text": "Wait! One mitten is all alone. A purple one with a snowflake."
+    },
+    {
+     "who": "pip",
+     "text": "Where is the other purple mitten? Can you see it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now let's get dressed for the snow. We go in order, like a song!"
+    },
+    {
+     "who": "mama",
+     "text": "Hat, scarf, mittens, boots! What goes on first?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "The hat!"
+    },
+    {
+     "who": "lulu",
+     "text": "Hat on my head, pull it down, down, down!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hatmitt",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_hat",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hatmitt",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_d_hatmitt",
+     "text": "Hmm. My hat feels bumpy! Something is on my head!"
+    },
+    {
+     "who": "lulu_hat",
+     "text": "Pip, something purple is peeking out. What is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "It's the other purple mitten! It was hiding in your hat!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hat",
+     "x": 0.2
+    },
+    {
+     "id": "mittpair_purple",
+     "x": 0.36,
+     "y": 0.62,
+     "scale": 1.4,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.55
+    },
+    {
+     "id": "lulu_hat",
+     "x": 0.84
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hat",
+     "text": "Now it has a partner! Whose purple mittens are they?",
+     "pause": 1.6
+    },
+    {
+     "who": "mama",
+     "text": "They're mine! Thank you, Pip! Now I can come and play too!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hs",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_hs",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Hat is on. What goes on next?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_hs",
+     "text": "The scarf!"
+    },
+    {
+     "who": "pip_d_hs",
+     "text": "Scarf round my neck, round and round and round! Turn around with us!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hs",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_mitear",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_hs",
+     "text": "Next come the mittens!"
+    },
+    {
+     "who": "lulu_mitear",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "boing",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_mitear",
+     "text": "Oops! Where did my mitten go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_d_hs",
+     "text": "Hee hee! It's on your ear, Lulu! Just like me!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hsm",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_hsm",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_hsm",
+     "text": "Mittens on my paws, wiggle, wiggle, wiggle!"
+    },
+    {
+     "who": "mama",
+     "text": "Wiggle your fingers with us! How many fingers on two hands? Let's count.",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_d_hsm",
+     "text": "One, two, three, four, five, six, seven, eight, nine, ten! Ten warm fingers!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_hsm",
+     "x": 0.2
+    },
+    {
+     "id": "boots_red",
+     "x": 0.42,
+     "y": 0.62,
+     "scale": 1.5
+    },
+    {
+     "id": "boots_green",
+     "x": 0.58,
+     "y": 0.62,
+     "scale": 1.5
+    },
+    {
+     "id": "lulu_hsm",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And last of all? What goes on our feet?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_d_hsm",
+     "text": "Boots! My red boots!"
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_all",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_all",
+     "text": "Boots on my feet, stomp, stomp, stomp!"
+    },
+    {
+     "who": "pip_d_all",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "stomp",
+     "dur": 1.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Stomp your feet with us! Three big stomps!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "boot_room",
+   "cast": [
+    {
+     "id": "pip_d_all",
+     "x": 0.2
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Let's sing our get-dressed song! Do the moves with us!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip_d_all",
+     "text": "Hat on my head, pull it down, down, down!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Scarf round my neck, round and round and round!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_d_all",
+     "text": "Mittens on my paws, wiggle, wiggle, wiggle!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Boots on my feet, stomp, stomp, stomp!",
+     "pause": 0.2
+    },
+    {
+     "who": "mama",
+     "text": "Let's go and play in the snow!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "cast": [
+    {
+     "id": "pip_d_all",
+     "x": 0.3
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_all",
+     "text": "",
+     "pause": 0.2,
+     "sfx": "crunch",
+     "dur": 1.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Why do we wear mittens in the snow? What do you think?",
+     "pause": 2.0
+    },
+    {
+     "who": "mama",
+     "text": "To keep our hands warm! And hats keep our ears warm too."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "snow": true,
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_d_all",
+     "x": 0.3
+    },
+    {
+     "id": "mama",
+     "x": 0.5
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_d_all",
+     "text": "Sing it once more, and do the moves with us!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hat on my head, pull it down, down, down!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_d_all",
+     "text": "Scarf round my neck, round and round and round!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Mittens on my paws, wiggle, wiggle, wiggle!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_d_all",
+     "text": "Boots on my feet, stomp, stomp, stomp!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Lulu Lamb and Pip march in the Winter Wiggle Parade. March, jingle, twirl and freeze!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

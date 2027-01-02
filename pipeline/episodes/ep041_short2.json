@@ -1,0 +1,279 @@
+{
+ "id": "ep041_short2",
+ "title": "How Many Jingle Bells? Count with Lulu Lamb!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "How Many Bells?",
+  "badge": "Learn Colours",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "lulu_winter",
+    "mouth": 2,
+    "x": 0.32
+   },
+   {
+    "id": "jbell_yellow",
+    "x": 0.77,
+    "y": 0.62,
+    "scale": 1.9
+   },
+   {
+    "id": "jbell_red",
+    "x": 0.77,
+    "y": 0.79,
+    "scale": 1.9
+   },
+   {
+    "id": "jbell_blue",
+    "x": 0.77,
+    "y": 0.96,
+    "scale": 1.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.15,
+     "scale": 0.63
+    },
+    {
+     "id": "jbell_yellow",
+     "x": 0.31,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "jbell_red",
+     "x": 0.405,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "jbell_blue",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "jbell_green",
+     "x": 0.595,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "jbell_pink",
+     "x": 0.69,
+     "y": 0.62,
+     "scale": 0.8
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.86,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "How many jingle bells? Count with me!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four, five!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Five bells! Can you show me five fingers?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.15,
+     "scale": 0.63
+    },
+    {
+     "id": "jbell_red_ring",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.9,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.86,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What colour is this bell? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Red! Red like my hat!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.15,
+     "scale": 0.63
+    },
+    {
+     "id": "jbell_blue_ring",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.9,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.86,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 0.8
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And this one? What colour?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Blue! Blue like my scarf!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.15,
+     "scale": 0.63
+    },
+    {
+     "id": "jbell_green_ring",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.9,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.86,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "And this one?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Green! Green like a pine tree!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "lulu_winter",
+     "x": 0.15,
+     "scale": 0.63
+    },
+    {
+     "id": "bell_ribbon",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.0,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.86,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Five bells on a ribbon, for our cardboard sleigh!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Jingle, jingle!",
+     "pause": 0.3,
+     "sfx": "bell",
+     "dur": 1.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

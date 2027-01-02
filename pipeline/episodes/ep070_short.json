@@ -1,0 +1,281 @@
+{
+ "id": "ep070_short",
+ "title": "Who Wants to Stay Up Late? Pip Puppy!",
+ "thumbnail": {
+  "text": "Who's Yawning?",
+  "badge": "Bedtime Story",
+  "bg": "twinkle_room5",
+  "cast": [
+   {
+    "id": "pip_yawn",
+    "mouth": 2,
+    "x": 0.66,
+    "scale": 0.95
+   },
+   {
+    "id": "ollie",
+    "x": 0.3,
+    "scale": 0.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.22,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.62,
+     "scale": 0.72
+    },
+    {
+     "id": "ybook_shut",
+     "x": 0.62,
+     "y": 0.745,
+     "scale": 2.25
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Yaaawn!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Who is hiding behind the book? Who wants to stay up late? Guess!",
+     "pause": 2.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "I see floppy brown ears!",
+     "pause": 1.4
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_yawn",
+     "x": 0.7,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_yawn",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_yawn",
+     "text": "It's me, Pip! Tonight the old year says goodbye. I want to stay up and say hello to the new year!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "But Pip, you're yawning!"
+    },
+    {
+     "who": "pip_yawn",
+     "text": "I'm not sleepy! Yaaawn!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "If we all go to sleep, who will say hello to the new year?"
+    },
+    {
+     "who": "ollie",
+     "sfx": "owl",
+     "text": "Hoo hoo!",
+     "dur": 1.2,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Who says hoo hoo at night?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "ollie",
+     "x": 0.2,
+     "y": 0.4,
+     "scale": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": false
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": false
+    }
+   ],
+   "lines": [
+    {
+     "who": "ollie",
+     "text": "It's me, Ollie Owl! Owls are awake at night. I'll say hello for you!"
+    },
+    {
+     "who": "moon",
+     "text": "The new year comes quietly in the night. When you wake up, it will be here."
+    },
+    {
+     "who": "pip_pj",
+     "text": "In the morning? Okay! Thank you, Ollie! Goodnight, old year!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights0",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "ollie",
+     "x": 0.2,
+     "y": 0.4,
+     "scale": 0.36
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "click",
+     "text": "",
+     "dur": 0.6,
+     "pause": 0.3
+    },
+    {
+     "who": "moon",
+     "text": "Sweet dreams, little ones.",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

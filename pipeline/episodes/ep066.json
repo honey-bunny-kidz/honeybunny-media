@@ -1,0 +1,1768 @@
+{
+ "id": "ep066",
+ "title": "Can Pip Puppy Waddle Like Penny Penguin?",
+ "thumbnail": {
+  "text": "Waddle Like Me?!",
+  "badge": "Learn Penguin Facts",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "penny_waddle",
+    "mouth": 2
+   },
+   {
+    "id": "pip_waddle",
+    "mouth": 2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.92,
+     "move": {
+      "to": 0.62,
+      "t": 3.0,
+      "delay": 0.1
+     },
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "sfx": "crunch",
+     "text": "Waddle, waddle!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "penny_waddle",
+     "text": "Waddle, waddle! Can you waddle like me, Penny Penguin? Side to side!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wow! Who is that? She walks so wiggly!"
+    }
+   ],
+   "banner": "Can Pip Puppy Waddle Like Penny Penguin?",
+   "lead": 0.2
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.44
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Hello! I'm Penny Penguin. I'm visiting from a far away icy place."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Hello, Penny! I'm Pip Puppy, and this is Lulu Lamb."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Penny, can you teach us to be penguins? I want to waddle too!"
+    },
+    {
+     "who": "penny",
+     "text": "Yes! Penguins waddle, slide and huddle. Let's try!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.36,
+     "tilt": 9
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.6
+    },
+    {
+     "id": "penny",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_waddle",
+     "text": "Waddle, waddle... whoa! Whoa! Wobble, wobble!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.36,
+     "y": 1.06
+    },
+    {
+     "id": "snowdrift",
+     "x": 0.36,
+     "y": 1.0,
+     "scale": 0.95
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.6
+    },
+    {
+     "id": "penny",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "snowdrift",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.1,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Oh! Where did Pip go? Can you see him?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_penguinhat",
+     "x": 0.36,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.6
+    },
+    {
+     "id": "penny",
+     "x": 0.78,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_penguinhat",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_penguinhat",
+     "text": "Here I am! I wobbled right into the snow!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hee hee! You have a big snow hat, Pip!"
+    },
+    {
+     "who": "penny",
+     "text": "Silly Pip! Let's learn the penguin waddle, step by step."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.42
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.66,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Penguins have short little legs. So we take tiny steps, and sway side to side."
+    },
+    {
+     "who": "penny_waddle",
+     "text": "Can you sway side to side? Left... and right!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Left and right! Sway, sway!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "prints_duck",
+     "x": 0.56,
+     "y": 0.845,
+     "scale": 1.15
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.36
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.82,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Look at my footprints in the snow! Let's count my waddle steps."
+    },
+    {
+     "who": "penny_waddle",
+     "text": "How many little footprints can you see?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "One, two, three, four! Four tiny waddle steps!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "prints_paw",
+     "x": 0.42,
+     "y": 0.845,
+     "scale": 1.1
+    },
+    {
+     "id": "prints_duck",
+     "x": 0.66,
+     "y": 0.845,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.18
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.3
+    },
+    {
+     "id": "penny",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Look! Two kinds of footprints! Round ones and pointy ones."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Which footprints are Pip's? The round ones, or the pointy ones?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "The round paw prints are mine! And the pointy prints are Penny's."
+    },
+    {
+     "who": "penny",
+     "text": "Penguin feet have three long toes. Pointy, pointy, pointy!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.3,
+     "tilt": -7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.48
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.7,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Here's a secret! Hold your arms out, like my flippers, to help you balance."
+    },
+    {
+     "who": "pip_waddle",
+     "text": "Arms out. Tiny steps. Sway, sway... I'm waddling! I'm not falling!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you waddle with your arms out too? Waddle, waddle!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.36
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.88,
+     "flip": true,
+     "move": {
+      "to": 0.66,
+      "t": 4.5,
+      "delay": 0.2
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Now watch me. Waaaddle... slooow... waaaddle."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Is Penny waddling fast, or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Slow! Like a sleepy penguin!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.36
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.6,
+     "flip": true,
+     "move": {
+      "to": 0.86,
+      "t": 1.4,
+      "delay": 0.2
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "sfx": "crunch",
+     "text": "Waddle-waddle-waddle!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And now? Is Penny fast, or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Fast! Zoom, zoom! Can you waddle fast too?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "penny",
+     "x": 0.16,
+     "hill": true,
+     "tilt": 0
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.95,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Up on the snowy hill..."
+    },
+    {
+     "who": "penny",
+     "text": "On snow and ice, penguins don't always waddle. We slide on our tummies! It's faster!"
+    },
+    {
+     "who": "mama",
+     "text": "A tummy slide! Let's watch Penny from down here."
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "penny_lie",
+     "x": 0.17,
+     "hill": true,
+     "scale": 0.9
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.95,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_lie",
+     "text": "Tummy down, flippers back. Ready?"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Let's count down for Penny! Three, two, one...",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "penny_slide",
+     "x": 0.17,
+     "scale": 0.9,
+     "move": {
+      "to": 0.6,
+      "t": 2.6,
+      "delay": 0.1,
+      "hill": true,
+      "ease": "in"
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.95,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_slide",
+     "sfx": "wind",
+     "text": "Wheee!",
+     "dur": 1.6,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Wow! Penny zoomed down on her tummy!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Did Penny slide up the hill, or down the hill?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "Down the hill! Wheee! Down is the slidey way!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "penny",
+     "x": 0.6,
+     "hill": true,
+     "tilt": 0
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.78,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.92,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.47,
+     "flip": true,
+     "hill": true,
+     "tilt": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "My turn! Can I slide on my tummy too?"
+    },
+    {
+     "who": "mama",
+     "text": "Tummy slides are for penguins, Pip. Puppies slide sitting down on a sled, with a grown-up watching."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Okay, Mama! Sit on the sled, and hold on tight!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_sled",
+     "x": 0.12,
+     "hill": true,
+     "scale": 0.9
+    },
+    {
+     "id": "penny",
+     "x": 0.8,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.95,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sled",
+     "text": "I'm sitting down. I'm holding on. Mama is watching!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Count down for Pip! Three, two, one...",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_sled_fast",
+     "x": 0.12,
+     "scale": 0.9,
+     "move": {
+      "to": 0.7,
+      "t": 2.8,
+      "delay": 0.1,
+      "hill": true,
+      "ease": "in"
+     }
+    },
+    {
+     "id": "penny",
+     "x": 0.8,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.95,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sled_fast",
+     "sfx": "wind",
+     "text": "Wheee!",
+     "dur": 1.7,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_sled_fast",
+     "text": "Whoosh! That was fun!"
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_sled",
+     "x": 0.62,
+     "hill": true,
+     "scale": 0.9
+    },
+    {
+     "id": "penny",
+     "x": 0.8,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.93,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Who was faster? Penny on her tummy, or Pip on his sled?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "Penny! My smooth tummy is super slidey on the snow."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Tummies are fast! Sleds are fast too!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.44
+    },
+    {
+     "id": "penny",
+     "x": 0.68,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Penny, penguins are birds. Birds have wings!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "So... can penguins fly? What do you think?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "No! Penguins can't fly. Our wings are flippers. We use them to swim in the sea!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.44
+    },
+    {
+     "id": "penny_flap",
+     "x": 0.68,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_flap",
+     "text": "Flap, flap! Can you flap your flippers? Let's count five flaps!"
+    },
+    {
+     "who": "penny_flap",
+     "sfx": "flap",
+     "text": "",
+     "dur": 1.3,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four, five! Five flaps!",
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_flipper",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.48
+    },
+    {
+     "id": "penny",
+     "x": 0.7,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flipper",
+     "sfx": "flap",
+     "text": "Flap, flap, flap!",
+     "dur": 1.5,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_flipper",
+     "text": "Flap, flap, flap! Am I flying yet?"
+    },
+    {
+     "who": "pip_flipper",
+     "sfx": "boing",
+     "text": "Boing!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hee hee! Your feet are still on the snow, Pip!"
+    },
+    {
+     "who": "pip_flipper",
+     "text": "Oh! Puppies can't fly either. But flapping is fun!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.4
+    },
+    {
+     "id": "penny_flap",
+     "x": 0.66,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "In the water, I zoom like a fish. My flippers go flap, flap, under the water!"
+    },
+    {
+     "who": "penny",
+     "text": "Can you make swimming flippers with your arms? Zoom, zoom!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Zoom, zoom! I'm a swimming puppy penguin!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.4
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "flip": true,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Penny, your feathers are so pretty! Let's play a colour game."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "What colour is Penny's tummy?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "White! Like the snow!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.4
+    },
+    {
+     "id": "penny",
+     "x": 0.66,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "And what colour are Penny's feet and her beak?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "Orange! Orange feet, and an orange beak."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And what colour is the bow on her head?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "Pink! My favourite!"
+    }
+   ]
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.22
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.36
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "sfx": "wind",
+     "text": "Whoooo!",
+     "dur": 2.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Brrr! The wind is so chilly!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "My ears are cold! Brrr!"
+    },
+    {
+     "who": "penny",
+     "text": "When penguins feel cold, we huddle! We snuggle close together, to share our warmth."
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "penny",
+     "x": 0.5,
+     "glow": true
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.33
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Let's make a huddle! I'll start. Here's one penguin."
+    },
+    {
+     "who": "penny",
+     "text": "Who will come and snuggle next? Let's count the friends in our huddle!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "move": {
+      "to": 0.4,
+      "t": 1.6,
+      "delay": 0.2
+     }
+    },
+    {
+     "id": "penny",
+     "x": 0.53
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.6,
+     "move": {
+      "to": 0.66,
+      "t": 1.6,
+      "delay": 1.6
+     }
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Me! Snuggle, snuggle!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "And me! Snuggle in!"
+    },
+    {
+     "who": "penny",
+     "text": "One, two, three!",
+     "pause": 0.6
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true,
+     "move": {
+      "to": 0.64,
+      "t": 1.6,
+      "delay": 0.2
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.36
+    },
+    {
+     "id": "penny",
+     "x": 0.48
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.58
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Room for one more? Here comes Mama!"
+    },
+    {
+     "who": "penny",
+     "text": "How many friends are in our huddle now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One, two, three, four! Four friends, all warm and snuggly!",
+     "pause": 0.8
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "penny",
+     "x": 0.34
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.47,
+     "glow": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.59
+    },
+    {
+     "id": "mama",
+     "x": 0.71,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Here's a penguin secret. The middle of the huddle is the warmest spot."
+    },
+    {
+     "who": "penny",
+     "text": "So penguins take turns! Pip, it's your turn in the middle."
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Ooh, it's so warm in here!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Who should have the next turn in the middle?",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.47,
+     "glow": true
+    },
+    {
+     "id": "penny",
+     "x": 0.59,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.71,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Lulu's turn! Swap, swap!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Thank you, Pip! Taking turns is kind."
+    },
+    {
+     "who": "mama",
+     "text": "Who is the biggest in our huddle? And who is the smallest?",
+     "pause": 2.0
+    },
+    {
+     "who": "penny",
+     "text": "Mama is the biggest! And I'm the smallest penguin!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.34
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.47
+    },
+    {
+     "id": "penny",
+     "x": 0.59,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.71,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now, give yourself a big warm hug, just like a huddle."
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Can you hug yourself tight? Squeeze, squeeze!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Huddle, huddle, warm and snug!"
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.46
+    },
+    {
+     "id": "penny",
+     "x": 0.68,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Penny, you taught us penguin moves. Can I teach you a puppy move?"
+    },
+    {
+     "who": "penny",
+     "text": "Yes, please! What do puppies do?"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Puppies wag their tails when they're happy! Wag, wag, wag!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.46
+    },
+    {
+     "id": "penny_wiggle",
+     "x": 0.68,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.86,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_wiggle",
+     "sfx": "boing",
+     "text": "Wiggle, wiggle!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "penny_wiggle",
+     "text": "Wag, wag... oh! My tail is so tiny! I'll wiggle my whole body instead!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Hee hee! That's a penguin wag!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Can you wiggle your whole body like Penny?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.2,
+     "move": {
+      "to": 0.36,
+      "t": 5.0,
+      "delay": 0.2
+     }
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.06,
+     "move": {
+      "to": 0.22,
+      "t": 5.0,
+      "delay": 0.2
+     }
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.36,
+     "move": {
+      "to": 0.52,
+      "t": 5.0,
+      "delay": 0.2
+     }
+    },
+    {
+     "id": "mama",
+     "x": 0.58,
+     "move": {
+      "to": 0.74,
+      "t": 5.0,
+      "delay": 0.2
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Everyone moves in their own special way. Puppies wag, lambs hop, and penguins waddle!"
+    },
+    {
+     "who": "penny",
+     "text": "Let's do a waddle parade! Follow me!"
+    },
+    {
+     "who": "penny_waddle",
+     "sfx": "crunch",
+     "text": "Waddle, waddle, waddle!",
+     "dur": 1.6,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Look! Even Mama is waddling! Hee hee!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.42
+    },
+    {
+     "id": "penny",
+     "x": 0.62,
+     "flip": true,
+     "glow": true
+    },
+    {
+     "id": "mama",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Thank you, friends! I made a song about penguin moves. The Waddle, Slide, Huddle Song!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Teach us, Penny! One line at a time."
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.28,
+     "tilt": 7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.46
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.66,
+     "flip": true,
+     "tilt": -7
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Line one. Waddle, waddle, side to side!"
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Your turn! Sway and sing: Waddle, waddle, side to side!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_flipper",
+     "x": 0.28
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.46
+    },
+    {
+     "id": "penny_flap",
+     "x": 0.68,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_flap",
+     "text": "Line two. Flap your flippers, open wide!"
+    },
+    {
+     "who": "penny_flap",
+     "sfx": "flap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Flap with us! Flap your flippers, open wide!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "penny_slide",
+     "x": 0.17,
+     "scale": 0.9,
+     "move": {
+      "to": 0.6,
+      "t": 2.4,
+      "delay": 0.3,
+      "hill": true,
+      "ease": "in"
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.84,
+     "flip": true
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.95,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_slide",
+     "text": "Line three. Tummy down and slide, slide, slide! Wheee!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Sing it and swim your arms! Tummy down and slide, slide, slide! Wheee!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.36
+    },
+    {
+     "id": "penny",
+     "x": 0.48
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.58
+    },
+    {
+     "id": "mama",
+     "x": 0.7,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Line four. Huddle up, we're warm inside!"
+    },
+    {
+     "who": "mama",
+     "text": "Hug yourself and sing: Huddle up, we're warm inside!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.26
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.42
+    },
+    {
+     "id": "penny_flap",
+     "x": 0.62,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_flap",
+     "text": "And the last line. Waddle, slide, huddle, hooray!"
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Clap and shout it! Waddle, slide, huddle, hooray!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.26,
+     "tilt": 7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.42
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.62,
+     "flip": true,
+     "tilt": -7
+    },
+    {
+     "id": "mama",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Now let's sing it all together, with the actions!"
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "penny_waddle",
+     "text": "Waddle, waddle, side to side! Flap your flippers, open wide!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_flipper",
+     "x": 0.26
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.42
+    },
+    {
+     "id": "penny_flap",
+     "x": 0.62,
+     "flip": true
+    },
+    {
+     "id": "mama",
+     "x": 0.84,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_flipper",
+     "text": "Tummy down and slide, slide, slide! Wheee! Huddle up, we're warm inside!",
+     "pause": 0.3
+    },
+    {
+     "who": "penny_flap",
+     "text": "Waddle, slide, huddle, hooray!",
+     "pause": 0.3
+    },
+    {
+     "who": "mama",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.32,
+     "tilt": 7
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.46
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.62,
+     "flip": true,
+     "tilt": -7
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "One more time! Waddle, waddle! Can you waddle like me?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_waddle",
+     "text": "Waddle, slide, huddle, hooray!",
+     "pause": 0.3
+    },
+    {
+     "who": "narrator",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "penny",
+     "text": "Thank you for being my friends. I'll visit again soon!"
+    }
+   ]
+  },
+  {
+   "bg": "winter_evening",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.32
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.46
+    },
+    {
+     "id": "penny",
+     "x": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip Puppy's Pajama Muddle Bedtime! Flop! Whose pajamas are on his head?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 1.0
+  }
+ ]
+}

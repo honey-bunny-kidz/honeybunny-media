@@ -1,0 +1,263 @@
+{
+ "id": "ep067_short3",
+ "title": "Pop! Sing the Pajama Song with Pip Puppy!",
+ "thumbnail": {
+  "text": "Pop! Sing Along!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "twinkle_floor3",
+  "cast": [
+   {
+    "id": "pip_socks",
+    "mouth": 2,
+    "x": 0.68,
+    "scale": 0.85
+   },
+   {
+    "id": "lulu_night",
+    "x": 0.3,
+    "scale": 0.75
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Pop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.4
+    },
+    {
+     "who": "pip_pj",
+     "text": "Can you pop your head up like Pip? Pop!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Let's sing the Pajama Song and do the moves!"
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "pj_top5",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Pop! Head through the top!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Wiggle, wiggle, arms go in!"
+    },
+    {
+     "who": "pip_pj",
+     "text": "Wiggle your arms! Wiggle, wiggle!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "pj_top_glow",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Button, button, one to five!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "Tap your tummy! One, two, three, four, five!",
+     "pause": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.7,
+     "scale": 0.72
+    },
+    {
+     "id": "pj_bottoms",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Step, step, bottoms on!"
+    },
+    {
+     "who": "pip_socks",
+     "text": "Socks on toes, wiggle, wiggle!"
+    },
+    {
+     "who": "pip_socks",
+     "text": "Wiggle your toes like a puppy!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights4",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_socks",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_socks",
+     "text": "Top, bottoms, socks, snuggle in!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "Give yourself a big hug! Snuggle in!",
+     "pause": 1.2
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

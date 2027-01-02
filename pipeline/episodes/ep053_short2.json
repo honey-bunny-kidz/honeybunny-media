@@ -1,0 +1,228 @@
+{
+ "id": "ep053_short2",
+ "title": "Twinkle! Count the Snowflakes with Lulu Lamb",
+ "vertical": true,
+ "thumbnail": {
+  "text": "How Many Flakes?",
+  "badge": "Learn Counting",
+  "bg": "night",
+  "cast": [
+   {
+    "id": "lulu_night",
+    "mouth": 2,
+    "x": 0.32
+   },
+   {
+    "id": "globe_big5",
+    "scale": 3.6,
+    "x": 0.7,
+    "y": 0.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "thanks_nook",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_big1",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Twinkle! Big snowflakes in Pip's snow globe! Count with me. One!"
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_big3",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Two, three!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "More are coming! How many now?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_big5",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "twinkle",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "One, two, three, four, five!",
+     "pause": 0.6
+    },
+    {
+     "who": "lulu_night",
+     "text": "Five! Can you show me five fingers?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_swirl",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "swish",
+     "dur": 1.0
+    },
+    {
+     "who": "pip_pj",
+     "text": "Shake it! Is the snow going fast or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Fast! Wiggle your fingers fast!",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "thanks_nook",
+   "tail": 1.0,
+   "cast": [
+    {
+     "id": "pip_pj",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.8,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "globe_calm",
+     "x": 0.5,
+     "y": 0.64,
+     "scale": 3.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "text": "Now stop. Is it fast or slow?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_night",
+     "text": "Slow. Float your fingers down, slowly, slowly.",
+     "pause": 2.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

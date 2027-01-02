@@ -1,0 +1,356 @@
+{
+ "id": "ep069_short2",
+ "title": "Count the Friends in Pip Puppy's Snow Fort!",
+ "thumbnail": {
+  "text": "1, 2, 3... 4?!",
+  "badge": "Learn Counting",
+  "bg": "snowy_park",
+  "cast": [
+   {
+    "id": "penny",
+    "mouth": 2,
+    "x": 0.4
+   },
+   {
+    "id": "pip_cosy",
+    "x": 0.75,
+    "scale": 0.8
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "snowfort4",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.2,
+     "y": 0.74,
+     "scale": 0.55
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.8,
+     "y": 0.74,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Brrr! Our snow fort is ready! How many friends can squeeze in? Count with us!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.55
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.8,
+     "y": 0.74,
+     "scale": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Squeeze in! How many friends now?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu_winter",
+     "text": "One!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.38,
+     "y": 0.6,
+     "scale": 0.55
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.62,
+     "y": 0.595,
+     "scale": 0.55
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.8,
+     "y": 0.74,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Squeeze in! How many friends now?",
+     "pause": 2.0
+    },
+    {
+     "who": "dotty_cosy",
+     "text": "Two!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.55
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.595,
+     "scale": 0.55
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7,
+     "y": 0.6,
+     "scale": 0.6
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    }
+   ],
+   "lines": [
+    {
+     "who": "dotty_cosy",
+     "text": "Waddle, squeeze in! Count with us! One, two, three!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Three friends! It's so squishy!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.55
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.595,
+     "scale": 0.55
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7,
+     "y": 0.6,
+     "scale": 0.6
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "prints_duck",
+     "x": 0.82,
+     "y": 0.7,
+     "scale": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_winter",
+     "text": "Look! Pointy footprints! One more friend is coming. Who is it?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.55
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.5,
+     "y": 0.595,
+     "scale": 0.55
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.7,
+     "y": 0.6,
+     "scale": 0.6
+    },
+    {
+     "id": "snowfort4_front",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.84,
+     "y": 0.74,
+     "scale": 0.55,
+     "tilt": 6
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Waddle, waddle! It's me, Penny Penguin! Is there room for one more?"
+    },
+    {
+     "who": "penny_waddle",
+     "text": "Let's huddle! Scoot, scoot, squeeze in!"
+    }
+   ]
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "fortflags",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.24,
+     "y": 0.6,
+     "scale": 0.52
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.41,
+     "y": 0.595,
+     "scale": 0.52
+    },
+    {
+     "id": "dotty_cosy",
+     "x": 0.59,
+     "y": 0.6,
+     "scale": 0.55
+    },
+    {
+     "id": "penny",
+     "x": 0.76,
+     "y": 0.6,
+     "scale": 0.52
+    },
+    {
+     "id": "snowfort_glow_front",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.05
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, four! Four friends in the fort!",
+     "pause": 0.3
+    },
+    {
+     "who": "penny",
+     "sfx": "twinkle",
+     "text": "Huddle hug!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "penny",
+     "text": "A huddle makes room for everyone!"
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

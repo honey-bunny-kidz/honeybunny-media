@@ -1,0 +1,302 @@
+{
+ "id": "ep043_short2",
+ "title": "How Many Nuts? Count with Pip Puppy and Sammy!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Count The Nuts!",
+  "badge": "Learn Counting",
+  "bg": "oak_wood",
+  "cast": [
+   {
+    "id": "acorn_pile5",
+    "x": 0.5,
+    "y": 0.56,
+    "scale": 1.5
+   },
+   {
+    "id": "pip_cosy",
+    "mouth": 2,
+    "x": 0.3,
+    "scale": 0.75
+   },
+   {
+    "id": "sammy",
+    "x": 0.74,
+    "scale": 0.75,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "oak_wood",
+   "lead": 0.2,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "acorn",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 2.0,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "How many nuts can Sammy find? Count with us!",
+     "pause": 1.8
+    },
+    {
+     "who": "sammy",
+     "text": "I'm Sammy Squirrel. I hid my nuts in the snow!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "acorn_pile1",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 0.8
+    },
+    {
+     "who": "sammy",
+     "text": "One nut!"
+    },
+    {
+     "who": "sammy",
+     "text": "Can you show me one finger?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "acorn_pile2",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 0.8
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Two nuts! How many now? Say it!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "Two!"
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "acorn_pile3",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 0.8
+    },
+    {
+     "who": "sammy",
+     "text": "Three nuts!"
+    },
+    {
+     "who": "pip_cosy",
+     "text": "What comes after three?",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "acorn_pile4",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_cosy",
+     "text": "Four! Four nuts!"
+    },
+    {
+     "who": "sammy",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "dig",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "acorn_pile5",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sammy",
+     "text": "Five nuts! Let's count them all!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_cosy",
+     "text": "One, two, three, four, five!",
+     "pause": 0.4
+    },
+    {
+     "who": "sammy",
+     "text": "Show me five fingers! Wiggle, wiggle!",
+     "pause": 1.6
+    },
+    {
+     "who": "sammy",
+     "text": "Squirrels hide lots of nuts to eat in winter.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "oak_wood",
+   "tail": 0.8,
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.3,
+     "scale": 0.72
+    },
+    {
+     "id": "sammy",
+     "x": 0.72,
+     "scale": 0.8,
+     "flip": true
+    },
+    {
+     "id": "acorn_pile5",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

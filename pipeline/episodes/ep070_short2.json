@@ -1,0 +1,463 @@
+{
+ "id": "ep070_short2",
+ "title": "Count Down Pip Puppy's Goodbye Year Book!",
+ "thumbnail": {
+  "text": "5 Pages To Go!",
+  "badge": "Learn Counting",
+  "bg": "twinkle_floor5",
+  "cast": [
+   {
+    "id": "pip_pj",
+    "mouth": 2,
+    "x": 0.76,
+    "scale": 0.8
+   },
+   {
+    "id": "ybook_leaves",
+    "x": 0.36,
+    "y": 0.7,
+    "scale": 2.7
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "ybook_leaves",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "swish",
+     "text": "Swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Count down Pip's Goodbye Year book! One ribbon for every page!"
+    },
+    {
+     "who": "lulu_night",
+     "text": "When the ribbons are gone, what happens? Count with me!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "ybook_leaves",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Five pages to go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "sfx": "crunch",
+     "text": "Crunch, crunch! Leaves!",
+     "dur": 1.2,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "sfx": "swish",
+     "text": "Turn the page!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "ybook_snow",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Four pages to go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "sfx": "wind",
+     "text": "Brrr! Snow and a snowman!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Shiver like a puppy! Brrr!",
+     "pause": 1.4
+    },
+    {
+     "who": "lulu_night",
+     "sfx": "swish",
+     "text": "Turn the page!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "ybook_songs",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Three pages to go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "sfx": "bell",
+     "text": "La la la! Songs!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "text": "Sing it soft, like a sleepy song.",
+     "pause": 1.2
+    },
+    {
+     "who": "lulu_night",
+     "sfx": "swish",
+     "text": "Turn the page!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "ybook_friends",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "Two pages to go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "sfx": "twinkle",
+     "text": "Hearts for our friends!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "sfx": "swish",
+     "text": "Turn the page!",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor5",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights5",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "ybook_sunny",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 2.0
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu_night",
+     "text": "One page to go!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_pj",
+     "sfx": "twinkle",
+     "text": "A rainbow and a sunny day!",
+     "dur": 1.0,
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_night",
+     "text": "How many ribbons now?",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_pj",
+     "text": "Just one! The last page!"
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_floor3",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights3",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.2,
+     "scale": 0.62
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.8,
+     "scale": 0.62
+    },
+    {
+     "id": "ybook_shut_glow",
+     "x": 0.5,
+     "y": 0.57,
+     "scale": 2.0,
+     "glow": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "flump",
+     "text": "Flump!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Zero ribbons! The book is shut! Goodbye, old year!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "twinkle_room0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.39,
+     "scale": 0.4
+    },
+    {
+     "id": "tlights0",
+     "x": 0.5,
+     "y": 0.287,
+     "scale": 1.1
+    },
+    {
+     "id": "pip_pj",
+     "x": 0.32,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": true,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.68,
+     "y": 0.72,
+     "scale": 0.8,
+     "sleep": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_pj",
+     "sfx": "click",
+     "text": "Click!",
+     "dur": 0.6,
+     "pause": 0.2
+    },
+    {
+     "who": "moon",
+     "text": "Lights off. Pip is fast asleep! Hello, new year, in the morning.",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ]
+  }
+ ]
+}

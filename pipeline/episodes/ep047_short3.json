@@ -1,0 +1,222 @@
+{
+ "id": "ep047_short3",
+ "title": "Pop! A Sticker on Pip Puppy's Nose?!",
+ "vertical": true,
+ "thumbnail": {
+  "text": "Silly Sticker!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "craft_kitchen",
+  "cast": [
+   {
+    "id": "pip_sticker",
+    "mouth": 2
+   },
+   {
+    "id": "honey",
+    "flip": true,
+    "mouth": 2
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "craft_kitchen",
+   "lead": 0.1,
+   "cast": [
+    {
+     "id": "pip_sticker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sticker",
+     "text": "Pop!",
+     "pause": 0.2,
+     "sfx": "pop",
+     "dur": 0.7
+    },
+    {
+     "who": "pip_sticker",
+     "text": "Where did my star sticker go? Can you see it?",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "Hee hee! It's on your nose, Pip!"
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip_sticker",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard0",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_sticker",
+     "text": "Silly sticker! You go on my thank-you card!"
+    },
+    {
+     "who": "pip_sticker",
+     "text": "Can you touch your nose like me?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard3",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6,
+     "glow": true
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "honey",
+     "text": "Now your card says thank you! Let's sing the thank-you song!"
+    },
+    {
+     "who": "pip",
+     "text": "",
+     "pause": 0.1,
+     "sfx": "clap",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "rainbow": true,
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard3",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Thank you, thank you, it's nice to say,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey",
+     "text": "A little thank-you makes a happy day!",
+     "pause": 0.4
+    },
+    {
+     "who": "pip",
+     "text": "Hug yourself and wave hello,",
+     "pause": 0.2
+    },
+    {
+     "who": "honey",
+     "text": "Say thank you everywhere you go!",
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "craft_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.17,
+     "scale": 0.64
+    },
+    {
+     "id": "tcard3",
+     "x": 0.5,
+     "y": 0.645,
+     "scale": 1.6
+    },
+    {
+     "id": "honey",
+     "x": 0.83,
+     "scale": 0.62,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Now you! Give yourself a big hug!",
+     "pause": 2.0
+    },
+    {
+     "who": "honey",
+     "text": "And wave hello! Thank you!",
+     "pause": 1.6
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ]
+  }
+ ]
+}

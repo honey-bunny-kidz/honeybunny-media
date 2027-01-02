@@ -1,0 +1,273 @@
+{
+ "id": "ep060_short2",
+ "title": "Click! Which Window Sleeps Next? Pip Puppy",
+ "thumbnail": {
+  "text": "Count Down!",
+  "badge": "Learn Counting",
+  "bg": "sleigh_sky2",
+  "cast": [
+   {
+    "id": "pip_pj",
+    "mouth": 2,
+    "x": 0.3
+   },
+   {
+    "id": "lulu_night",
+    "x": 0.74,
+    "flip": true
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "sleigh_sky4",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4
+    },
+    {
+     "id": "dotty",
+     "x": 0.106,
+     "y": 0.67,
+     "scale": 0.339
+    },
+    {
+     "id": "mimi",
+     "x": 0.356,
+     "y": 0.67,
+     "scale": 0.237
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.606,
+     "y": 0.67,
+     "scale": 0.237
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.856,
+     "y": 0.661,
+     "scale": 0.216
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.38,
+     "y": 0.42,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "Click! Which window goes to sleep next? Count down with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "Four windows glowing. Goodnight, Dotty!",
+     "pause": 0.2
+    },
+    {
+     "who": "dotty",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "sleigh_sky3",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4
+    },
+    {
+     "id": "mimi",
+     "x": 0.356,
+     "y": 0.67,
+     "scale": 0.237,
+     "glow": true
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.606,
+     "y": 0.67,
+     "scale": 0.237
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.856,
+     "y": 0.661,
+     "scale": 0.216
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.38,
+     "y": 0.42,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "How many now? Shout it out!",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "Three! Goodnight, Mimi!",
+     "pause": 0.2
+    },
+    {
+     "who": "mimi",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky2",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4
+    },
+    {
+     "id": "lulu_night",
+     "x": 0.606,
+     "y": 0.67,
+     "scale": 0.237,
+     "glow": true
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.856,
+     "y": 0.661,
+     "scale": 0.216
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.38,
+     "y": 0.42,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "How many now?",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "Two! Goodnight, Lulu!",
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_night",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky1",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4
+    },
+    {
+     "id": "honey_pj",
+     "x": 0.856,
+     "y": 0.661,
+     "scale": 0.216,
+     "glow": true
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.38,
+     "y": 0.42,
+     "scale": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "How many now?",
+     "pause": 2.0
+    },
+    {
+     "who": "sleighbed",
+     "text": "One! Goodnight, Honey!",
+     "pause": 0.2
+    },
+    {
+     "who": "honey_pj",
+     "text": "Click!",
+     "pause": 0.3,
+     "sfx": "click",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "bg": "sleigh_sky0",
+   "cast": [
+    {
+     "id": "moon",
+     "x": 0.75,
+     "y": 0.27,
+     "scale": 0.4,
+     "glow": true
+    },
+    {
+     "id": "sleighbed",
+     "x": 0.38,
+     "y": 0.42,
+     "scale": 0.6,
+     "sleep": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "sleighbed",
+     "text": "Zero! All the windows are asleep. Now it's my turn. Yaaawn!",
+     "pause": 0.4
+    },
+    {
+     "who": "moon",
+     "text": "Sweet dreams, Pip. Can you yawn like Pip?",
+     "pause": 2.0
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.5
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 0.8
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "id": "ep066_short3",
+ "title": "Slide Like Penny Penguin!",
+ "thumbnail": {
+  "text": "Wheee! Slide?",
+  "badge": "Sing-Along Rhyme",
+  "bg": "sled_hill",
+  "cast": [
+   {
+    "id": "penny_flap",
+    "mouth": 2
+   },
+   {
+    "id": "pip_flipper",
+    "x": 0.68
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "penny_slide",
+     "x": 0.27,
+     "scale": 0.7,
+     "move": {
+      "to": 0.62,
+      "t": 2.2,
+      "delay": 0.1,
+      "hill": true,
+      "ease": "in"
+     }
+    },
+    {
+     "id": "pip_cosy",
+     "x": 0.9,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_slide",
+     "sfx": "wind",
+     "text": "Wheee!",
+     "dur": 1.4,
+     "pause": 0.2
+    },
+    {
+     "who": "penny_slide",
+     "text": "Wheee! Can you slide like Penny Penguin? Sing with me!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_waddle",
+     "x": 0.27,
+     "scale": 0.66,
+     "tilt": 7
+    },
+    {
+     "id": "penny_waddle",
+     "x": 0.72,
+     "scale": 0.72,
+     "tilt": -7
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_waddle",
+     "text": "Waddle, waddle, side to side!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_waddle",
+     "text": "Sway with us! Waddle, waddle, side to side!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "snowy_meadow",
+   "cast": [
+    {
+     "id": "pip_flipper",
+     "x": 0.27,
+     "scale": 0.66
+    },
+    {
+     "id": "penny_flap",
+     "x": 0.72,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_flap",
+     "text": "Flap your flippers, open wide!",
+     "pause": 0.3
+    },
+    {
+     "who": "penny_flap",
+     "sfx": "flap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_flipper",
+     "text": "Flap, flap! Can you flap your arms like flippers?",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "sled_hill",
+   "cast": [
+    {
+     "id": "pip_sled",
+     "x": 0.2,
+     "scale": 0.66,
+     "hill": true
+    },
+    {
+     "id": "penny_lie",
+     "x": 0.52,
+     "scale": 0.7,
+     "hill": true
+    },
+    {
+     "id": "mama",
+     "x": 0.9,
+     "scale": 0.6,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny_lie",
+     "text": "Tummy down and slide, slide, slide! Wheee!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_sled",
+     "text": "Puppies slide sitting on a sled, with a grown-up watching!",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "pine_clearing",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.25,
+     "scale": 0.62
+    },
+    {
+     "id": "lulu_winter",
+     "x": 0.75,
+     "scale": 0.62,
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 0.5,
+     "scale": 0.72
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Huddle up, we're warm inside!",
+     "pause": 0.3
+    },
+    {
+     "who": "lulu_winter",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu_winter",
+     "text": "Clap and shout it! Waddle, slide, huddle, hooray!",
+     "pause": 2.0
+    }
+   ],
+   "snow": true
+  },
+  {
+   "bg": "snowy_park",
+   "cast": [
+    {
+     "id": "pip_cosy",
+     "x": 0.27,
+     "scale": 0.72
+    },
+    {
+     "id": "penny",
+     "x": 0.72,
+     "scale": 0.72,
+     "flip": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "penny",
+     "text": "Waddle, slide, huddle, hooray!",
+     "pause": 0.3
+    },
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.4
+    },
+    {
+     "who": "narrator",
+     "text": "Watch the full story on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

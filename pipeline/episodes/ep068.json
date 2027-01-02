@@ -1,0 +1,1972 @@
+{
+ "id": "ep068",
+ "title": "Pip Puppy and Lulu's Breakfast Song",
+ "thumbnail": {
+  "text": "Porridge Nose?!",
+  "badge": "Sing-Along Rhyme",
+  "bg": "breakfast_kitchen",
+  "cast": [
+   {
+    "id": "pip_oatnose",
+    "mouth": 2,
+    "x": 0.6
+   },
+   {
+    "id": "lulu",
+    "x": 0.85,
+    "scale": 0.85
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_toast",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Stir it, blow it, crunch, crunch, crunch! Breakfast time, yum, yum, yum!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_toast",
+     "sfx": "crunch",
+     "text": "Crunch, crunch!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Crunch, crunch! Can you munch like Pip? Munch, munch!",
+     "pause": 2.0
+    }
+   ],
+   "lead": 0.2,
+   "banner": "Pip Puppy and Lulu's Breakfast Song"
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Good morning! I'm Pip Puppy, and my tummy is so rumbly!"
+    },
+    {
+     "who": "pip",
+     "text": "I'm going to eat my porridge all in one big gulp!"
+    },
+    {
+     "who": "mama",
+     "text": "Wait, Pip! Look at the steam. It's too hot right now."
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Breakfast has little steps, Pip. Let's do them one by one!"
+    },
+    {
+     "who": "pip",
+     "text": "Steps? But I'm hungry now! I'll just stir super fast!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "Stir, stir, stir, super fast! Zoom!"
+    },
+    {
+     "who": "pip_spoon",
+     "sfx": "swish",
+     "text": "Swish, swish!",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_oatnose",
+     "x": 0.15,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_oatnose",
+     "sfx": "boing",
+     "text": "Plop!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "Pip! What's on your nose?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A porridge blob! Hee hee!"
+    },
+    {
+     "who": "pip_oatnose",
+     "text": "Is porridge for noses? Yes, or no?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_oatnose",
+     "text": "No! Porridge is for tummies! Silly me!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "napkin",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Let's wipe your nose. There! Breakfast is not a race, Pip."
+    },
+    {
+     "who": "lulu",
+     "text": "First step! What do we do before we eat?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "We wash our paws!"
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.805,
+     "y": 0.79,
+     "scale": 0.9
+    },
+    {
+     "id": "lulu",
+     "x": 0.55
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wet, soap, scrub, rinse! Rub your paws with us!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "sfx": "splash",
+     "text": "Splash!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Clean paws! Which towel is mine? The pink one, or the blue one?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "The blue one, like your collar! Pat, pat, pat!"
+    }
+   ],
+   "bubbles": true
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Step two! We sit at the table. Let's set it together."
+    },
+    {
+     "who": "pip",
+     "text": "I can help! What do we need?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Spoons and napkins!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "spoon_blue",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is one spoon for Pip."
+    },
+    {
+     "who": "pip",
+     "text": "One spoon! A blue one!"
+    },
+    {
+     "who": "pip",
+     "sfx": "pop",
+     "text": "",
+     "dur": 0.4,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "spoon_blue",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "spoon_pink",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "spoon_yellow",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "One for Lulu, one for Mama. How many spoons now? Count with me!",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "One, two, three! Three spoons!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "spoon_blue",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "spoon_pink",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "spoon_yellow",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Which spoon is Lulu's? It's the colour of her ears. What colour is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Pink! My spoon is pink!"
+    },
+    {
+     "who": "pip",
+     "text": "And the yellow spoon is Mama's, like the sunshine!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "napkin_blue",
+     "x": 0.4,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "napkin_pink",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "napkin_yellow",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now napkins! A napkin is a triangle. How many corners does it have?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three corners! Three!"
+    },
+    {
+     "who": "mama",
+     "text": "Spoons and napkins, all ready. Now, sit, sit, sit!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "spoon_pink",
+     "x": 0.62,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "I'm sitting! Can I eat now?"
+    },
+    {
+     "who": "mama",
+     "text": "Look at the steam, Pip. Is your porridge still hot?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! Lots of steam. Step three, stir and blow!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Stir it slowly, round and round. Make circles with your hand! Count five stirs!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_spoon",
+     "sfx": "swish",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_spoon",
+     "text": "One, two, three, four, five! Slow and gentle."
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_blow",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now blow it cool. Take a big breath, and blow. Whoo!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_blow",
+     "sfx": "wind",
+     "text": "Whoo!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip_blow",
+     "text": "Blow with me! Whoo! Whoo!",
+     "pause": 1.6
+    },
+    {
+     "who": "pip_blow",
+     "sfx": "wind",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Look! Is the steam big now, or little?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_spoon",
+     "text": "Little! Just a tiny curl!"
+    },
+    {
+     "who": "mama",
+     "text": "Let me check it first. Mmm. It's just warm now. Safe for little tummies!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "milk_jug",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 1.6
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And a little splash of milk. Grown-ups pour the jug."
+    },
+    {
+     "who": "lulu",
+     "text": "Hot porridge, cold milk. Hot and cold! Is ice cream hot, or cold?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Cold! Brrr!"
+    },
+    {
+     "who": "pip_spoon",
+     "text": "And the sun is hot! Hot and cold!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toaster",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Step four. Toast! The toaster gets very hot, so only grown-ups touch it."
+    },
+    {
+     "who": "pip",
+     "text": "I'll watch from my chair. What will the toaster do? Guess!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toaster_pop",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.2
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "boing",
+     "text": "Pop!",
+     "dur": 0.8,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "It jumped! The toast went pop!"
+    },
+    {
+     "who": "lulu",
+     "text": "Pop, pop! Can you jump like the toast? Jump!",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu",
+     "sfx": "boing",
+     "text": "",
+     "dur": 0.8,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Here is one big slice. What shape is the toast?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "A square! With a round bump on top!"
+    },
+    {
+     "who": "lulu",
+     "text": "And a little bit of butter. Yum!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_halves",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "I cut it, corner to corner. Chop! Now what shapes are they?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Two triangles!"
+    },
+    {
+     "who": "pip",
+     "text": "One for me, and one for Lulu!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_quarters",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And one more cut. Chop! How many little triangles now? Count them!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "One, two, three, four! Four little triangles!"
+    },
+    {
+     "who": "lulu",
+     "text": "Two for Pip, and two for me. That's fair!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_quarters",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_toast",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_toast",
+     "text": "Little bites! Crunch!"
+    },
+    {
+     "who": "pip_toast",
+     "sfx": "crunch",
+     "text": "Crunch, crunch, crunch!",
+     "dur": 1.2,
+     "pause": 0.2
+    },
+    {
+     "who": "lulu",
+     "text": "How many crunches did you hear?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Three crunches!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_crumbs",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_crumbs",
+     "x": 0.15,
+     "glow": true
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_crumbs",
+     "text": "Yum! All gone! Why are you laughing, Lulu?"
+    },
+    {
+     "who": "lulu",
+     "text": "Pip, look at your face! What do you have all over it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "Toast crumbs! A crumb beard!"
+    },
+    {
+     "who": "pip_crumbs",
+     "text": "Ho ho! I look like a crumbly grandpa!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "toast_crumbs",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_napkin",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "That's what napkins are for. Wipe, wipe, wipe your mouth!"
+    },
+    {
+     "who": "pip_napkin",
+     "text": "Wipe your mouth with me! Wipe, wipe, wipe!",
+     "pause": 1.8
+    },
+    {
+     "who": "pip",
+     "text": "Clean face! Bye bye, crumbs!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Now your porridge, Pip! It has banana slices on top. How many? Count!",
+     "pause": 2.0
+    },
+    {
+     "who": "pip_spoon",
+     "text": "One, two, three, four, five! Five banana slices!"
+    },
+    {
+     "who": "lulu",
+     "text": "One slice in each spoonful. Let's count down!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl4",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "A little spoonful. Mmm. Five, four!"
+    },
+    {
+     "who": "lulu",
+     "text": "Four slices left!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl3",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "Chew, chew, and swallow. Then three!"
+    },
+    {
+     "who": "lulu",
+     "text": "What number comes next? Three, two!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl2",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "Two! Little bites, not big gulps!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl1",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "One! The last spoonful. Ready? Say it with me!",
+     "pause": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4,
+     "glow": true
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "sfx": "twinkle",
+     "text": "Zero! All gone!",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Wait! There's something in my bowl! What is it?",
+     "pause": 2.0
+    },
+    {
+     "who": "lulu",
+     "text": "A smiley sun! It was hiding under the porridge!"
+    },
+    {
+     "who": "mama",
+     "text": "Surprise! The sun only says hello when the bowl is empty."
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "Good morning, Sunny Bowl! Can you wave to the sun too?",
+     "pause": 1.8
+    },
+    {
+     "who": "lulu",
+     "text": "Hello, Sunny Bowl! What a happy surprise!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And the last step. What do we say after breakfast?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Thank you, Mama, for my yummy breakfast!"
+    },
+    {
+     "who": "lulu",
+     "text": "Thank you, Mama!"
+    },
+    {
+     "who": "mama",
+     "text": "You're welcome, my sweet ones."
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 1.8
+    },
+    {
+     "id": "spoon_blue",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 1.4
+    },
+    {
+     "id": "pip",
+     "x": 0.3
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip",
+     "text": "And I can help! I'll carry my bowl to the sink. Slowly, slowly."
+    },
+    {
+     "who": "mama",
+     "text": "Thank you, Pip! What a good helper."
+    },
+    {
+     "who": "pip",
+     "text": "Breakfast steps are fun! Let's make them a song!"
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "This is the Breakfast Song! I sing a line, then you sing it back. Ready?",
+     "pause": 1.6
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Rub your paws! Wash, wash, wash your paws! Rub, rub, rub!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    },
+    {
+     "who": "lulu",
+     "text": "Pat your chair! Sit, sit, sit at the table!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_spoon",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Make circles! Stir, stir, stir it round and round!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_spoon",
+     "text": "Your turn!",
+     "pause": 2.6
+    },
+    {
+     "who": "lulu",
+     "text": "Blow it cool! Whoo, whoo, whoo!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_blow",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast_quarters",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_toast",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Munch, munch! Crunch, crunch, crunchy toast!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_toast",
+     "text": "Your turn!",
+     "pause": 2.6
+    },
+    {
+     "who": "lulu",
+     "text": "Wipe your mouth! Wipe, wipe, wipe!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip_napkin",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast_quarters",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Hug your tummy! Thank you for my breakfast! Yum, yum, yum!",
+     "pause": 0.3
+    },
+    {
+     "who": "pip",
+     "text": "Your turn!",
+     "pause": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Now let's sing it all together! Do the actions with Pip!",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Wash, wash, wash your paws! Rub, rub, rub!",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_hot",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_spoon",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_spoon",
+     "text": "Sit, sit, sit at the table! Stir, stir, stir it round and round!",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_blow",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_blow",
+     "text": "Whoo, whoo, blow it cool! Whoo, whoo, whoo!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_blow",
+     "sfx": "wind",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl5",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_toast",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_toast",
+     "text": "Crunch, crunch, crunchy toast! Munch, munch, munch!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip_toast",
+     "sfx": "crunch",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast_quarters",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip_napkin",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "pip_napkin",
+     "text": "Wipe, wipe, wipe your mouth! Thank you for my breakfast! Yum, yum, yum!",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "breakfast_kitchen",
+   "cast": [
+    {
+     "id": "oatbowl_smile",
+     "x": 0.42,
+     "y": 0.74,
+     "scale": 2.4
+    },
+    {
+     "id": "toast_crumbs",
+     "x": 0.58,
+     "y": 0.74,
+     "scale": 2.0
+    },
+    {
+     "id": "pip",
+     "x": 0.15
+    },
+    {
+     "id": "lulu",
+     "x": 0.8
+    },
+    {
+     "id": "mama",
+     "x": 0.93
+    }
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Stir it, blow it, crunch, crunch, crunch! Breakfast time, yum, yum, yum!",
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "sfx": "clap",
+     "text": "",
+     "dur": 1.0,
+     "pause": 0.2
+    },
+    {
+     "who": "pip",
+     "text": "Which step was your favourite? Stir, blow, or crunch?",
+     "pause": 2.0
+    },
+    {
+     "who": "pip",
+     "text": "Mine is crunch, crunch!"
+    }
+   ],
+   "rainbow": true
+  },
+  {
+   "bg": "snowy_garden",
+   "cast": [
+    {
+     "id": "pip",
+     "x": 0.3
+    },
+    {
+     "id": "lulu",
+     "x": 0.55
+    },
+    {
+     "id": "mama",
+     "x": 0.75
+    }
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Share with a friend and subscribe to Honey Bunny Kidz!",
+     "pause": 0.6
+    },
+    {
+     "who": "narrator",
+     "text": "Next time, Pip and Lulu build a big snow fort! Brrr! Who will squeeze into Pip's snow fort?",
+     "pause": 0.6
+    },
+    {
+     "who": "pip",
+     "text": "Bye bye, friends! See you next time on Honey Bunny Kidz!",
+     "pause": 1.0
+    }
+   ],
+   "snow": true,
+   "tail": 1.0
+  }
+ ]
+}
